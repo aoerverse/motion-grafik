@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoertech",
+  "primary_region": "ID",
+  "language": "id-ID",
+  "age_range": "17-34",
+  "core_triggers": [
+    "how_things_work_paradox",
+    "hidden_engineering",
+    "visual_step_by_step_proof"
+  ],
+  "pronoun_style": "lu-gue / kita (casual sharp explainer)",
+  "preferred_active_hours_local": null,
+  "notes": "Active hours set to null until real TikTok analytics data is ingested."
+}

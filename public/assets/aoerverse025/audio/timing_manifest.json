@@ -1,0 +1,51 @@
+[
+  {
+    "id": "vo-01-hook",
+    "file": "vo-01-hook.wav",
+    "durationSec": 19.92,
+    "frames30": 598,
+    "text": "Pernah nggak, lu duduk melamun di kamar... nggak ada masalah besar yang bikin lu menangis, tapi lu juga nggak merasa bahagia? Hari-hari cuma lewat begitu aja. Bangun, beraktivitas, scroll media sosial tanpa tujuan, lalu tidur lagi... seolah lu cuma penonton yang melihat hidupmu sendiri berjalan di mode autopilot."
+  },
+  {
+    "id": "vo-02-void",
+    "file": "vo-02-void.wav",
+    "durationSec": 17.12,
+    "frames30": 514,
+    "text": "Lu nggak sedang terluka parah. Tapi ada rasa hampa yang aneh di dada. Makanan favoritmu terasa biasa aja, lagu yang dulu bikin semangat sekarang cuma terdengar bising, dan obrolan dengan teman rasanya melelahkan. Lu merasa... mati rasa."
+  },
+  {
+    "id": "vo-03-psychology",
+    "file": "vo-03-psychology.wav",
+    "durationSec": 19.92,
+    "frames30": 598,
+    "text": "Di dalam psikologi, kondisi ini disebut Languishing. Lu tidak sedang depresi, tapi lu juga tidak sedang berkembang. Sering kali, mati rasa ini bukan tanda lu orang yang dingin, melainkan mekanisme pertahanan diri otakmu. Otakmu sengaja menurunkan volume semua emosi, karena lu sudah terlalu lama menahan stres dan kelelahan tanpa henti."
+  },
+  {
+    "id": "vo-04-guilt",
+    "file": "vo-04-guilt.wav",
+    "durationSec": 14.64,
+    "frames30": 440,
+    "text": "Dan hal paling menyiksa dari kehampaan adalah rasa bersalah. Lu merasa bersalah karena merasa hampa padahal hidupmu terlihat baik-baik saja. Lu memaksa dirimu untuk kembali ceria, padahal yang lu butuhkan bukanlah keceriaan paksa, melainkan jeda."
+  },
+  {
+    "id": "vo-05-reframe",
+    "file": "vo-05-reframe.wav",
+    "durationSec": 27.36,
+    "frames30": 821,
+    "text": "Jangan paksa dirimu untuk langsung bahagia hari ini. Jika hatimu sedang beku, dekati dia dengan kehangatan kecil. Sentuh air dingin yang membasuh wajahmu. Rasakan hembusan angin malam yang menerpa kulitmu. Dengarkan detak jantungmu sendiri. Menjadi hidup kembali tidak dimulai dari ledakan tawa, tapi dari keberanian untuk merasakan satu hal kecil secara sadar."
+  },
+  {
+    "id": "vo-06-closing",
+    "file": "vo-06-closing.wav",
+    "durationSec": 12.52,
+    "frames30": 376,
+    "text": "Tarik napas panjang, dan hembuskan perlahan. Lu nggak rusak, lu cuma sedang lelah. Beri ruang bagi dirimu untuk kembali merasa, setitik demi setitik."
+  },
+  {
+    "id": "vo-07-aoerverse-beyond",
+    "file": "vo-07-aoerverse-beyond.wav",
+    "durationSec": 4.36,
+    "frames30": 131,
+    "text": "Ini adalah AOERVERSE. Beyond what you see."
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "episode_id": "AOERVERSE-048",
+  "account_id": "aoerverse",
+  "slug": "kenapa-jalan-pulang-terasa-lebih-cepat",
+  "title": "Kenapa Jalan Pulang Selalu Terasa Lebih Cepat daripada Jalan Pergi?",
+  "subtitle_concept": "The Return Trip Effect — Bagaimana Ekspektasi Mengubah Persepsi Waktu Kita",
+  "topic_profile": {
+    "core_topic": "The Return Trip Effect (asimetri persepsi waktu saat perjalanan pergi vs perjalanan pulang)",
+    "angle": "Mematahkan asumsi populer soal hafal jalan dengan bukti eksperimen psikologi tentang recalibration ekspektasi, lalu menariknya ke refleksi cara kita menjalani fase hidup.",
+    "narrative_structure": "Conversational Everyday Hook -> Popular Intuition Debunked -> Empirical Experiment Proof -> Cognitive Mechanism -> Quiet Human Reflection",
+    "context_and_purpose": "Menjelaskan fenomena kecil sehari-hari yang hampir semua orang alami (commute/traveling) untuk memberi kesadaran diri soal bagaimana ketidaksabaran dan ekspektasi membuat waktu terasa berat.",
+    "keywords": [
+      "return trip effect",
+      "persepsi waktu",
+      "jalan pulang",
+      "ekspektasi",
+      "psikologi sehari-hari"
+    ]
+  },
+  "selection_rationale": [
+    "Memenuhi posisi brand AOERVERSE ('Everyday Human Experience, Explained' & 'Small things in life that people often overlook').",
+    "Memberi variasi segar setelah 7 episode berturut-turut (EP041-EP047) didominasi tema putus cinta & kehilangan.",
+    "Memiliki plot twist kognitif yang jelas (bukan karena hafal rute) dan didukung studi peer-reviewed terverifikasi."
+  ],
+  "duplicate_check": {
+    "checked_against": [
+      "autopilot/accounts/aoerverse/topic_memory.json",
+      "autopilot/accounts/aoerverse/content_history.json"
+    ],
+    "closest_existing_episodes": [
+      {
+        "episode_id": "AOERVERSE-006",
+        "covered_topic": "Persepsi cepatnya pertambahan usia / nostalgia masa kecil vs rutinitas dewasa (slug: the-strange-thing-about-time)",
+        "angle_comparison": "EP006 membahas percepatan waktu makro lintas tahun dan memori rutinitas; EP048 membahas fenomena Return Trip Effect dalam satu perjalanan simetris berbasis ekspektasi.",
+        "verdict": "DISTINCT"
+      },
+      {
+        "episode_id": "AOERVERSE-039",
+        "covered_topic": "The Hidden Detour (Jalan Memutar & Jurang Tersembunyi)",
+        "angle_comparison": "EP039 memakai perjalanan sebagai metafora kegagalan rencana hidup; EP048 mengangkat fenomena kognitif nyata dalam perjalanan fisik pergi-pulang.",
+        "verdict": "DISTINCT"
+      },
+      {
+        "episode_id": "AOERVERSE-040",
+        "covered_topic": "Hindsight Nostalgia (Momen Biasa yang Ternyata Hari Terbaik)",
+        "angle_comparison": "EP040 fokus pada memori retrospektif; EP048 fokus pada evaluasi waktu prospektif vs retrospektif saat bergerak menuju tujuan vs pulang.",
+        "verdict": "DISTINCT"
+      }
+    ],
+    "final_decision": "PASS_DISTINCT"
+  },
+  "created_at": "2026-12-06T08:25:00.000Z"
+}

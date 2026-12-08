@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoertech",
+  "platform": "tiktok",
+  "api_integration_status": "unverified_pending_setup",
+  "account_handle": null,
+  "token_env_ref": "TIKTOK_TOKEN_AOERTECH",
+  "default_publish_mode": "INBOX_DRAFT",
+  "require_user_publish_consent": true,
+  "caption_template": "{hook}\n\n{tech_takeaway}",
+  "default_hashtags": [
+    "#aoertech",
+    "#teknologi",
+    "#sains",
+    "#carakerja"
+  ],
+  "posting_windows_local": [
+    "18:30",
+    "21:00"
+  ]
+}

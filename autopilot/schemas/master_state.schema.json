@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/master_state.schema.json",
+  "title": "MasterPortfolioState",
+  "type": "object",
+  "required": ["schema_version", "updated_at", "managed_accounts", "job_queue", "quota_guards", "legacy_and_utility_compositions"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "updated_at": { "type": "string" },
+    "managed_accounts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["account_id", "status", "memory_dir"],
+        "properties": {
+          "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+          "status": { "type": "string", "enum": ["active", "paused", "initializing"] },
+          "memory_dir": { "type": "string" }
+        }
+      }
+    },
+    "job_queue": { "type": "array", "items": { "type": "object" } },
+    "quota_guards": {
+      "type": "object",
+      "required": ["daily_ai_token_cap", "daily_tts_char_cap"],
+      "properties": {
+        "daily_ai_token_cap": { "type": "integer", "minimum": 0 },
+        "daily_tts_char_cap": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "legacy_and_utility_compositions": { "type": "array", "items": { "type": "object" } },
+    "unlinked_disk_outputs": { "type": "array", "items": { "type": "object" } }
+  }
+}

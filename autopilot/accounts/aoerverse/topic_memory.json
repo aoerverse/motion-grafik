@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoerverse",
+  "duplicate_policy": {
+    "dimensions": [
+      "core_topic",
+      "angle",
+      "narrative_structure",
+      "context_and_purpose"
+    ],
+    "cooldown_days": 90,
+    "ambiguous_action": "flag_needs_evaluation"
+  },
+  "covered_topics": [
+    {
+      "episode_id": "AOERVERSE-004",
+      "core_topic": "Why We Get Déjà Vu (per ASSET_LICENSES.md)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-005",
+      "core_topic": "Cosmic Light Perception (per scenes/aoerverse005/narration.ts)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-006",
+      "core_topic": "unknown",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-007",
+      "core_topic": "unknown",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-008",
+      "core_topic": "AOERVERSE 008 — SOMEWHERE ALONG THE WAY",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-009",
+      "core_topic": "AOERVERSE EP009 — LAMPU SOROT DI KEPALAMU (THE SPOTLIGHT EFFECT)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-010",
+      "core_topic": "AOERVERSE EP010 — MENGAPA MALAM MEMBUAT KITA LEBIH BANYAK BERPIKIR?",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-011",
+      "core_topic": "AOERVERSE EP011 — KENAPA HAL YANG BELUM SELESAI TERUS MENGHANTUI? (THE ZEIGARNIK EFFECT)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-012",
+      "core_topic": "AOERVERSE EP012 — SOLOMON'S PARADOX | \"Kenapa Kita Gampang Kasih Saran ke Teman, Tapi Buntu di Masalah Sendiri?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-013",
+      "core_topic": "AOERVERSE EP013 — HEDONIC TREADMILL | \"Kenapa Hal yang Dulu Kita Impikan Mati-Matian, Begitu Didapat Malah Terasa Biasa Saja?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-014",
+      "core_topic": "AOERVERSE EP014 — THE COLLAPSE OF SHARED REALITY | \"Kenapa Pas Putus Cinta, yang Hilang Bukan Cuma Dia, Tapi Seluruh Dunia Kita?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-015",
+      "core_topic": "AOERVERSE EP015 — THE ILLUSION OF THE SHARED TRACK | \"Kenapa Kita Selalu Merasa Tertinggal, Padahal Jalur Setiap Orang Berbeda?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-016",
+      "core_topic": "AOERVERSE EP016 — REVENGE BEDTIME PROCRASTINATION & THE SACRED 2 AM SILENCE | \"Kenapa Kita Menolak Tidur di Malam Hari, Padahal Mata Sudah Lelah Setengah Mati?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-017",
+      "core_topic": "AOERVERSE EP017 — THE PARADOX OF CHOICE & DECISION OVERLOAD | \"Kenapa Punya Terlalu Banyak Pilihan Malah Bikin Kita Nggak Memilih Apa-Apa?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "CalmExplainer-01",
+      "core_topic": "AOERVERSE CALM EXPLAINER 01 — THE WARM TACTILE UI TEMPLATE | \"Kenapa Kepalamu Terasa Capek Banget, Padahal Seharian Cuma Rebahan?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-018",
+      "core_topic": "AOERVERSE EP018 — \"Kenapa Kepalamu Terasa Capek Banget, Padahal Seharian Cuma Rebahan?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-019",
+      "core_topic": "AOERVERSE EP019 — \"Kenapa Tugas yang Cuma Butuh 5 Menit Malah Kita Tunda Berhari-hari?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-020",
+      "core_topic": "AOERVERSE EP020 — \"Kenapa Kita Suka Banget Memutar Lagu yang Sama Berulang-ulang Sampai Puluhan Kali?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-021",
+      "core_topic": "AOERVERSE EP021 — \"Kenapa Kita Bisa Ketawa Lepas Seharian, Tapi Pas Masuk Kamar dan Kunci Pintu Langsung Ngerasa Hampa?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-022",
+      "core_topic": "AOERVERSE EP022 — \"Kenapa Mata Udah Perih dan Badan Remuk, Tapi Jari Tetap Nggak Bisa Berhenti Scroll HP di Kasur?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-023",
+      "core_topic": "AOERVERSE EP023 — \"Kenapa Kita Suka Banget Masukin Barang ke Keranjang Belanjaan Berjam-jam... Tapi Nggak Pernah Di-Checkout?\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-024",
+      "core_topic": "AOERVERSE EP024 — \"Bikin Rencana Berhari-hari tapi Gak Pernah Dimulai: Lu Bukan Pemalas, Lu Cuma Takut Gak Sempurna\"",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-025",
+      "core_topic": "AOERVERSE EP025 — Bukan Sedih, Bukan Senang, Cuma Hampa",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-026",
+      "core_topic": "AOERVERSE EP026 — Ngetik Chat Panjang, Lalu Dihapus Lagi",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-027",
+      "core_topic": "AOERVERSE EP027 — Selalu Merasa Bersalah Kalau Lagi Istirahat",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-028",
+      "core_topic": "AOERVERSE EP028 — Pernah Sedekat Nadi, Sekarang Cuma Saling Nonton Story",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-029",
+      "core_topic": "AOERVERSE EP029 — Bunglon Emosional",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-030",
+      "core_topic": "AOERVERSE EP030 — Allostatic Overload",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-031",
+      "core_topic": "AOERVERSE EP031 — The Phantom Life",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-032",
+      "core_topic": "AOERVERSE EP032 — Alexithymia",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-033",
+      "core_topic": "AOERVERSE EP033 — Anhedonia",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-034",
+      "core_topic": "AOERVERSE EP034 — Susah Memaafkan Diri Sendiri (Shame Loop / Rainy Night Dark-Stage)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-035",
+      "core_topic": "AOERVERSE EP035 — Kenapa Satu Kritik Kecil Bisa Menghapus Seratus Pujian? (Editorial Paper Template)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-036",
+      "core_topic": "AOERVERSE EP036 — Impostor Phenomenon: Cuma Hoki vs Gak Mampu",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-037",
+      "core_topic": "AOERVERSE EP037 — Ironic Process Theory (White Bear Effect)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-038",
+      "core_topic": "AOERVERSE EP038 — Emotional Caretaker (The Listener's Loneliness)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-039",
+      "core_topic": "AOERVERSE EP039 — The Hidden Detour (Jalan Memutar & Jurang Tersembunyi)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-040",
+      "core_topic": "AOERVERSE EP040 — Hindsight Nostalgia (Momen Biasa yang Ternyata Hari Terbaik)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-041",
+      "core_topic": "AOERVERSE EP041 — Post-Breakup Rosy Retrospection (Female VO Sulafat, Under 58s, About You Vibe)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-042",
+      "core_topic": "AOERVERSE EP042 — Masih Hidup di Bagian Masa Lalu (2-Voice Dual Timeline, 77.00s)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-043",
+      "core_topic": "AOERVERSE EP043 — Yang Belum Sempat Kita Selesaikan (5 Scenes, 4-Char Cast, 113.00s)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-044",
+      "core_topic": "AOERVERSE EP044 — When Yah? (6 Scenes, Dual-Voice Narrator + Inner Voice, 159.50s)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-045",
+      "core_topic": "AOERVERSE EP045 — Merindukan Versi Diri Sendiri (6 Scenes, Dual-Voice, 164.00s)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-046",
+      "core_topic": "AOERVERSE EP046 — Masih Sayang, Tapi Tidak Bisa Bersama (6 Scenes, Split-Screen + Articulated Walk + Bubbles, 167.00s)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERVERSE-047",
+      "core_topic": "AOERVERSE EP047 — Ternyata Melepaskan Tidak Sesederhana Pergi (6 Scenes + Ending Quote + Outro, 105.00s)",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    }
+  ],
+  "pending_evaluation": [],
+  "curated_backlog": []
+}

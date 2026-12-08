@@ -1,0 +1,44 @@
+{
+  "vo-01-hook": {
+    "id": "vo-01-hook",
+    "text": "Pernah nggak, lu sadar kalau lu punya kepribadian yang berbeda di depan setiap orang? Di tongkrongan A lu jadi orang yang paling heboh dan humoris, di depan teman kantor lu jadi sosok yang tenang dan rasional, di depan keluarga lu jadi anak penurut. Lu bisa membaur di mana pun... tapi begitu pintu kamar tertutup dan lu menatap cermin, lu mendadak terdiam: sebenarnya, diri gue yang asli itu yang mana?",
+    "file": "vo-01-hook.wav",
+    "durationSec": 26.92,
+    "framesAt30Fps": 808
+  },
+  "vo-02-masking": {
+    "id": "vo-02-masking",
+    "text": "Di dalam psikologi, ini disebut Emotional Chameleoning, kebiasaan mengubah warna kepribadian demi menyesuaikan diri dengan lingkungan. Awalnya terasa seperti keahlian sosial yang hebat. Lu disukai banyak orang, lu tidak pernah punya musuh. Tapi di balik semua itu, ada harga mahal yang harus lu bayar: kelelahan batin luar biasa karena harus terus bermain peran tanpa henti.",
+    "file": "vo-02-masking.wav",
+    "durationSec": 25.32,
+    "framesAt30Fps": 760
+  },
+  "vo-03-psychology": {
+    "id": "vo-03-psychology",
+    "text": "Kebiasaan menjadi bunglon emosional ini hampir tidak pernah lahir secara tiba-tiba. Ia berakar dari rasa takut mendalam akan penolakan. Mungkin di masa lalu, lu pernah merasa bahwa dirimu yang apa adanya tidak cukup menarik, atau lu tumbuh di lingkungan di mana lu hanya diterima kalau lu menyenangkan orang lain. Lu belajar bahwa untuk aman... lu harus menjadi apa pun yang mereka inginkan.",
+    "file": "vo-03-psychology.wav",
+    "durationSec": 23.28,
+    "framesAt30Fps": 699
+  },
+  "vo-04-reframe": {
+    "id": "vo-04-reframe",
+    "text": "Tapi lu perlu tahu perbedaannya: ada batas tipis antara bersikap fleksibel dan kehilangan jati diri. Menyesuaikan diri itu wajar, tetapi mengorbankan nilai, perasaan, dan batasanmu demi disukai orang lain... itu adalah bentuk pengkhianatan pada diri sendiri. Orang yang tepat tidak butuh pertunjukanmu. Mereka ingin mengenal siapa yang ada di balik topeng itu.",
+    "file": "vo-04-reframe.wav",
+    "durationSec": 25.4,
+    "framesAt30Fps": 762
+  },
+  "vo-05-therapy": {
+    "id": "vo-05-therapy",
+    "text": "Mulai hari ini, lu nggak harus selalu memuaskan ekspektasi semua orang. Kalau lu lagi lelah, lu berhak diam. Kalau lu nggak setuju, lu berhak menolak. Izinkan dirimu untuk tidak disukai oleh sebagian orang, daripada dicintai oleh semua orang... tapi untuk sosok yang sebenarnya bukan dirimu.",
+    "file": "vo-05-therapy.wav",
+    "durationSec": 20.96,
+    "framesAt30Fps": 629
+  },
+  "vo-06-closing": {
+    "id": "vo-06-closing",
+    "text": "Tarik napas panjang, dan lepaskan topeng itu perlahan. Lu sudah cukup lelah berpura-pura. Jadilah dirimu sendiri... karena dunia sudah punya terlalu banyak tiruan.",
+    "file": "vo-06-closing.wav",
+    "durationSec": 13.88,
+    "framesAt30Fps": 417
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vo-01-hook",
+    "tag": "01 / KONTRAS",
+    "file": "vo-01-hook.wav",
+    "text": "Bayangin lu habis ngerjain sesuatu dengan sepenuh hati. Terus seratus orang datang, muji hasilnya, bilang karya lu bagus banget. Lu senyum, lega, terus lanjutin hari. Tapi sore harinya... muncul satu komentar singkat dari satu orang yang gak suka. Anehnya, malam itu sebelum tidur, yang terus muter di kepala lu bukan seratus pujian tadi... tapi satu kalimat kritik itu.",
+    "durationSec": 26.65,
+    "durationFrames": 800
+  },
+  {
+    "id": "vo-02-imbalance",
+    "tag": "02 / TIMBANGAN",
+    "file": "vo-02-imbalance.wav",
+    "text": "Satu kritik kecil bisa langsung menghapus rasa bangga dari seratus orang sekaligus. Bukan karena seratus pujian itu bohong. Tapi karena di dalam kepala kita, timbangan antara pujian dan kritik memang gak pernah dibuat seimbang.",
+    "durationSec": 14.79,
+    "durationFrames": 444
+  },
+  {
+    "id": "vo-03-negativity-bias",
+    "tag": "03 / NEGATIVITY BIAS",
+    "file": "vo-03-negativity-bias.wav",
+    "text": "Dalam psikologi, ini disebut Negativity Bias. Ribuan tahun lalu, otak manusia dibentuk bukan untuk bikin kita bahagia, tapi untuk bikin kita selamat. Kalau nenek moyang kita melewatkan satu buah manis, mereka masih hidup besok. Tapi kalau mereka melewatkan satu ancaman di balik semak, hidup mereka selesai hari itu juga. Dari situ otak kita belajar satu aturan keras... hal baik boleh dilupakan, tapi ancaman harus diingat terus.",
+    "durationSec": 27.16,
+    "durationFrames": 815
+  },
+  {
+    "id": "vo-04-modern-alarm",
+    "tag": "04 / ALARM PURBA",
+    "file": "vo-04-modern-alarm.wav",
+    "text": "Masalahnya, zaman sudah berubah, tapi alarm di kepala kita masih sama. Otak kita masih mengira satu kritik di kolom komentar atau satu nada kecewa adalah bahaya nyata. Makanya dia terus memutar ulang kalimat itu... supaya lu tetap waspada.",
+    "durationSec": 14.59,
+    "durationFrames": 438
+  },
+  {
+    "id": "vo-05-payoff",
+    "tag": "05 / PERSPEKTIF",
+    "file": "vo-05-payoff.wav",
+    "text": "Jadi kalau malam ini ada satu kalimat yang terasa jauh lebih berisik daripada seratus hal baik yang pernah lu dengar... itu bukan berarti lu lemah atau gagal. Itu cuma otak purba lu yang lagi terlalu rajin jagain lu. Lu gak harus langsung melupakannya. Cukup ingat satu hal: suara yang paling berisik di kepala, gak selalu suara yang paling benar.",
+    "durationSec": 26.12,
+    "durationFrames": 784
+  }
+]

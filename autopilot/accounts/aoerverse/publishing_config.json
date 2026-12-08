@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoerverse",
+  "platform": "tiktok",
+  "api_integration_status": "unverified_pending_setup",
+  "account_handle": null,
+  "token_env_ref": "TIKTOK_TOKEN_AOERVERSE",
+  "default_publish_mode": "INBOX_DRAFT",
+  "require_user_publish_consent": true,
+  "caption_template": "{hook}\n\n{summary_line}",
+  "default_hashtags": [
+    "#aoerverse",
+    "#psikologi",
+    "#relatable",
+    "#ceritahati"
+  ],
+  "posting_windows_local": [
+    "19:00",
+    "21:30"
+  ]
+}

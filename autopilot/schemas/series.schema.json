@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/series.schema.json",
+  "title": "FolkloreSeriesMemory",
+  "description": "Continuity schema for serialized multi-part FOLKLORE legends.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "series_id",
+    "title",
+    "origin_region",
+    "status",
+    "total_planned_parts",
+    "current_published_part",
+    "characters_registry",
+    "world_and_era",
+    "immutable_lore_facts",
+    "published_parts",
+    "open_conflicts",
+    "next_part_plan"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "series_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": { "type": "string" },
+    "origin_region": { "type": "string" },
+    "status": { "type": "string", "enum": ["planned", "ongoing", "completed", "paused"] },
+    "total_planned_parts": { "type": ["integer", "null"], "minimum": 2 },
+    "current_published_part": { "type": "integer", "minimum": 0 },
+    "characters_registry": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["char_id", "name", "role", "visual_mapping", "traits"],
+        "properties": {
+          "char_id": { "type": "string" },
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "visual_mapping": { "type": "string" },
+          "traits": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "world_and_era": {
+      "type": "object",
+      "required": ["setting_location", "era", "atmosphere_preset"],
+      "properties": {
+        "setting_location": { "type": "string" },
+        "era": { "type": "string" },
+        "atmosphere_preset": { "type": "string" }
+      }
+    },
+    "immutable_lore_facts": { "type": "array", "items": { "type": "string" } },
+    "published_parts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["part_number", "episode_id", "events_happened", "ending_state", "cliffhanger_hook"],
+        "properties": {
+          "part_number": { "type": "integer", "minimum": 1 },
+          "episode_id": { "type": "string" },
+          "events_happened": { "type": "array", "items": { "type": "string" } },
+          "ending_state": { "type": "string" },
+          "cliffhanger_hook": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "open_conflicts": { "type": "array", "items": { "type": "string" } },
+    "next_part_plan": {
+      "type": ["object", "null"],
+      "properties": {
+        "part_number": { "type": "integer", "minimum": 1 },
+        "outline": { "type": "string" },
+        "mandatory_recap_points": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

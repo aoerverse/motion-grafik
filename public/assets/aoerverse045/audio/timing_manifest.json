@@ -1,0 +1,137 @@
+[
+  {
+    "id": "vo-01-s1-male-nar",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-01-s1-male-nar.wav",
+    "text": "Pernah ada masa ketika dia merasa hidupnya begitu menyenangkan. Bukan karena semuanya berjalan sempurna. Bukan juga karena dia memiliki banyak hal. Tapi karena ada seseorang yang membuat hal-hal sederhana terasa begitu berarti. Bahkan hari yang melelahkan pun bisa berubah menyenangkan hanya karena mereka menghabiskan waktu bersama.",
+    "durationSec": 20.94,
+    "durationFrames": 629
+  },
+  {
+    "id": "vo-02-s1-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-02-s1-female.wav",
+    "text": "Kamu kenapa sih? Dari tadi senyum-senyum sendiri.",
+    "durationSec": 3.36,
+    "durationFrames": 101
+  },
+  {
+    "id": "vo-03-s1-male-dlg",
+    "voice": "Charon",
+    "mode": "flashback",
+    "file": "vo-03-s1-male-dlg.wav",
+    "text": "Nggak apa-apa. Senang aja.",
+    "durationSec": 1.86,
+    "durationFrames": 56
+  },
+  {
+    "id": "vo-04-s2-male-nar-a",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-04-s2-male-nar-a.wav",
+    "text": "Ada sesuatu yang berubah dalam dirinya sejak mengenal perempuan itu. Dia yang biasanya jarang bercerita, jadi punya banyak hal untuk dibagikan. Dia yang biasanya malas keluar, tiba-tiba selalu punya alasan untuk pergi. Bahkan hal-hal yang dulu terasa biasa saja, sekarang selalu punya cerita.",
+    "durationSec": 19.26,
+    "durationFrames": 578
+  },
+  {
+    "id": "vo-05-s2-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-05-s2-female.wav",
+    "text": "Aku suka kalau kamu lagi banyak cerita begini.",
+    "durationSec": 2.68,
+    "durationFrames": 81
+  },
+  {
+    "id": "vo-06-s2-male-nar-b",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-06-s2-male-nar-b.wav",
+    "text": "Dan tanpa disadari, dia mulai menyukai satu hal yang sebelumnya nggak pernah dia pikirkan. Dirinya sendiri. Bukan karena dia berubah menjadi orang lain. Tapi karena bersama perempuan itu, dia merasa nyaman menjadi dirinya sendiri.",
+    "durationSec": 13.14,
+    "durationFrames": 395
+  },
+  {
+    "id": "vo-07-s3-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-07-s3-female.wav",
+    "text": "Besok kita ke sana, yuk.",
+    "durationSec": 1.5,
+    "durationFrames": 45
+  },
+  {
+    "id": "vo-08-s3-male-dlg",
+    "voice": "Charon",
+    "mode": "flashback",
+    "file": "vo-08-s3-male-dlg.wav",
+    "text": "Ke mana aja, asal sama kamu.",
+    "durationSec": 2.16,
+    "durationFrames": 65
+  },
+  {
+    "id": "vo-09-s3-male-nar",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-09-s3-male-nar.wav",
+    "text": "Dulu, mereka nggak membutuhkan alasan besar untuk merasa bahagia. Kadang cukup makan bersama. Kadang cukup mendengar cerita tentang hari yang sudah dilewati. Atau sekadar menemani satu sama lain sampai tertidur saat menelepon. Mungkin bagi orang lain, semua itu terlihat biasa. Tapi baginya, justru hal-hal seperti itulah yang membuat sebuah hubungan terasa istimewa.",
+    "durationSec": 21.62,
+    "durationFrames": 649
+  },
+  {
+    "id": "vo-10-s4-male-nar",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-10-s4-male-nar.wav",
+    "text": "Tapi waktu terus berjalan. Dan ternyata, nggak semua hal bisa tetap sama. Ada masa ketika percakapan mulai berkurang. Tawa yang dulu mudah muncul, perlahan semakin jarang terdengar. Mereka masih saling mengenal. Masih tahu kebiasaan masing-masing. Tapi entah sejak kapan, rasanya sudah nggak seperti dulu.",
+    "durationSec": 18.9,
+    "durationFrames": 567
+  },
+  {
+    "id": "vo-11-s4-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-11-s4-female.wav",
+    "text": "Kamu masih ingat nggak waktu kita pertama kali pergi bareng?",
+    "durationSec": 3.02,
+    "durationFrames": 91
+  },
+  {
+    "id": "vo-12-s4-male-dlg",
+    "voice": "Charon",
+    "mode": "flashback",
+    "file": "vo-12-s4-male-dlg.wav",
+    "text": "Ingat. Mana mungkin lupa?",
+    "durationSec": 1.9,
+    "durationFrames": 57
+  },
+  {
+    "id": "vo-13-s5-male-nar",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-13-s5-male-nar.wav",
+    "text": "Sekarang, ketika mengingat semuanya, dia menyadari sesuatu. Ternyata yang dia rindukan bukan hanya seseorang. Dia juga merindukan dirinya yang dulu. Dirinya yang mudah tertawa. Yang selalu bersemangat menantikan hari esok. Yang punya banyak cerita, bahkan untuk hal-hal paling sederhana.",
+    "durationSec": 16.46,
+    "durationFrames": 494
+  },
+  {
+    "id": "vo-14-s5-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-14-s5-female.wav",
+    "text": "Aku senang kalau kamu bahagia.",
+    "durationSec": 1.84,
+    "durationFrames": 56
+  },
+  {
+    "id": "vo-15-s6-male-end",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-15-s6-male-end.wav",
+    "text": "Mungkin memang ada orang-orang yang pernah hadir dalam hidup kita... dan tanpa sadar, mereka ikut memperkenalkan kita pada versi diri yang selama ini belum pernah kita kenal. Dia nggak tahu apakah suatu hari nanti akan merasakan kebahagiaan yang sama. Tapi ada satu hal yang masih dia ingat. Dulu, dia pernah menjadi seseorang yang begitu bahagia. Dan untuk itu... dia akan selalu berterima kasih.",
+    "durationSec": 21.3,
+    "durationFrames": 639
+  }
+]

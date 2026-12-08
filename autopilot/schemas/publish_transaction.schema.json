@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/publish_transaction.schema.json",
+  "title": "PublishTransaction",
+  "type": "object",
+  "required": [
+    "transaction_id",
+    "publish_idempotency_key",
+    "platform",
+    "mode",
+    "state",
+    "publish_id",
+    "user_publish_consent",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "transaction_id": { "type": "string" },
+    "publish_idempotency_key": { "type": "string" },
+    "platform": { "type": "string", "const": "tiktok" },
+    "mode": { "type": "string", "enum": ["INBOX_DRAFT", "DIRECT_POST"] },
+    "state": {
+      "type": "string",
+      "enum": [
+        "IDLE",
+        "PENDING_INIT",
+        "INIT_REQUEST_SENT_UNKNOWN",
+        "NEEDS_HUMAN_RECONCILIATION",
+        "INIT_CREATED",
+        "UPLOADED_UNCONFIRMED",
+        "CONFIRMED_INBOX",
+        "CONFIRMED_PUBLISHED",
+        "FAILED_TERMINAL"
+      ]
+    },
+    "publish_id": { "type": ["string", "null"] },
+    "tiktok_video_id": { "type": ["string", "null"] },
+    "user_publish_consent": { "type": ["object", "null"] },
+    "created_at": { "type": "string" },
+    "updated_at": { "type": "string" },
+    "error_message": { "type": ["string", "null"] }
+  }
+}

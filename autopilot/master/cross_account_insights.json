@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-06T07:27:42.002Z",
+  "policy": {
+    "master_can_mutate_account_dna": false,
+    "require_account_experiment_or_human_approval": true
+  },
+  "patterns": [],
+  "recommendations": []
+}

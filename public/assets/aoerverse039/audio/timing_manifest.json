@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vo-01-hook",
+    "pill": "01 · JALUR TERCEPAT",
+    "file": "vo-01-hook.wav",
+    "text": "Ada hari di mana semua rencana sudah lu susun rapi. Jalurnya kelihatan lurus, mulus, dan paling cepat buat sampai. Tapi tepat sebelum lu melangkah jauh... ada penghalang yang memaksa lu berhenti dan mengambil jalan memutar.",
+    "durationSec": 15.07,
+    "durationFrames": 453
+  },
+  {
+    "id": "vo-02-frustration",
+    "pill": "02 · RASA KESAL",
+    "file": "vo-02-frustration.wav",
+    "text": "Wajar banget kalau rasanya kesal. Jalur memutar itu jauh lebih sepi, lebih terjal, dan bikin lu merasa tertinggal sementara orang lain seolah melesat lebih dulu.",
+    "durationSec": 12.24,
+    "durationFrames": 368
+  },
+  {
+    "id": "vo-03-low-view",
+    "pill": "03 · SUDUT PANDANG RENDAH",
+    "file": "vo-03-low-view.wav",
+    "text": "Soalnya dari bawah sini, mata kita cuma bisa melihat beberapa meter ke depan. Kita cuma melihat apa yang tertunda... tapi kita gak pernah bisa melihat bahaya apa yang sedang mengintai di ujung jalan lurus itu.",
+    "durationSec": 11.77,
+    "durationFrames": 354
+  },
+  {
+    "id": "vo-04-high-reveal",
+    "pill": "04 · DARI KETINGGIAN",
+    "file": "vo-04-high-reveal.wav",
+    "text": "Baru setelah lu capek mendaki jalur memutar dan sampai di tempat yang lebih tinggi, kabutnya pelan-pelan terbuka. Dari atas sana lu sadar... jembatan lurus yang dulu lu kejar mati-matian, ternyata terputus tepat di atas jurang.",
+    "durationSec": 14.38,
+    "durationFrames": 432
+  },
+  {
+    "id": "vo-05-protection",
+    "pill": "05 · PENUNDAAN YANG MELINDUNGI",
+    "file": "vo-05-protection.wav",
+    "text": "Jadi kalau hari ini jalanmu terasa diputar jauh atau rencanamu tertahan sebentar, jangan buru-buru membenci keterlambatan itu. Kadang semesta memperlambat langkahmu... bukan untuk menghukum, tapi buat menyelamatkan.",
+    "durationSec": 17.16,
+    "durationFrames": 515
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "vo-01-hook",
+    "file": "vo-01-hook.wav",
+    "durationSec": 12.68,
+    "frames30": 381,
+    "text": "Pernah nggak, lu ada di ruangan gelap gulita yang mata lu sendiri hampir nggak bisa lihat apa-apa... tapi pas lu foto pakai Night Mode di kamera HP, hasilnya tiba-tiba terang benderang seolah ada lampu rahasia yang menyala?"
+  },
+  {
+    "id": "vo-02-physics",
+    "file": "vo-02-physics.wav",
+    "durationSec": 19.32,
+    "frames30": 580,
+    "text": "Secara fisika, ini kelihatan mustahil. Sensor kamera HP itu ukurannya cuma sekecil biji jagung. Kalau cuma menaikkan ISO atau sensitivitas digital, sinyalnya bakal rusak dan foto lu dipenuhi bintik semut atau digital noise. Kalau shutter dibuka lama, getaran tangan lu satu milimeter aja bakal bikin fotonya blur total."
+  },
+  {
+    "id": "vo-03-pixel-binning",
+    "file": "vo-03-pixel-binning.wav",
+    "durationSec": 24.48,
+    "frames30": 735,
+    "text": "Trik pertama ada di tingkat sensor: Pixel Binning. Kamera HP modern dengan sensor 50 atau 200 megapixel punya piksel yang sangat mikroskopis. Di tempat gelap, prosesor menggabungkan empat atau sembilan piksel kecil menjadi satu super-piksel raksasa. Area tangkapan cahaya melonjak hingga empat ratus persen tanpa perlu lensa raksasa."
+  },
+  {
+    "id": "vo-04-stacking",
+    "file": "vo-04-stacking.wav",
+    "durationSec": 24.76,
+    "frames30": 743,
+    "text": "Trik kedua adalah rahasia terbesarnya: Multi-Frame Stacking. Pas HP lu minta lu 'Tahan 3 Detik', dia sebenarnya BUKAN mengambil satu foto lambat. Sensor menangkap sepuluh sampai tiga puluh foto berbeda kecepatan dalam sekejap. Frame eksposur cepat untuk menyelamatkan lampu agar tidak silau, dan frame eksposur lambat untuk menyedot detail bayangan gelap."
+  },
+  {
+    "id": "vo-05-alignment-ai",
+    "file": "vo-05-alignment-ai.wav",
+    "durationSec": 18.16,
+    "frames30": 545,
+    "text": "Di saat yang sama, sensor OIS menggerakkan lensa dengan magnet mikro melawan getaran tanganmu. Chip AI kemudian menyejajarkan setiap frame sampai ke tingkat sub-piksel, menghapus objek bergerak dengan anti-ghosting, dan merata-rata noise acak hingga saling meniadakan menjadi nol."
+  },
+  {
+    "id": "vo-06-closing",
+    "file": "vo-06-closing.wav",
+    "durationSec": 14.12,
+    "frames30": 424,
+    "text": "Kamera HP lu nggak menciptakan cahaya gaib. Dia merekonstruksi kenyataan lewat matematika dan komputasi fotografi modern. Ini adalah AOERTECH. Sampai jumpa di cetak biru berikutnya."
+  }
+]

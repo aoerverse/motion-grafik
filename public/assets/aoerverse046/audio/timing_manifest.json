@@ -1,0 +1,146 @@
+[
+  {
+    "id": "vo-01-s1-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-01-s1-male.wav",
+    "text": "Dulu, mereka pernah menjadi dua orang yang saling mencari. Ada banyak hal yang mereka lakukan bersama. Menceritakan hari yang melelahkan, merencanakan akhir pekan, sampai membicarakan hal-hal kecil yang mungkin nggak akan diingat orang lain. Mereka pernah punya dunia kecil yang hanya dimengerti oleh keduanya.",
+    "durationSec": 17.62,
+    "durationFrames": 529
+  },
+  {
+    "id": "vo-02-s1-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-02-s1-female.wav",
+    "text": "Aku harap kita bisa terus begini, ya.",
+    "durationSec": 1.96,
+    "durationFrames": 59
+  },
+  {
+    "id": "vo-03-s1-male-end",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-03-s1-male-end.wav",
+    "text": "Dan saat itu, dia juga menginginkan hal yang sama.",
+    "durationSec": 3.22,
+    "durationFrames": 97
+  },
+  {
+    "id": "vo-04-s2-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-04-s2-female.wav",
+    "text": "Kayaknya sekarang semuanya udah beda, ya.",
+    "durationSec": 3.06,
+    "durationFrames": 92
+  },
+  {
+    "id": "vo-05-s2-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-05-s2-male.wav",
+    "text": "Mereka pernah mencoba mempertahankan semuanya. Tapi ada hal-hal yang ternyata nggak bisa diselesaikan hanya dengan saling mencintai. Pada akhirnya, mereka memilih jalan masing-masing. Bukan karena semua perasaan tiba-tiba hilang. Tapi karena terkadang, dua orang bisa saling menyayangi dan tetap nggak bisa berjalan bersama.",
+    "durationSec": 18.2,
+    "durationFrames": 546
+  },
+  {
+    "id": "vo-06-s3-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-06-s3-male.wav",
+    "text": "Setelah itu, hidup tetap berjalan. Dia mulai terbiasa melakukan banyak hal sendirian. Pergi ke tempat yang dulu mereka datangi bersama. Mencoba hal-hal baru. Bahkan mulai menemukan kebahagiaan dari sesuatu yang sebelumnya nggak pernah dia lakukan.",
+    "durationSec": 15.88,
+    "durationFrames": 477
+  },
+  {
+    "id": "vo-07-s3-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-07-s3-female.wav",
+    "text": "Aku juga sekarang udah mulai terbiasa. Tapi ada beberapa lagu yang masih aku lewati. Ada beberapa tempat yang masih aku hindari. Bukan karena aku nggak bahagia sekarang. Hanya saja, beberapa kenangan masih terasa terlalu dekat.",
+    "durationSec": 13.84,
+    "durationFrames": 416
+  },
+  {
+    "id": "vo-08-s4-male-a",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-08-s4-male-a.wav",
+    "text": "Sesekali, mereka masih melihat kabar satu sama lain. Melihat foto baru. Melihat tempat yang dikunjungi. Melihat bagaimana kehidupan masing-masing ternyata tetap berjalan. Dan mungkin, tanpa diketahui siapa pun... mereka masih sesekali bertanya-tanya bagaimana keadaan orang yang dulu begitu dekat dengan mereka.",
+    "durationSec": 17.76,
+    "durationFrames": 533
+  },
+  {
+    "id": "vo-09-s4-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-09-s4-female.wav",
+    "text": "Dia sekarang baik-baik aja, ya?",
+    "durationSec": 1.98,
+    "durationFrames": 60
+  },
+  {
+    "id": "vo-10-s4-male-b",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-10-s4-male-b.wav",
+    "text": "Pertanyaan sederhana. Yang bahkan mungkin nggak akan pernah mendapatkan jawaban langsung.",
+    "durationSec": 5.56,
+    "durationFrames": 167
+  },
+  {
+    "id": "vo-11-s5-female-a",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-11-s5-female-a.wav",
+    "text": "Kalau suatu hari kita ketemu lagi, kira-kira bakal gimana, ya?",
+    "durationSec": 3.68,
+    "durationFrames": 111
+  },
+  {
+    "id": "vo-12-s5-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-12-s5-male.wav",
+    "text": "Mungkin mereka akan saling tersenyum. Mungkin bertanya kabar. Mungkin tertawa sebentar, mengingat sesuatu yang pernah terjadi. Atau mungkin hanya saling lewat, seperti dua orang yang pernah mengenal satu sama lain.",
+    "durationSec": 11.14,
+    "durationFrames": 335
+  },
+  {
+    "id": "vo-13-s5-female-b",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-13-s5-female-b.wav",
+    "text": "Aku nggak tahu apakah kita bisa kembali seperti dulu. Tapi kadang aku masih berharap kita bisa bertemu lagi.",
+    "durationSec": 7.38,
+    "durationFrames": 222
+  },
+  {
+    "id": "vo-14-s6-male-a",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-14-s6-male-a.wav",
+    "text": "Sekarang, mereka punya kehidupan masing-masing. Mungkin suatu hari nanti, mereka akan benar-benar melupakan semuanya. Atau mungkin, kenangan itu akan tetap menjadi bagian kecil dari perjalanan hidup mereka.",
+    "durationSec": 12.36,
+    "durationFrames": 371
+  },
+  {
+    "id": "vo-15-s6-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-15-s6-female.wav",
+    "text": "Aku harap kamu bahagia.",
+    "durationSec": 2.08,
+    "durationFrames": 63
+  },
+  {
+    "id": "vo-16-s6-male-end",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-16-s6-male-end.wav",
+    "text": "Dan mungkin, itulah satu-satunya hal yang masih bisa mereka harapkan untuk satu sama lain. Bukan harus kembali bersama. Bukan harus mengulang semuanya. Hanya berharap, jika suatu hari takdir mempertemukan mereka lagi... mereka sudah menjadi dua orang yang jauh lebih baik dari sebelumnya.",
+    "durationSec": 15.22,
+    "durationFrames": 457
+  }
+]

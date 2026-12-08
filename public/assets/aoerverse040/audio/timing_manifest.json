@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vo-01-ordinary",
+    "pill": "01 · TERLALU BIASA",
+    "file": "vo-01-ordinary.wav",
+    "text": "Ada hari-hari yang waktu kita jalani, rasanya cuma numpang lewat. Duduk di tempat sederhana, ngobrol ngalor-ngidul sampai larut, atau jalan pulang sore tanpa ada kejadian besar. Saking tenangnya... kita bahkan gak kepikiran buat mencatat hari itu sebagai sesuatu yang istimewa.",
+    "durationSec": 17.76,
+    "durationFrames": 533
+  },
+  {
+    "id": "vo-02-forward",
+    "pill": "02 · MATA KE DEPAN",
+    "file": "vo-02-forward.wav",
+    "text": "Soalnya di kepala kita, hari terbaik itu selalu digambarkan ada di masa depan. Nunggu target ini tembus, nunggu hidup lebih mapan, baru nanti kita boleh merasa cukup. Akibatnya, momen yang sedang ada di depan mata cuma dianggap ruang tunggu yang harus cepat-cepat dilewati.",
+    "durationSec": 17.57,
+    "durationFrames": 528
+  },
+  {
+    "id": "vo-03-distance",
+    "pill": "03 · SUARA YANG MENJAUH",
+    "file": "vo-03-distance.wav",
+    "text": "Baru bertahun-tahun kemudian, pas semuanya pelan-pelan berubah... meja itu gak lagi seramai dulu, semua orang mulai sibuk mengejar jalan masing-masing, kita mendadak kangen sama hal-hal paling sepele yang dulu bahkan gak pernah kita perhatikan.",
+    "durationSec": 16.48,
+    "durationFrames": 495
+  },
+  {
+    "id": "vo-04-hindsight",
+    "pill": "04 · CAHAYA DARI BELAKANG",
+    "file": "vo-04-hindsight.wav",
+    "text": "Dalam psikologi, otak memang jarang menandai kebahagiaan yang tenang saat sedang berlangsung. Karena gak ada drama dan gak ada bahaya, hari-hari itu lewat tanpa alarm. Baru setelah waktu memberi jarak... ingatan kita menyalakan cahayanya dari belakang.",
+    "durationSec": 16.24,
+    "durationFrames": 488
+  },
+  {
+    "id": "vo-05-present",
+    "pill": "05 · SEBELUM JADI KENANGAN",
+    "file": "vo-05-present.wav",
+    "text": "Barangkali, hari-hari yang sekarang lagi terasa datar dan biasa aja... suatu saat nanti justru jadi masa yang paling pengen kita kunjungi lagi. Jadi sebelum semuanya berubah jadi kenangan... pelankan sedikit langkahmu hari ini, dan rasakan hangatnya.",
+    "durationSec": 19.32,
+    "durationFrames": 580
+  }
+]

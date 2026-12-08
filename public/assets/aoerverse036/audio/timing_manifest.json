@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vo-01-hook",
+    "pill": "01 · CUMA HOKI",
+    "file": "vo-01-hook.wav",
+    "text": "Aneh ya... setiap kali lu berhasil menyelesaikan sesuatu, proyek gol, hasil kerja memuaskan, atau dipuji orang... reaksi pertama di kepala lu justru bilang, Ah, kebetulan aja. Lagi hoki. Tapi giliran gagal sekali saja, suara di kepala langsung yakin seratus persen kalau lu memang gak mampu.",
+    "durationSec": 19.03,
+    "durationFrames": 571
+  },
+  {
+    "id": "vo-02-double-standard",
+    "pill": "02 · STANDAR GANDA",
+    "file": "vo-02-double-standard.wav",
+    "text": "Kita sering punya standar ganda terhadap diri sendiri. Semua keberhasilan kita anggap faktor luar... karena situasinya pas, karena dibantu orang, atau cuma lagi beruntung. Tapi setiap kegagalan kita anggap bukti mutlak tentang siapa kita sebenarnya.",
+    "durationSec": 16.08,
+    "durationFrames": 483
+  },
+  {
+    "id": "vo-03-impostor",
+    "pill": "03 · IMPOSTOR PHENOMENON",
+    "file": "vo-03-impostor.wav",
+    "text": "Dalam psikologi, ini disebut Impostor Phenomenon. Otak terus merasa seperti penipu yang suatu hari nanti bakal ketahuan kalau sebenarnya gak sepintar yang orang lain kira. Padahal faktanya, orang yang benar-benar gak mampu justru jarang mempertanyakan kemampuannya sendiri.",
+    "durationSec": 16.88,
+    "durationFrames": 507
+  },
+  {
+    "id": "vo-04-learning-trap",
+    "pill": "04 · JEBAKAN BELAJAR",
+    "file": "vo-04-learning-trap.wav",
+    "text": "Semakin banyak hal yang lu pelajari, semakin lu sadar betapa luasnya hal yang belum lu tahu. Lu membandingkan isi kepalamu yang penuh ragu... dengan tampilan luar orang lain yang kelihatan serba yakin. Jadi wajar kalau lu selalu merasa kurang.",
+    "durationSec": 15.84,
+    "durationFrames": 476
+  },
+  {
+    "id": "vo-05-proof",
+    "pill": "05 · BUKTI NYATA",
+    "file": "vo-05-proof.wav",
+    "text": "Keberuntungan mungkin bisa membukakan satu pintu. Tapi gak ada orang yang bisa bertahan sejauh ini hanya karena kebetulan terus-menerus. Lain kali suara ragu itu datang lagi, ingat satu hal... kalau lu memang gak mampu, lu gak akan pernah sampai di titik ini.",
+    "durationSec": 17.22,
+    "durationFrames": 517
+  }
+]

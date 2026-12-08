@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/baseline.schema.json",
+  "title": "PreStep2IntegrityBaseline",
+  "description": "Separated SHA-256 baseline dividing protected existing workspace files from newly created Autopilot Step 1/1.1 files.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "scope",
+    "protected_existing_files",
+    "autopilot_step1_files"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "generated_at": { "type": "string" },
+    "scope": { "type": "object" },
+    "protected_existing_files": {
+      "type": "object",
+      "required": ["total_files", "total_bytes", "files"],
+      "properties": {
+        "total_files": { "type": "integer", "minimum": 1 },
+        "total_bytes": { "type": "integer", "minimum": 1 },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["path", "group", "bytes", "mtime", "sha256"],
+            "properties": {
+              "path": { "type": "string" },
+              "group": { "type": "string" },
+              "bytes": { "type": "integer", "minimum": 0 },
+              "mtime": { "type": "string" },
+              "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+            }
+          }
+        }
+      }
+    },
+    "autopilot_step1_files": {
+      "type": "object",
+      "required": ["total_files", "total_bytes", "files"],
+      "properties": {
+        "total_files": { "type": "integer", "minimum": 1 },
+        "total_bytes": { "type": "integer", "minimum": 1 },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["path", "bytes", "mtime", "sha256"],
+            "properties": {
+              "path": { "type": "string" },
+              "bytes": { "type": "integer", "minimum": 0 },
+              "mtime": { "type": "string" },
+              "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

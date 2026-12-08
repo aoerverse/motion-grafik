@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoertech",
+  "episodes": [
+    {
+      "episode_id": "AOERTECH-Profile",
+      "composition_id": "AOERTECH-Profile",
+      "account_id": "aoertech",
+      "title": "AOERTECH Brand Profile Picture (1080x1080 Square)",
+      "slug": null,
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERTECH Brand Profile Picture (1080x1080 Square)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "tech_blueprint",
+      "specs": {
+        "duration_in_frames": 30,
+        "duration_sec": 1,
+        "fps": 30,
+        "width": 1080,
+        "height": 1080
+      },
+      "assets": {
+        "source_tsx": "src/shared/TechBlueprint.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": null,
+        "render_mp4_path": null,
+        "render_bytes": null,
+        "render_mtime": null
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L836",
+          "src/Composition.tsx#L53",
+          "src/shared/TechBlueprint.tsx",
+          "output/aoertech/profile-aoertech.png"
+        ],
+        "notes": "Component AOERTECHProfilePicture verified in src/shared/TechBlueprint.tsx; rendered output is PNG (output/aoertech/profile-aoertech.png), not MP4. Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERTECH-001",
+      "composition_id": "AOERTECH-001",
+      "account_id": "aoertech",
+      "title": "AOERTECH EP001 — Cara Kerja PC Gaming",
+      "slug": "cara-kerja-pc-gaming",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERTECH EP001 — Cara Kerja PC Gaming",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "tech_blueprint",
+      "specs": {
+        "duration_in_frames": 3220,
+        "duration_sec": 107.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERTECH001.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoertech/AOERTECH-EP001-cara-kerja-pc-gaming.mp4",
+        "render_bytes": 8627019,
+        "render_mtime": "2026-11-22T04:42:10.970Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L846",
+          "src/compositions/AOERTECH001.tsx",
+          "output/aoertech/AOERTECH-EP001-cara-kerja-pc-gaming.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERTECH-002",
+      "composition_id": "AOERTECH-002",
+      "account_id": "aoertech",
+      "title": "AOERTECH EP002 — Kamera Depan HP vs Cermin",
+      "slug": "kamera-depan-vs-cermin",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERTECH EP002 — Kamera Depan HP vs Cermin",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "tech_blueprint",
+      "specs": {
+        "duration_in_frames": 3370,
+        "duration_sec": 112.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERTECH002.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoertech/AOERTECH-EP002-kamera-depan-vs-cermin.mp4",
+        "render_bytes": 8450322,
+        "render_mtime": "2026-11-22T05:27:19.546Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L861",
+          "src/compositions/AOERTECH002.tsx",
+          "output/aoertech/AOERTECH-EP002-kamera-depan-vs-cermin.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERTECH-003",
+      "composition_id": "AOERTECH-003",
+      "account_id": "aoertech",
+      "title": "AOERTECH EP003 — Kamera HP di Tempat Gelap",
+      "slug": "kamera-hp-tempat-gelap",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERTECH EP003 — Kamera HP di Tempat Gelap",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "tech_blueprint",
+      "specs": {
+        "duration_in_frames": 3760,
+        "duration_sec": 125.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERTECH003.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoertech003/audio/timing_manifest.json",
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoertech/AOERTECH-EP003-kamera-hp-tempat-gelap.mp4",
+        "render_bytes": 13307908,
+        "render_mtime": "2026-11-22T05:49:30.423Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L876",
+          "src/compositions/AOERTECH003.tsx",
+          "output/aoertech/AOERTECH-EP003-kamera-hp-tempat-gelap.mp4",
+          "public/assets/aoertech003/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoerverse",
+  "brand_name": "AOERVERSE",
+  "tagline": "BEYOND WHAT YOU SEE.",
+  "domain_focus": [
+    "human_psychology",
+    "relationships",
+    "emotional_reflection",
+    "everyday_behavior"
+  ],
+  "visual_identity": {
+    "primary_mode": "v3_pure_svg_2d",
+    "secondary_modes": [
+      "v2_surreal_powder_blue",
+      "v2_dark_drama",
+      "v2_editorial_paper",
+      "v2_sidescroll"
+    ],
+    "allowed_shared_modules": [
+      "AOERCharacters2D",
+      "AOEREnvironments2D",
+      "Surreal2D",
+      "DarkDrama2D",
+      "BreakupScenes2D",
+      "EditorialPaper2D",
+      "SideScroll2D",
+      "SafeZone"
+    ],
+    "forbidden_patterns": [
+      "stickman_figures",
+      "raw_unframed_stock_photos",
+      "hardcoded_top_header_scrim"
+    ],
+    "allow_custom_tsx_route": true,
+    "outro_lockup": "AOERVERSEMinimalLockup",
+    "palette_summary": {
+      "v3": "Ink Charcoal #181C24, Slate #4A5565, Cream #F5EFE4, Warm Gold #D4A857",
+      "v2": "Dusty Powder-Blue #7793AA, Slate-Blue #526C83, Charcoal #14181E, Terracotta-Amber #D97F3E"
+    }
+  },
+  "narration_rules": {
+    "language": "id-ID",
+    "tone": [
+      "intimate",
+      "empathetic",
+      "reflective",
+      "human_conversational"
+    ],
+    "allowed_voices": [
+      "Charon",
+      "Sulafat"
+    ],
+    "supports_dual_voice": true,
+    "forbidden_cliches": [
+      "generic_sermons",
+      "motivational_cliches"
+    ]
+  },
+  "bounded_auto_tuning": {
+    "duration_adjustment_max_delta_sec": 10,
+    "allow_posting_window_shift": true,
+    "allow_hook_weight_tuning": true,
+    "min_experiment_samples_before_tuning": 4
+  },
+  "human_approval_required_for": [
+    "creative_dna_mutation",
+    "visual_identity_change",
+    "major_strategy_shift",
+    "tiktok_direct_post_activation",
+    "route_b_new_custom_tsx"
+  ]
+}

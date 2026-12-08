@@ -1,0 +1,119 @@
+[
+  {
+    "id": "vo-01-s1-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-01-s1-male.wav",
+    "text": "Dulu aku pikir, kalau kita sudah sepakat untuk berpisah, semuanya akan selesai begitu saja.",
+    "durationSec": 5.54,
+    "durationFrames": 167
+  },
+  {
+    "id": "vo-02-s1-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-02-s1-female.wav",
+    "text": "Ternyata aku salah. Karena setelah kamu pergi, masih banyak hal yang harus aku hadapi sendirian.",
+    "durationSec": 6.58,
+    "durationFrames": 198
+  },
+  {
+    "id": "vo-03-s2-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-03-s2-male.wav",
+    "text": "Aku masih sering ingin mengabarimu ketika sampai rumah.",
+    "durationSec": 3.8,
+    "durationFrames": 114
+  },
+  {
+    "id": "vo-04-s2-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-04-s2-female.wav",
+    "text": "Aku juga masih terbiasa mencari namamu setiap kali membuka ponsel.",
+    "durationSec": 4.42,
+    "durationFrames": 133
+  },
+  {
+    "id": "vo-05-s3-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-05-s3-female.wav",
+    "text": "Pernah beberapa kali aku ingin menghubungimu lagi.",
+    "durationSec": 3.6,
+    "durationFrames": 108
+  },
+  {
+    "id": "vo-06-s3-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-06-s3-male.wav",
+    "text": "Bukan untuk meminta kita kembali. Aku cuma ingin tahu, apakah kamu baik-baik saja.",
+    "durationSec": 5.3,
+    "durationFrames": 159
+  },
+  {
+    "id": "vo-07-s4-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-07-s4-male.wav",
+    "text": "Melihatmu bahagia membuatku ikut tersenyum.",
+    "durationSec": 3.4,
+    "durationFrames": 102
+  },
+  {
+    "id": "vo-08-s4-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-08-s4-female.wav",
+    "text": "Meski diam-diam, aku masih bertanya-tanya apakah sesekali kamu juga mengingatku.",
+    "durationSec": 5.94,
+    "durationFrames": 179
+  },
+  {
+    "id": "vo-09-s5-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-09-s5-female.wav",
+    "text": "Mungkin melepaskan bukan berarti harus melupakan semuanya.",
+    "durationSec": 4.64,
+    "durationFrames": 140
+  },
+  {
+    "id": "vo-10-s5-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-10-s5-male.wav",
+    "text": "Tapi belajar menerima bahwa seseorang yang pernah begitu dekat, sekarang hanya bisa kita kenang.",
+    "durationSec": 6.4,
+    "durationFrames": 192
+  },
+  {
+    "id": "vo-11-s6-female-a",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-11-s6-female-a.wav",
+    "text": "Aku tidak tahu kapan semuanya akan terasa biasa saja.",
+    "durationSec": 3.4,
+    "durationFrames": 102
+  },
+  {
+    "id": "vo-12-s6-male-a",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-12-s6-male-a.wav",
+    "text": "Tapi sekarang aku mulai mengerti...",
+    "durationSec": 2.92,
+    "durationFrames": 88
+  },
+  {
+    "id": "vo-13-s6-female-end",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-13-s6-female-end.wav",
+    "text": "Ternyata melepaskan tidak sesederhana pergi.",
+    "durationSec": 3.38,
+    "durationFrames": 102
+  }
+]

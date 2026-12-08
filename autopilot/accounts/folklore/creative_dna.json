@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "folklore",
+  "brand_name": "FOLKLORE",
+  "tagline": "UNTOLD LEGENDS IN SERIES.",
+  "domain_focus": [
+    "nusantara_folklore",
+    "mythology",
+    "serialized_mysteries",
+    "cultural_legends"
+  ],
+  "visual_identity": {
+    "primary_mode": "atmospheric_shadow_sidescroll",
+    "secondary_modes": [
+      "v2_surreal_night",
+      "anime_mist_atmosphere"
+    ],
+    "allowed_shared_modules": [
+      "SideScroll2D",
+      "Surreal2D",
+      "AnimeTheme",
+      "DarkDrama2D",
+      "SafeZone"
+    ],
+    "forbidden_patterns": [
+      "aoerverse_v3_modern_varsity_hoodies",
+      "tech_blueprint_grids"
+    ],
+    "allow_custom_tsx_route": true,
+    "outro_lockup": "FolkloreSeriesLockup_TBD_or_AOERVERSEMinimalLockup",
+    "palette_summary": {
+      "primary": "Deep Twilight #0A0D14, Mist Slate #2E4054, Lantern Amber #F5BE7C, Silhouette Charcoal #14181E"
+    }
+  },
+  "narration_rules": {
+    "language": "id-ID",
+    "tone": [
+      "mysterious",
+      "storyteller_dramatic",
+      "respectful_to_local_lore",
+      "episodic_cliffhanger"
+    ],
+    "allowed_voices": [
+      "Charon",
+      "Sulafat"
+    ],
+    "supports_dual_voice": true,
+    "forbidden_cliches": [
+      "clickbait_fake_jumpscare",
+      "lore_contradiction"
+    ]
+  },
+  "bounded_auto_tuning": {
+    "duration_adjustment_max_delta_sec": 12,
+    "allow_posting_window_shift": true,
+    "allow_hook_weight_tuning": true,
+    "min_experiment_samples_before_tuning": 4
+  },
+  "human_approval_required_for": [
+    "creative_dna_mutation",
+    "visual_identity_change",
+    "new_folklore_series_bible",
+    "major_strategy_shift",
+    "tiktok_direct_post_activation"
+  ]
+}

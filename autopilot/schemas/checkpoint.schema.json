@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/checkpoint.schema.json",
+  "title": "JobAndPublishCheckpoint",
+  "description": "Job recovery checkpoint, TTS chunk-aware cache metadata, and TikTok publishing idempotency state.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "job_id",
+    "account_id",
+    "episode_id",
+    "current_checkpoint",
+    "status",
+    "retry_count",
+    "max_retries",
+    "checkpoints",
+    "tts_cache_entries",
+    "publish_state"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "job_id": { "type": "string" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "episode_id": { "type": "string" },
+    "current_checkpoint": {
+      "type": "string",
+      "enum": [
+        "CP0_QUEUED",
+        "CP1_TOPIC_CHECKED",
+        "CP2_RESEARCH_VERIFIED",
+        "CP3_SCRIPT_ASSIGNED",
+        "CP4_STORYBOARD_READY",
+        "CP5_VO_GENERATED",
+        "CP6_COMPILED",
+        "CP7_RENDERED",
+        "CP8_QC_PASSED",
+        "CP9_PUBLISHED",
+        "CP10_ANALYTICS_SYNCED"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "running",
+        "completed",
+        "paused_needs_evaluation",
+        "paused_needs_human_approval",
+        "needs_human_reconciliation",
+        "failed_recoverable",
+        "blocked_hard"
+      ]
+    },
+    "retry_count": { "type": "integer", "minimum": 0 },
+    "max_retries": { "type": "integer", "minimum": 1 },
+    "checkpoints": { "type": "object" },
+    "tts_cache_entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "segment_id",
+          "cache_key",
+          "provider",
+          "preferred_model",
+          "actual_model_used",
+          "strict_model_match",
+          "voice_name",
+          "mode",
+          "audio_params",
+          "processor_version",
+          "wav_path",
+          "file_sha256",
+          "riff_valid",
+          "subchunks_found",
+          "duration_sec",
+          "peak_amplitude"
+        ],
+        "properties": {
+          "segment_id": { "type": "string" },
+          "cache_key": { "type": "string" },
+          "provider": { "type": "string" },
+          "preferred_model": { "type": "string" },
+          "actual_model_used": { "type": "string" },
+          "strict_model_match": { "type": "boolean" },
+          "voice_name": { "type": "string" },
+          "mode": { "type": "string" },
+          "audio_params": { "type": "object" },
+          "processor_version": { "type": "string" },
+          "wav_path": { "type": "string" },
+          "file_sha256": { "type": "string" },
+          "riff_valid": { "type": "boolean" },
+          "subchunks_found": { "type": "array", "items": { "type": "string" } },
+          "duration_sec": { "type": "number" },
+          "peak_amplitude": { "type": "number" }
+        }
+      }
+    },
+    "publish_state": {
+      "type": "object",
+      "required": [
+        "state",
+        "publish_idempotency_key",
+        "publish_id",
+        "user_publish_consent",
+        "last_reconcile_at"
+      ],
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": [
+            "IDLE",
+            "PENDING_INIT",
+            "INIT_REQUEST_SENT_UNKNOWN",
+            "NEEDS_HUMAN_RECONCILIATION",
+            "INIT_CREATED",
+            "UPLOADED_UNCONFIRMED",
+            "CONFIRMED_INBOX",
+            "CONFIRMED_PUBLISHED",
+            "FAILED_TERMINAL"
+          ]
+        },
+        "publish_idempotency_key": { "type": ["string", "null"] },
+        "publish_id": { "type": ["string", "null"] },
+        "user_publish_consent": {
+          "type": ["object", "null"],
+          "properties": {
+            "consented": { "type": "boolean" },
+            "consented_by": { "type": "string" },
+            "consented_at": { "type": "string" },
+            "publish_mode": { "type": "string" },
+            "privacy_level": { "type": "string" }
+          }
+        },
+        "last_reconcile_at": { "type": ["string", "null"] },
+        "error_message": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

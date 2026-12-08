@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoertech",
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "gl": "angle",
+    "concurrency": 4
+  },
+  "duration_policies": {
+    "quick_mechanism": {
+      "min_sec": 45,
+      "target_sec": 75,
+      "max_sec": 100
+    },
+    "tech_blueprint_deep_dive": {
+      "min_sec": 75,
+      "target_sec": 115,
+      "max_sec": 150
+    }
+  },
+  "tts": {
+    "provider": "gemini_tts",
+    "api_key_env": "GEMINI_API_KEY",
+    "preferred_models": [
+      "gemini-3.8-flash-lite-tts",
+      "gemini-3.1-flash-tts-preview",
+      "gemini-3.8-flash-tts",
+      "gemini-2.5-pro-preview-tts"
+    ],
+    "strict_model_match": false,
+    "default_voices": {
+      "narrator": "Charon"
+    },
+    "audio_params": {
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "bit_depth": 16,
+      "speaking_rate": 1
+    },
+    "processor_version": "wav_cleaner_v1"
+  },
+  "audio_mixing": {
+    "default_enable_music": false,
+    "vo_volume": 0.96,
+    "sfx_volume": 0.16,
+    "bgm_volume": 0.12
+  },
+  "safe_zone": {
+    "profile": "tiktok",
+    "top_inset": 180,
+    "bottom_inset": 420,
+    "left_inset": 80,
+    "right_inset": 160
+  }
+}

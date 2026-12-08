@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoertech",
+  "brand_name": "AOERTECH",
+  "tagline": "HOW THINGS TRULY WORK.",
+  "domain_focus": [
+    "applied_science",
+    "technology_mechanisms",
+    "physics",
+    "computational_systems"
+  ],
+  "visual_identity": {
+    "primary_mode": "technical_blueprint_swiss",
+    "secondary_modes": [
+      "interactive_waveform_schematic"
+    ],
+    "allowed_shared_modules": [
+      "TechBlueprint",
+      "SafeZone",
+      "AudioTimeline"
+    ],
+    "forbidden_patterns": [
+      "aoerverse_v3_romance_characters",
+      "surreal_pastel_drama"
+    ],
+    "allow_custom_tsx_route": true,
+    "outro_lockup": "AOERTECHMinimalLockup",
+    "palette_summary": {
+      "primary": "Deep Navy #070B10 / #0E1520, Slate Blue #8EA8C3, Cyber Orange #FF5A36, Gold Amber #F0AE64"
+    }
+  },
+  "narration_rules": {
+    "language": "id-ID",
+    "tone": [
+      "sharp",
+      "clear",
+      "fact_driven",
+      "conversational_explainer"
+    ],
+    "allowed_voices": [
+      "Charon"
+    ],
+    "supports_dual_voice": false,
+    "forbidden_cliches": [
+      "unverified_sci_fi_claims",
+      "vague_handwaving"
+    ]
+  },
+  "bounded_auto_tuning": {
+    "duration_adjustment_max_delta_sec": 10,
+    "allow_posting_window_shift": true,
+    "allow_hook_weight_tuning": true,
+    "min_experiment_samples_before_tuning": 4
+  },
+  "human_approval_required_for": [
+    "creative_dna_mutation",
+    "visual_identity_change",
+    "major_strategy_shift",
+    "tiktok_direct_post_activation",
+    "route_b_new_custom_tsx"
+  ]
+}

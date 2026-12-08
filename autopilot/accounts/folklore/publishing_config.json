@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "folklore",
+  "platform": "tiktok",
+  "api_integration_status": "unverified_pending_setup",
+  "account_handle": null,
+  "token_env_ref": "TIKTOK_TOKEN_FOLKLORE",
+  "default_publish_mode": "INBOX_DRAFT",
+  "require_user_publish_consent": true,
+  "caption_template": "{series_title} — Part {part_number}\n\n{cliffhanger_tease}",
+  "default_hashtags": [
+    "#folklore",
+    "#legendanusantara",
+    "#ceritarakyat",
+    "#berseri"
+  ],
+  "posting_windows_local": [
+    "20:00",
+    "22:00"
+  ]
+}

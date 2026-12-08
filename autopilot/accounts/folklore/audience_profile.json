@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "folklore",
+  "primary_region": "ID",
+  "language": "id-ID",
+  "age_range": "16-35",
+  "core_triggers": [
+    "curiosity_cliffhanger",
+    "regional_legends",
+    "serialized_continuation",
+    "atmospheric_suspense"
+  ],
+  "pronoun_style": "neutral storyteller (mengajak menyimak kisah)",
+  "preferred_active_hours_local": null,
+  "notes": "Account newly initialized in Step 1; no historical posts yet."
+}

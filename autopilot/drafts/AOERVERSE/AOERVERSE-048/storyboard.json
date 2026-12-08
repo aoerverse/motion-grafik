@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0.0",
+  "episode_id": "AOERVERSE-048",
+  "account_id": "aoerverse",
+  "target_duration_sec": 82,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_zone": "tiktok"
+  },
+  "visual_approach": {
+    "style": "Narrative 2D Illustration (Continuous Split/Pan Storyboard)",
+    "existing_modules": [
+      "src/shared/AOERCharacters2D.tsx (AOERCharacter 'male' with side/front views, AVGoldMonogram)",
+      "src/shared/AOEREnvironments2D.tsx (AOERSkyBackdrop, AVStreetScene, AVHouse2Story, AVSpeechBubble, AVPropItem)",
+      "src/shared/Surreal2D.tsx (AOERVERSEMinimalLockup)",
+      "src/shared/SafeZone.tsx (SAFE_ZONES.tiktok)"
+    ],
+    "new_inline_visual_elements_needed": [
+      "Minimalist 2D Route Map Card (A -> B vs alternative return route B' -> A) in Beat 3",
+      "Minimalist Expectation-vs-Actual Time Bar Diagram in Beat 4"
+    ]
+  },
+  "beats": [
+    {
+      "beat_id": "beat_01_hook",
+      "timestamp": "00:00 - 00:09",
+      "duration_sec_est": 9,
+      "narration": "Sadar nggak, kalau lagi pergi ke suatu tempat, jalan berangkatnya sering terasa lama banget? Tapi pas jalan pulang—padahal jaraknya sama persis—tahu-tahu udah sampai aja.",
+      "visual_description": "Split-screen vertikal simetris: Panel atas berlatar siang terik menampilkan karakter berjalan ke kanan di trotoar sambil berulang kali melirik jam/HP dengan langkah berat dan ikon jam lambat. Panel bawah berlatar senja tenang menampilkan karakter yang sama berjalan ke kiri pulang menuju rumah dengan langkah santai, garis jarak A–B terlihat identik di pembatas tengah.",
+      "characters": [
+        {
+          "panel": "top",
+          "character_id": "male",
+          "view": "side",
+          "facing": "right",
+          "pose": "walk",
+          "expression": "tired",
+          "accessories": ["backpack"],
+          "position_hint": "sidewalk_curb_left_to_center"
+        },
+        {
+          "panel": "bottom",
+          "character_id": "male",
+          "view": "side",
+          "facing": "left",
+          "pose": "walk",
+          "expression": "surprised",
+          "accessories": ["backpack"],
+          "position_hint": "sidewalk_curb_right_to_house"
+        }
+      ],
+      "environment": {
+        "top": "AOERSkyBackdrop(day) + AVStreetScene + AVHouse2Story(far_left)",
+        "bottom": "AOERSkyBackdrop(sunset) + AVStreetScene + AVHouse2Story(left)"
+      },
+      "overlays": [
+        "Center gold divider displaying equal distance badge 'A ↔ B (Jarak Sama)'",
+        "Brief AVSpeechBubble on bottom panel: 'Lho, udah nyampe?'"
+      ],
+      "camera_and_motion": "Panel atas background parallax lambat (terasa terseret); panel bawah background parallax sedikit lebih cepat dan mulus.",
+      "transition_to_next": "Pembatas split-screen menutup ke atas menjadi full-screen single canvas (continuous smooth crossfade 18 frames)."
+    },
+    {
+      "beat_id": "beat_02_common_guess",
+      "timestamp": "00:09 - 00:17",
+      "duration_sec_est": 8,
+      "narration": "Kebanyakan orang mikir: 'Ya wajar, pas pulang kan udah hafal jalannya.' Masuk akal, sih. Tapi ternyata, bukan itu alasannya.",
+      "visual_description": "Karakter berhenti di trotoar dengan pose berpikir (pose='think', expression='confused'). Muncul gelembung pikiran minimal bergambar siluet jalan lurus bertanda ceklis ('Udah hafal?'), lalu gelembung itu retak/dicoret garis amber tipis saat narasi membantah asumsi tersebut.",
+      "characters": [
+        {
+          "character_id": "male",
+          "view": "front",
+          "facing": "right",
+          "pose": "think",
+          "expression": "confused",
+          "thought": "tangle",
+          "position_hint": "center_stage_sidewalk_y1446"
+        }
+      ],
+      "environment": {
+        "backdrop": "AOERSkyBackdrop(day) + AVStreetScene"
+      },
+      "overlays": [
+        "Compact thought card above character: icon jalan + label singkat 'Hafal Rute?' -> disilang halus dengan garis Terracotta-Amber"
+      ],
+      "camera_and_motion": "Gentle push-in 1.00 -> 1.06 ke karakter; thought card pop-in lalu fade.",
+      "transition_to_next": "Thought card melebar secara halus menjadi kartu diagram rute eksperimen."
+    },
+    {
+      "beat_id": "beat_03_experiment",
+      "timestamp": "00:17 - 00:35",
+      "duration_sec_est": 18,
+      "narration": "Tahun 2011, peneliti psikologi Niels van de Ven dan timnya menguji fenomena bernama Return Trip Effect. Peserta disuruh bersepeda pergi, lalu pulangnya diarahkan lewat rute yang sama sekali baru dengan jarak yang persis sama. Hasilnya? Jalan pulang tetap terasa sekitar tujuh belas persen lebih cepat—meski mereka belum pernah lewat rute itu.",
+      "visual_description": "Di setengah atas kanvas tampil diagram peta 2D minimalis: Titik A ke B dihubungkan rute atas (Pergi), lalu Titik B kembali ke A lewat jalur lengkung bawah bertanda 'Rute Baru (Jarak = 100%)'. Karakter tetap berada di panggung bawah menghadap kanan-ke-kiri dengan animasi perjalanan kecil di sepanjang garis rute, dan di kanan diagram muncul indikator '−17% terasa lebih cepat'.",
+      "characters": [
+        {
+          "character_id": "male",
+          "view": "side",
+          "facing": "left",
+          "pose": "walk",
+          "expression": "neutral",
+          "accessories": ["backpack"],
+          "position_hint": "lower_sidewalk_steady_walk"
+        }
+      ],
+      "environment": {
+        "backdrop": "AOERSkyBackdrop(sunset) + AVStreetScene"
+      },
+      "overlays": [
+        "Minimalist 2D Route Card: Path A->B vs Unknown Detour Path B'->A (equal length) + compact badge '-17% lebih cepat'",
+        "Micro caption citation below card: 'van de Ven et al., 2011'"
+      ],
+      "camera_and_motion": "Animasi titik cahaya emas menelusuri rute bawah B'->A lebih mulus; karakter berjalan tenang di latar bawah.",
+      "transition_to_next": "Diagram rute menyusut halus berubah menjadi dua batang perbandingan ekspektasi."
+    },
+    {
+      "beat_id": "beat_04_mechanism",
+      "timestamp": "00:35 - 00:55",
+      "duration_sec_est": 20,
+      "narration": "Jadi bukan soal hafal jalan, tapi soal ekspektasi. Sebelum berangkat, kita cenderung meremehkan waktu tempuh dan terlalu fokus menunggu cepat sampai. Tiap menit rasanya melar. Karena berangkatnya terasa lama, otak langsung menaikkan ekspektasi sebelum pulang. Jadi pas waktunya normal, jalan pulang justru terasa jauh lebih singkat.",
+      "visual_description": "Visualisasi kontras ekspektasi tanpa paragraf teks panjang: Di sisi kiri (Pergi), bar kecil berlabel 'Harapan' meleset jauh dari bar panjang 'Kenyataan', sementara karakter memegang HP mengecek jam berulang kali dengan ekspresi lelah. Di sisi kanan (Pulang), bar 'Ekspektasi Baru' lebih panjang dari bar 'Waktu Normal', karakter menurunkan HP dengan bahu rileks.",
+      "characters": [
+        {
+          "character_id": "male",
+          "view": "front",
+          "facing": "right",
+          "pose": "phone",
+          "expression": "tired",
+          "position_hint": "left_transition_to_right_idle"
+        },
+        {
+          "character_id": "male",
+          "view": "front",
+          "facing": "left",
+          "pose": "idle",
+          "expression": "smile",
+          "position_hint": "second_half_relaxed_stance"
+        }
+      ],
+      "environment": {
+        "backdrop": "AOERSkyBackdrop(sunset -> night transition) + AVStreetScene"
+      },
+      "overlays": [
+        "2D Comparison Bars: Phase 1 (Expectation short vs Actual stretches) -> Phase 2 (Adjusted Expectation long vs Actual feels short)",
+        "Brief bubble in Phase 1: 'Kok belum nyampe?'"
+      ],
+      "camera_and_motion": "Bar waktu kanan memendek secara visual saat ekspektasi baru terkalibrasi; langit perlahan menggelap ke senja malam.",
+      "transition_to_next": "Bar diagram memudar ke atas (fade-up) saat layar beralih ke suasana malam tenang."
+    },
+    {
+      "beat_id": "beat_05_video_study_and_insight",
+      "timestamp": "00:55 - 01:09",
+      "duration_sec_est": 14,
+      "narration": "Bahkan di eksperimen lain, orang yang cuma menonton video perjalanan orang lain pun merasakan hal yang sama. Yang membuat sebuah fase terasa berat sering kali bukan jaraknya—melainkan seberapa sering kita mengecek jam sambil berharap cepat selesai.",
+      "visual_description": "Suasana malam tenang. Karakter duduk santai di bangku/ruang malam menatap bingkai layar minimalis yang memutar siluet orang berjalan kecil; ikon jam dinding di sudut atas perlahan memudar ketika karakter meletakkan HP ke samping (pose='sit_block', unlitPhone=true).",
+      "characters": [
+        {
+          "character_id": "male",
+          "view": "front",
+          "facing": "right",
+          "pose": "sit_block",
+          "expression": "neutral",
+          "unlitPhone": true,
+          "position_hint": "night_bench_center_left"
+        }
+      ],
+      "environment": {
+        "backdrop": "AOERSkyBackdrop(night) + minimal night street bench + quiet glowing screen frame"
+      },
+      "overlays": [
+        "Mini 2D video-frame card showing tiny animated walker (~22% shorter effect)",
+        "Fading clock icon on upper-right (inside safe zone left of x=920)"
+      ],
+      "camera_and_motion": "Slow zoom-in halus ke ekspresi tenang karakter; ikon jam perlahan hilang opasitasnya.",
+      "transition_to_next": "Smooth crossfade ke karakter berjalan santai pulang di jalan malam yang lapang."
+    },
+    {
+      "beat_id": "beat_06_closing_and_outro",
+      "timestamp": "01:09 - 01:22",
+      "duration_sec_est": 13,
+      "narration": "Kadang hidup terasa lama bukan karena jalannya kejauhan. Cuma karena saat pergi kita sibuk menghitung langkah, sementara saat pulang kita akhirnya cuma berjalan.",
+      "visual_description": "Karakter berjalan pelan ke kiri di trotoar malam yang lapang menuju siluet rumah hangat (`AVHouse2Story` dengan jendela menyala lembut), tanpa melihat jam atau HP. Kamera perlahan menjauh (dolly-out 1.00 -> 0.84). Di 3.5 detik terakhir, kanvas bertransisi lembut ke latar Dusty Powder-Blue/Cream dan memunculkan logo vektor resmi `<AOERVERSEMinimalLockup>`.",
+      "characters": [
+        {
+          "character_id": "male",
+          "view": "side",
+          "facing": "left",
+          "pose": "walk",
+          "expression": "smile",
+          "accessories": ["backpack"],
+          "position_hint": "sidewalk_walk_toward_warm_house"
+        }
+      ],
+      "environment": {
+        "backdrop": "AOERSkyBackdrop(night) + AVStreetScene + AVHouse2Story(warm_window_lit)"
+      },
+      "overlays": [
+        "Final 3.5s: Transition to Dusty Powder-Blue -> Cream backdrop (#C7D3DF -> #E1E7ED -> #F2ECE2) + official <AOERVERSEMinimalLockup>"
+      ],
+      "camera_and_motion": "Gentle pull-back zoom-out mengikuti langkah santai pulang hingga fade ke outro lockup.",
+      "transition_to_next": "Fade to official AOERVERSEMinimalLockup outro."
+    }
+  ]
+}

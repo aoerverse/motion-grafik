@@ -1,0 +1,101 @@
+[
+  {
+    "id": "vo-01-s1-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-01-s1-female.wav",
+    "text": "Kalau nanti kita udah sibuk masing-masing, jangan sampai jadi orang asing, ya.",
+    "durationSec": 4.74,
+    "durationFrames": 143
+  },
+  {
+    "id": "vo-02-s1-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-02-s1-male.wav",
+    "text": "Waktu itu, dia menganggap kalimat tersebut hanya sebuah candaan. Mereka masih punya banyak waktu. Masih punya banyak rencana. Dan masih percaya, bahwa beberapa hal akan tetap sama meskipun semuanya berubah.",
+    "durationSec": 12.52,
+    "durationFrames": 376
+  },
+  {
+    "id": "vo-03-s2-male-a",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-03-s2-male-a.wav",
+    "text": "Tapi ternyata, hubungan nggak selalu berakhir karena satu kejadian besar. Kadang, semuanya berubah lewat hal-hal kecil. Obrolan yang mulai jarang. Waktu yang semakin sulit dicari. Dan perasaan yang sebenarnya ingin disampaikan, tapi selalu menunggu waktu yang tepat.",
+    "durationSec": 14.78,
+    "durationFrames": 444
+  },
+  {
+    "id": "vo-04-s2-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-04-s2-female.wav",
+    "text": "Maaf, hari ini nggak jadi, ya. Besok aja.",
+    "durationSec": 2.7,
+    "durationFrames": 81
+  },
+  {
+    "id": "vo-05-s2-male-b",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-05-s2-male-b.wav",
+    "text": "Besok menjadi minggu depan. Minggu depan menjadi entah kapan. Sampai akhirnya, mereka punya begitu banyak hal yang ingin dibicarakan... tapi nggak lagi tahu harus memulainya dari mana.",
+    "durationSec": 10.86,
+    "durationFrames": 326
+  },
+  {
+    "id": "vo-06-s3-female",
+    "voice": "Sulafat",
+    "mode": "present",
+    "file": "vo-06-s3-female.wav",
+    "text": "Menurut kamu... kita masih bisa seperti dulu?",
+    "durationSec": 3.14,
+    "durationFrames": 95
+  },
+  {
+    "id": "vo-07-s3-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-07-s3-male.wav",
+    "text": "Dia ingin menjawab iya. Tapi untuk pertama kalinya, dia nggak yakin dengan jawabannya sendiri. Mereka akhirnya memilih berhenti. Bukan karena semua kenangan itu buruk. Justru karena mereka tahu, pernah ada sesuatu yang benar-benar berarti di antara keduanya.",
+    "durationSec": 14.28,
+    "durationFrames": 429
+  },
+  {
+    "id": "vo-08-s4-male",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-08-s4-male.wav",
+    "text": "Beberapa waktu setelahnya, hidup tetap berjalan. Dia kembali bekerja. Kembali bertemu orang-orang. Kembali melakukan hal-hal yang biasa dilakukan setiap hari. Tapi sesekali, ada bagian kecil dari harinya yang masih terasa seperti milik mereka berdua.",
+    "durationSec": 15.04,
+    "durationFrames": 452
+  },
+  {
+    "id": "vo-09-s5-female",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-09-s5-female.wav",
+    "text": "Kalau ada apa-apa, cerita aja, ya.",
+    "durationSec": 2.28,
+    "durationFrames": 69
+  },
+  {
+    "id": "vo-10-s5-male-a",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-10-s5-male-a.wav",
+    "text": "Dia masih ingat kalimat itu. Dan mungkin, itulah bagian yang paling sulit. Karena sekarang, ketika ada sesuatu yang ingin dia ceritakan... orang yang dulu selalu ingin mendengarnya, sudah bukan tempatnya bercerita lagi.",
+    "durationSec": 12.06,
+    "durationFrames": 362
+  },
+  {
+    "id": "vo-11-s5-male-end",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-11-s5-male-end.wav",
+    "text": "Mungkin memang ada hubungan yang selesai... tapi meninggalkan begitu banyak hal yang belum sempat kita selesaikan.",
+    "durationSec": 6.52,
+    "durationFrames": 196
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vo-01-hook",
+    "pill": "01 · PERANG KEPALA",
+    "file": "vo-01-hook.wav",
+    "text": "Pernah gak, semakin keras lu nyuruh diri sendiri buat melupakan seseorang... wajahnya justru makin sering lewat di kepala? Lu hapus fotonya, lu bisukan akunnya, lu sibukin diri seharian. Tapi pas malam tiba, pikiran lu malah balik lagi ke orang yang sama.",
+    "durationSec": 18.28,
+    "durationFrames": 549
+  },
+  {
+    "id": "vo-02-white-bear",
+    "pill": "02 · EKSPERIMEN 1987",
+    "file": "vo-02-white-bear.wav",
+    "text": "Tahun seribu sembilan ratus delapan puluh tujuh, seorang psikolog bernama Daniel Wegner melakukan eksperimen sederhana. Ia meminta peserta untuk tidak memikirkan satu hal selama lima menit... beruang putih. Hasilnya? Semua peserta justru memikirkan beruang putih hampir setiap menit. Karena semakin dilarang, pikiran itu malah makin berontak.",
+    "durationSec": 25.04,
+    "durationFrames": 752
+  },
+  {
+    "id": "vo-03-ironic-process",
+    "pill": "03 · IRONIC PROCESS",
+    "file": "vo-03-ironic-process.wav",
+    "text": "Dalam psikologi, ini disebut Ironic Process Theory. Saat lu memaksa otak buat melupakan seseorang, otak membagi tugas jadi dua. Satu bagian berusaha mengalihkan perhatian... tapi bagian lain bertugas mengawasi, Gue masih mikirin dia gak ya? Masalahnya, untuk mengecek apakah lu sudah lupa, otak justru harus memanggil kembali ingatannya.",
+    "durationSec": 26.8,
+    "durationFrames": 804
+  },
+  {
+    "id": "vo-04-replay-trap",
+    "pill": "04 · TOMBOL ULANG",
+    "file": "vo-04-replay-trap.wav",
+    "text": "Jadi setiap kali lu bilang gue harus lupa, lu sebenarnya lagi menekan tombol ulang di kepala sendiri. Bukan karena lu gagal move on atau terlalu lemah. Tapi karena lu lagi bertarung melawan cara kerja otakmu sendiri.",
+    "durationSec": 14.28,
+    "durationFrames": 429
+  },
+  {
+    "id": "vo-05-let-pass",
+    "pill": "05 · BIARKAN LEWAT",
+    "file": "vo-05-let-pass.wav",
+    "text": "Satu-satunya cara bikin ingatan itu pelan-pelan mereda... bukan dengan mengusirnya paksa. Biarkan saja dia lewat tanpa perlu dilawan. Karena sesuatu yang tidak lagi diberi perlawanan, lama-lama akan kehilangan suaranya sendiri.",
+    "durationSec": 14.13,
+    "durationFrames": 424
+  }
+]

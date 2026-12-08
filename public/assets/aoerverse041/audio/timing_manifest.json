@@ -1,0 +1,34 @@
+[
+  {
+    "id": "vo-01-kangen",
+    "pill": "01 · KANGEN YANG ANEH",
+    "file": "vo-01-kangen.wav",
+    "text": "Aneh gak sih... pas dulu masih bareng, lu sering nahan capek sampai pengen udahan. Tapi begitu beneran putus, kenapa justru yang datang malah rasa kangen yang gak ketahan?",
+    "durationSec": 10.99,
+    "durationFrames": 330
+  },
+  {
+    "id": "vo-02-filter",
+    "pill": "02 · MEMORI YANG MENYARING",
+    "file": "vo-02-filter.wav",
+    "text": "Dalam psikologi, ini disebut Rosy Retrospection. Setelah jarak tercipta, otak pelan-pelan meredupkan rasa lelah dan pertengkaran dulu... lalu cuma memutar ulang versi paling hangatnya.",
+    "durationSec": 13.4,
+    "durationFrames": 402
+  },
+  {
+    "id": "vo-03-makan",
+    "pill": "03 · BUKAN INGIN MENGULANG LUKA",
+    "file": "vo-03-makan.wav",
+    "text": "Makanya pas lagu lama terputar atau lagi makan sendiri, dada rasanya sesak. Padahal yang lu rindukan bukan lelahnya hubungan itu... melainkan momen manis saat kalian masih terasa paling dekat.",
+    "durationSec": 12.49,
+    "durationFrames": 375
+  },
+  {
+    "id": "vo-04-damai",
+    "pill": "04 · RINDU BUKAN HARUS KEMBALI",
+    "file": "vo-04-damai.wav",
+    "text": "Jadi wajar kalau sesekali masih kepikiran. Merindukan versi hangat seseorang gak selalu berarti lu harus balik ke hubungan yang dulu bikin lu habis. Itu cuma tanda... pernah ada rasa yang tulus di sana.",
+    "durationSec": 13.86,
+    "durationFrames": 416
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/creative_dna.schema.json",
+  "title": "CreativeDNA",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "account_id",
+    "brand_name",
+    "tagline",
+    "domain_focus",
+    "visual_identity",
+    "narration_rules",
+    "bounded_auto_tuning",
+    "human_approval_required_for"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "brand_name": { "type": "string" },
+    "tagline": { "type": "string" },
+    "domain_focus": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "visual_identity": {
+      "type": "object",
+      "required": ["primary_mode", "allowed_shared_modules", "allow_custom_tsx_route", "outro_lockup"],
+      "properties": {
+        "primary_mode": { "type": "string" },
+        "secondary_modes": { "type": "array", "items": { "type": "string" } },
+        "allowed_shared_modules": { "type": "array", "items": { "type": "string" } },
+        "forbidden_patterns": { "type": "array", "items": { "type": "string" } },
+        "allow_custom_tsx_route": { "type": "boolean" },
+        "outro_lockup": { "type": "string" },
+        "palette_summary": { "type": "object" }
+      }
+    },
+    "narration_rules": {
+      "type": "object",
+      "required": ["language", "tone", "allowed_voices", "forbidden_cliches"],
+      "properties": {
+        "language": { "type": "string" },
+        "tone": { "type": "array", "items": { "type": "string" } },
+        "allowed_voices": { "type": "array", "items": { "type": "string" } },
+        "supports_dual_voice": { "type": "boolean" },
+        "forbidden_cliches": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "bounded_auto_tuning": {
+      "type": "object",
+      "required": ["duration_adjustment_max_delta_sec", "allow_posting_window_shift", "allow_hook_weight_tuning"],
+      "properties": {
+        "duration_adjustment_max_delta_sec": { "type": "number", "minimum": 0 },
+        "allow_posting_window_shift": { "type": "boolean" },
+        "allow_hook_weight_tuning": { "type": "boolean" },
+        "min_experiment_samples_before_tuning": { "type": "integer", "const": 4 }
+      }
+    },
+    "human_approval_required_for": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    }
+  }
+}

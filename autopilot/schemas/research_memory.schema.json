@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/research_memory.schema.json",
+  "title": "ResearchMemory",
+  "type": "object",
+  "required": ["schema_version", "account_id", "facts"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fact_id", "topic", "claim", "sources", "verification_status", "verified_at"],
+        "properties": {
+          "fact_id": { "type": "string" },
+          "topic": { "type": "string" },
+          "claim": { "type": "string" },
+          "sources": { "type": "array", "items": { "type": "string" } },
+          "verification_status": { "type": "string", "enum": ["verified", "needs_review", "unverified"] },
+          "verified_at": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

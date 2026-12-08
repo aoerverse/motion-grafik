@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-06T07:27:42.002Z",
+  "managed_accounts": [
+    {
+      "account_id": "aoerverse",
+      "status": "active",
+      "memory_dir": "autopilot/accounts/aoerverse"
+    },
+    {
+      "account_id": "folklore",
+      "status": "initializing",
+      "memory_dir": "autopilot/accounts/folklore"
+    },
+    {
+      "account_id": "aoertech",
+      "status": "active",
+      "memory_dir": "autopilot/accounts/aoertech"
+    }
+  ],
+  "job_queue": [],
+  "quota_guards": {
+    "daily_ai_token_cap": 500000,
+    "daily_tts_char_cap": 60000
+  },
+  "legacy_and_utility_compositions": [
+    {
+      "composition_id": "MF-P001",
+      "component": "AMOLEDExplainer",
+      "duration_in_frames": 1650,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "source": "src/Composition.tsx#L170"
+    },
+    {
+      "composition_id": "MF-P002",
+      "component": "MF002",
+      "duration_in_frames": 2700,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "source": "src/Composition.tsx#L179"
+    },
+    {
+      "composition_id": "MF-P003",
+      "component": "MF003",
+      "duration_in_frames": 4500,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "source": "src/Composition.tsx#L188"
+    }
+  ],
+  "unlinked_disk_outputs": [
+    {
+      "file_path": "output/aoerverse/AOERVERSE-EP001.mp4",
+      "bytes": 15474117,
+      "mtime": "2026-11-06T04:21:50.644Z",
+      "verification_status": "unverified",
+      "note": "Present on disk without matching AOERVERSE-001/002 Composition registration in src/Composition.tsx."
+    },
+    {
+      "file_path": "output/aoerverse/AOERVERSE-EP002.mp4",
+      "bytes": 23684425,
+      "mtime": "2026-11-06T11:19:38.173Z",
+      "verification_status": "unverified",
+      "note": "Present on disk without matching AOERVERSE-001/002 Composition registration in src/Composition.tsx."
+    }
+  ]
+}

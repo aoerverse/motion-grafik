@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoertech",
+  "duplicate_policy": {
+    "dimensions": [
+      "core_topic",
+      "angle",
+      "narrative_structure",
+      "context_and_purpose"
+    ],
+    "cooldown_days": 90,
+    "ambiguous_action": "flag_needs_evaluation"
+  },
+  "covered_topics": [
+    {
+      "episode_id": "AOERTECH-001",
+      "core_topic": "AOERTECH EP001 — Cara Kerja PC Gaming",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERTECH-002",
+      "core_topic": "AOERTECH EP002 — Kamera Depan HP vs Cermin",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    },
+    {
+      "episode_id": "AOERTECH-003",
+      "core_topic": "AOERTECH EP003 — Kamera HP di Tempat Gelap",
+      "angle": null,
+      "narrative_structure": null,
+      "context_and_purpose": null,
+      "recorded_at": "2026-12-06T07:27:42.002Z",
+      "provenance": "migrated_from_disk"
+    }
+  ],
+  "pending_evaluation": [],
+  "curated_backlog": []
+}

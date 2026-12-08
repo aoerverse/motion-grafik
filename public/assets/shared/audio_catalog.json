@@ -1,0 +1,578 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-06T07:45:30.000Z",
+  "policy": {
+    "require_verified_license_for_autopilot": true,
+    "unknown_license_allowed": false
+  },
+  "assets": [
+    {
+      "catalog_id": "aoerverse004-bgm-elementary-piano",
+      "file_path": "public/assets/aoerverse004/audio/bgm-elementary-piano.mp3",
+      "sha256": "d96de6dff88365109714debb612cf8ae34d0d1128f2f46648b1574eea6d3ae6f",
+      "bytes": 3282694,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 136.78,
+      "category": "bgm",
+      "mood": [
+        "warm",
+        "reflective"
+      ],
+      "bpm": null,
+      "creator": "Scott Buckley",
+      "source_url": "https://www.scottbuckley.com.au/library/elementary/",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_type": "CC BY 4.0",
+      "attribution": "'Elementary' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "attribution_required": true,
+      "license_verification_status": "verified",
+      "commercial_usable": true,
+      "autopilot_eligible": true,
+      "eligibility_notes": "Verified CC BY 4.0 (allows commercial use with attribution, license link https://creativecommons.org/licenses/by/4.0/, and notice if edited/trimmed). Local MP3 duration (136.78s / ~2:17) matches official Elementary release.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse004/audio/bgm-elementary-piano.mp3",
+          "public/assets/aoerverse004/ASSET_LICENSES.md",
+          "https://www.scottbuckley.com.au/library/elementary/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse004-sfx-clock-tick",
+      "file_path": "public/assets/aoerverse004/audio/sfx-clock-tick.mp3",
+      "sha256": "8a34f0629770b03283e8e718d709f321428d1db2a09007f8f82a11437a3147bc",
+      "bytes": 121669,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 5.07,
+      "category": "sfx",
+      "mood": [
+        "tense",
+        "temporal"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "CC0",
+      "attribution": null,
+      "attribution_required": false,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "Claimed Wikimedia Commons File:Clock_ticking.ogg (CC0) in aoerverse004/ASSET_LICENSES.md, but lacks direct source URL, creator, and CC0 license URL; downgraded to unverified.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse004/audio/sfx-clock-tick.mp3",
+          "public/assets/aoerverse004/ASSET_LICENSES.md"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse004-sfx-shutter-click",
+      "file_path": "public/assets/aoerverse004/audio/sfx-shutter-click.mp3",
+      "sha256": "dd6ee6bd5a9b42ae8082be81a2ad68ba198158b6b0a68c5502aa8de01f08771f",
+      "bytes": 20732,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 0.86,
+      "category": "sfx",
+      "mood": [
+        "minimal"
+      ],
+      "bpm": null,
+      "creator": "F. Collard",
+      "source_url": null,
+      "license_url": null,
+      "license_type": "CC BY-SA 3.0",
+      "attribution": "File:Canon_T50_shutter_noise.ogg by F. Collard (Wikimedia Commons, CC BY-SA 3.0).",
+      "attribution_required": true,
+      "license_verification_status": "restricted",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "ShareAlike license constraint + SKILL.md advises avoiding shutter click SFX.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse004/audio/sfx-shutter-click.mp3",
+          "public/assets/aoerverse004/ASSET_LICENSES.md",
+          "SKILL.md"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse005-bgm-distant-sun",
+      "file_path": "public/assets/aoerverse005/audio/bgm-distant-sun.mp3",
+      "sha256": "76865001800207b54fc4db1f426fd2019e509e098b6a558d33464a3550486766",
+      "bytes": 5805866,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 224.44,
+      "category": "bgm",
+      "mood": [
+        "minimal"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "No ASSET_LICENSES.md entry found in aoerverse005; marked unverified and blocked from autopilot.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse005/audio/bgm-distant-sun.mp3"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse006-sfx-clock-tick",
+      "file_path": "public/assets/aoerverse006/audio/sfx-clock-tick.mp3",
+      "sha256": "8a34f0629770b03283e8e718d709f321428d1db2a09007f8f82a11437a3147bc",
+      "bytes": 121669,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 5.07,
+      "category": "sfx",
+      "mood": [
+        "tense",
+        "temporal"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "No local ASSET_LICENSES.md in folder; marked unverified until license provenance is confirmed.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse006/audio/sfx-clock-tick.mp3"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse006-sfx-shutter-click",
+      "file_path": "public/assets/aoerverse006/audio/sfx-shutter-click.mp3",
+      "sha256": "dd6ee6bd5a9b42ae8082be81a2ad68ba198158b6b0a68c5502aa8de01f08771f",
+      "bytes": 20732,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 0.86,
+      "category": "sfx",
+      "mood": [
+        "minimal"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "No local ASSET_LICENSES.md in folder; marked unverified until license provenance is confirmed.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse006/audio/sfx-shutter-click.mp3"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse007-ambience-gentle-wind",
+      "file_path": "public/assets/aoerverse007/audio/ambience-gentle-wind.wav",
+      "sha256": "668455ca63208ce984976e03bc9ed9c930871e19c7982adf45496f478bed9ac4",
+      "bytes": 1323044,
+      "format": "wav",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "bits_per_sample": 16,
+      "duration_sec": 15,
+      "category": "ambience",
+      "mood": [
+        "warm",
+        "reflective"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "Unverified license + SKILL.md advises avoiding wind hiss ambience.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse007/audio/ambience-gentle-wind.wav",
+          "SKILL.md"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse007-ambience-night-city",
+      "file_path": "public/assets/aoerverse007/audio/ambience-night-city.wav",
+      "sha256": "fe206b4b6c98fe73836711b965504896d3400a4556afac3b928db55c728b34f4",
+      "bytes": 1323044,
+      "format": "wav",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "bits_per_sample": 16,
+      "duration_sec": 15,
+      "category": "ambience",
+      "mood": [
+        "night",
+        "atmospheric"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "No local ASSET_LICENSES.md in folder; marked unverified until license provenance is confirmed.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse007/audio/ambience-night-city.wav"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse007-ambience-rain-glass",
+      "file_path": "public/assets/aoerverse007/audio/ambience-rain-glass.wav",
+      "sha256": "4b7e9832a3f578d4f5ef790eaeb42b68e59cddfc284c9160c01f14467f011037",
+      "bytes": 1323044,
+      "format": "wav",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "bits_per_sample": 16,
+      "duration_sec": 15,
+      "category": "ambience",
+      "mood": [
+        "rain",
+        "melancholic"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "No local ASSET_LICENSES.md in folder; marked unverified until license provenance is confirmed.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse007/audio/ambience-rain-glass.wav"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse007-sfx-photo-handle",
+      "file_path": "public/assets/aoerverse007/audio/sfx-photo-handle.mp3",
+      "sha256": "dd6ee6bd5a9b42ae8082be81a2ad68ba198158b6b0a68c5502aa8de01f08771f",
+      "bytes": 20732,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 0.86,
+      "category": "sfx",
+      "mood": [
+        "minimal"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "No local ASSET_LICENSES.md in folder; marked unverified until license provenance is confirmed.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse007/audio/sfx-photo-handle.mp3"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse008-ambience-gentle-wind",
+      "file_path": "public/assets/aoerverse008/audio/ambience-gentle-wind.wav",
+      "sha256": "668455ca63208ce984976e03bc9ed9c930871e19c7982adf45496f478bed9ac4",
+      "bytes": 1323044,
+      "format": "wav",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "bits_per_sample": 16,
+      "duration_sec": 15,
+      "category": "ambience",
+      "mood": [
+        "warm",
+        "reflective"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "Unverified license + SKILL.md advises avoiding wind hiss ambience.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse008/audio/ambience-gentle-wind.wav",
+          "SKILL.md"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse008-sfx-clock-tick",
+      "file_path": "public/assets/aoerverse008/audio/sfx-clock-tick.mp3",
+      "sha256": "8a34f0629770b03283e8e718d709f321428d1db2a09007f8f82a11437a3147bc",
+      "bytes": 121669,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 5.07,
+      "category": "sfx",
+      "mood": [
+        "tense",
+        "temporal"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "No local ASSET_LICENSES.md in folder; marked unverified until license provenance is confirmed.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse008/audio/sfx-clock-tick.mp3"
+        ]
+      }
+    },
+    {
+      "catalog_id": "aoerverse008-sfx-photo-handle",
+      "file_path": "public/assets/aoerverse008/audio/sfx-photo-handle.mp3",
+      "sha256": "dd6ee6bd5a9b42ae8082be81a2ad68ba198158b6b0a68c5502aa8de01f08771f",
+      "bytes": 20732,
+      "format": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": null,
+      "bits_per_sample": null,
+      "duration_sec": 0.86,
+      "category": "sfx",
+      "mood": [
+        "minimal"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "No local ASSET_LICENSES.md in folder; marked unverified until license provenance is confirmed.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/aoerverse008/audio/sfx-photo-handle.mp3"
+        ]
+      }
+    },
+    {
+      "catalog_id": "shared-sfx-gentle-pluck",
+      "file_path": "public/assets/shared/sfx/sfx-gentle-pluck.wav",
+      "sha256": "bd31d00e0f71cf8eb941f9f6ce9d9d65f9421ca2dcc0ea23a32a1044f4a36ddd",
+      "bytes": 32684,
+      "format": "wav",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bits_per_sample": 16,
+      "duration_sec": 0.34,
+      "category": "sfx",
+      "mood": [
+        "warm",
+        "reflective"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "Usage documented in animasi1.md, but no origin script, creator, or license proof exists on disk; downgraded to unverified.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/shared/sfx/sfx-gentle-pluck.wav",
+          "animasi1.md"
+        ]
+      }
+    },
+    {
+      "catalog_id": "shared-sfx-silky-transition",
+      "file_path": "public/assets/shared/sfx/sfx-silky-transition.wav",
+      "sha256": "7ada8d7fd54abbcdbe01974871a795d276fe4355a1020f40c001a7c0abd1c870",
+      "bytes": 52844,
+      "format": "wav",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bits_per_sample": 16,
+      "duration_sec": 0.55,
+      "category": "sfx",
+      "mood": [
+        "smooth",
+        "transition"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "Usage documented in animasi1.md, but no origin script, creator, or license proof exists on disk; downgraded to unverified.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/shared/sfx/sfx-silky-transition.wav",
+          "animasi1.md"
+        ]
+      }
+    },
+    {
+      "catalog_id": "shared-sfx-soft-resolve",
+      "file_path": "public/assets/shared/sfx/sfx-soft-resolve.wav",
+      "sha256": "4439751c13bd8c70928b70a9abf3e776b8e9a9b0b904294f416bf70be3065dd8",
+      "bytes": 105644,
+      "format": "wav",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bits_per_sample": 16,
+      "duration_sec": 1.1,
+      "category": "sfx",
+      "mood": [
+        "calm",
+        "closing"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "Usage documented in animasi1.md, but no origin script, creator, or license proof exists on disk; downgraded to unverified.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/shared/sfx/sfx-soft-resolve.wav",
+          "animasi1.md"
+        ]
+      }
+    },
+    {
+      "catalog_id": "shared-sfx-warm-chime",
+      "file_path": "public/assets/shared/sfx/sfx-warm-chime.wav",
+      "sha256": "65d3b0c1efc090e68dd622d73bf2b686e93e1aae7335805939f1f78cf4edb252",
+      "bytes": 91244,
+      "format": "wav",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bits_per_sample": 16,
+      "duration_sec": 0.95,
+      "category": "sfx",
+      "mood": [
+        "warm",
+        "reflective"
+      ],
+      "bpm": null,
+      "creator": null,
+      "source_url": null,
+      "license_url": null,
+      "license_type": "unknown",
+      "attribution": null,
+      "attribution_required": null,
+      "license_verification_status": "unverified",
+      "commercial_usable": false,
+      "autopilot_eligible": false,
+      "eligibility_notes": "Usage documented in animasi1.md, but no origin script, creator, or license proof exists on disk; downgraded to unverified.",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "sources_inspected": [
+          "public/assets/shared/sfx/sfx-warm-chime.wav",
+          "animasi1.md"
+        ]
+      }
+    }
+  ]
+}

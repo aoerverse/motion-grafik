@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "folklore",
+  "min_sample_per_arm": 4,
+  "experiments": []
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vo-01-hook",
+    "pill": "01 · PELABUHAN ORANG LAIN",
+    "file": "vo-01-hook.wav",
+    "text": "Lu selalu jadi orang pertama yang mereka hubungi pas lagi hancur. Notifikasi masuk tengah malam, telepon panjang pas ada masalah, dan lu selalu siap dengerin. Tapi anehnya, pas giliran dada lu sendiri yang sesak... jari lu berhenti di daftar kontak. Bingung mau chat siapa.",
+    "durationSec": 19.19,
+    "durationFrames": 576
+  },
+  {
+    "id": "vo-02-caretaker",
+    "pill": "02 · PENJAGA TENANG",
+    "file": "vo-02-caretaker.wav",
+    "text": "Dalam psikologi, ini sering disebut peran Emotional Caretaker. Sejak lama, lu belajar bahwa cara paling aman untuk diterima adalah dengan selalu tampak stabil, dewasa, dan bisa diandalkan. Pelan-pelan, ketenangan itu bukan lagi sifatmu... tapi sudah berubah jadi seragam yang gak berani lu lepas.",
+    "durationSec": 19.88,
+    "durationFrames": 597
+  },
+  {
+    "id": "vo-03-anchor-trap",
+    "pill": "03 · TOPENG YANG KUAT",
+    "file": "vo-03-anchor-trap.wav",
+    "text": "Masalahnya, lingkunganmu ikut terbiasa melihat lu sebagai jangkar yang gak pernah goyah. Begitu lu sekali saja mencoba bilang kalau lu juga capek, reaksi mereka kadang bikin lu makin mundur. Bukan karena mereka jahat... tapi karena mereka gak tahu cara menolong orang yang selama ini selalu menolong mereka.",
+    "durationSec": 18.58,
+    "durationFrames": 558
+  },
+  {
+    "id": "vo-04-filter-pain",
+    "pill": "04 · TAKUT MERUSAK PERAN",
+    "file": "vo-04-filter-pain.wav",
+    "text": "Akhirnya, lu mulai menyaring luka sendiri di dalam kepala. Takut dianggap lemah, takut bikin canggung, atau takut bebanmu terlalu berat buat orang lain. Jadi lu telan lagi ceritanya... dan balik lagi jadi pendengar yang baik.",
+    "durationSec": 15.43,
+    "durationFrames": 463
+  },
+  {
+    "id": "vo-05-lean-on",
+    "pill": "05 · BOLEH BERSANDAR",
+    "file": "vo-05-lean-on.wav",
+    "text": "Tapi menjadi tempat pulang bagi banyak orang tidak pernah menghapus hakmu untuk punya tempat bersandar. Mengakui kalau lu sedang rapuh tidak akan meruntuhkan siapa dirimu. Itu cuma tanda bahwa hari ini... giliran lu yang perlu didengar.",
+    "durationSec": 17.2,
+    "durationFrames": 516
+  }
+]

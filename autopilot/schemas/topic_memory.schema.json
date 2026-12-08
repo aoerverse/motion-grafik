@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/topic_memory.schema.json",
+  "title": "TopicMemory",
+  "type": "object",
+  "required": ["schema_version", "account_id", "duplicate_policy", "covered_topics", "pending_evaluation", "curated_backlog"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "duplicate_policy": {
+      "type": "object",
+      "required": ["dimensions", "cooldown_days", "ambiguous_action"],
+      "properties": {
+        "dimensions": { "type": "array", "items": { "type": "string" } },
+        "cooldown_days": { "type": "integer", "minimum": 0 },
+        "ambiguous_action": { "type": "string", "const": "flag_needs_evaluation" }
+      }
+    },
+    "covered_topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["episode_id", "core_topic", "angle", "narrative_structure", "context_and_purpose", "recorded_at", "provenance"],
+        "properties": {
+          "episode_id": { "type": "string" },
+          "core_topic": { "type": ["string", "null"] },
+          "angle": { "type": ["string", "null"] },
+          "narrative_structure": { "type": ["string", "null"] },
+          "context_and_purpose": { "type": ["string", "null"] },
+          "recorded_at": { "type": "string" },
+          "provenance": { "type": "string" }
+        }
+      }
+    },
+    "pending_evaluation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["candidate_id", "core_topic", "angle", "similarity_reason", "status"],
+        "properties": {
+          "candidate_id": { "type": "string" },
+          "core_topic": { "type": "string" },
+          "angle": { "type": "string" },
+          "similarity_reason": { "type": "string" },
+          "status": { "type": "string", "enum": ["NEEDS_EVALUATION", "APPROVED_WITH_NEW_ANGLE", "REJECTED"] }
+        }
+      }
+    },
+    "curated_backlog": { "type": "array", "items": { "type": "object" } }
+  }
+}

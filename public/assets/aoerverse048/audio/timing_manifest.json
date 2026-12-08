@@ -1,0 +1,56 @@
+[
+  {
+    "id": "vo-01-beat1-hook",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-01-beat1-hook.wav",
+    "text": "Sadar nggak, kalau lagi pergi ke suatu tempat, jalan berangkatnya sering terasa lama banget? Tapi pas jalan pulang, padahal jaraknya sama persis, tahu-tahu udah sampai aja.",
+    "durationSec": 10.02,
+    "durationFrames": 301
+  },
+  {
+    "id": "vo-02-beat2-guess",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-02-beat2-guess.wav",
+    "text": "Kebanyakan orang mikir: Ya wajar, pas pulang kan udah hafal jalannya. Masuk akal, sih. Tapi ternyata, bukan itu alasannya.",
+    "durationSec": 8.18,
+    "durationFrames": 246
+  },
+  {
+    "id": "vo-03-beat3-study",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-03-beat3-study.wav",
+    "text": "Tahun dua ribu sebelas, peneliti psikologi Niels van de Ven dan timnya menguji fenomena bernama Return Trip Effect. Peserta disuruh bersepeda pergi, lalu pulangnya diarahkan lewat rute yang sama sekali baru dengan jarak yang persis sama. Hasilnya? Jalan pulang tetap terasa sekitar tujuh belas persen lebih cepat, meski mereka belum pernah lewat rute itu.",
+    "durationSec": 19.14,
+    "durationFrames": 575
+  },
+  {
+    "id": "vo-04-beat4-expectation",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-04-beat4-expectation.wav",
+    "text": "Jadi bukan soal hafal jalan, tapi soal ekspektasi. Sebelum berangkat, kita cenderung meremehkan waktu tempuh dan terlalu fokus menunggu cepat sampai. Tiap menit rasanya melar. Karena berangkatnya terasa lama, otak langsung menaikkan ekspektasi sebelum pulang. Jadi pas waktunya normal, jalan pulang justru terasa jauh lebih singkat.",
+    "durationSec": 19.44,
+    "durationFrames": 584
+  },
+  {
+    "id": "vo-05-beat5-video",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-05-beat5-video.wav",
+    "text": "Bahkan di eksperimen lain, orang yang cuma menonton video perjalanan orang lain pun merasakan hal yang sama. Yang membuat sebuah fase terasa berat sering kali bukan jaraknya, melainkan seberapa sering kita mengecek jam sambil berharap cepat selesai.",
+    "durationSec": 13.8,
+    "durationFrames": 414
+  },
+  {
+    "id": "vo-06-beat6-closing",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-06-beat6-closing.wav",
+    "text": "Kadang hidup terasa lama bukan karena jalannya kejauhan. Cuma karena saat pergi kita sibuk menghitung langkah, sementara saat pulang kita akhirnya cuma berjalan.",
+    "durationSec": 9.92,
+    "durationFrames": 298
+  }
+]

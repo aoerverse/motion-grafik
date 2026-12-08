@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/analytics_memory.schema.json",
+  "title": "AnalyticsMemory",
+  "description": "Cohort-normalized, null-safe performance history and bounded learning audit trail.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "account_id",
+    "cohort_windows",
+    "snapshots",
+    "recommended_adjustments",
+    "learning_audit_log"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "cohort_windows": { "type": "array", "items": { "type": "string" } },
+    "snapshots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["episode_id", "cohort_age", "duration_class", "captured_at", "metrics", "data_source"],
+        "properties": {
+          "episode_id": { "type": "string" },
+          "cohort_age": { "type": "string", "enum": ["24h", "72h", "7d", "14d", "30d", "unknown"] },
+          "duration_class": { "type": "string" },
+          "captured_at": { "type": "string" },
+          "data_source": { "type": "string", "enum": ["tiktok_api", "studio_import", "hybrid", "unknown"] },
+          "metrics": {
+            "type": "object",
+            "required": [
+              "views",
+              "avg_watch_time_sec",
+              "completion_rate",
+              "retention_curve",
+              "likes",
+              "comments",
+              "shares",
+              "saves",
+              "followers_gained"
+            ],
+            "properties": {
+              "views": { "type": ["integer", "null"] },
+              "avg_watch_time_sec": { "type": ["number", "null"] },
+              "completion_rate": { "type": ["number", "null"] },
+              "retention_curve": { "type": ["array", "null"], "items": { "type": "number" } },
+              "likes": { "type": ["integer", "null"] },
+              "comments": { "type": ["integer", "null"] },
+              "shares": { "type": ["integer", "null"] },
+              "saves": { "type": ["integer", "null"] },
+              "followers_gained": { "type": ["integer", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "recommended_adjustments": { "type": "array", "items": { "type": "object" } },
+    "learning_audit_log": { "type": "array", "items": { "type": "object" } }
+  }
+}

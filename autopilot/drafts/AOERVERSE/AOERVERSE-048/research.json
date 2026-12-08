@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "episode_id": "AOERVERSE-048",
+  "research_topic": "The Return Trip Effect in Cognitive Psychology",
+  "verified_facts": [
+    {
+      "fact_id": "F01",
+      "claim": "Orang secara konsisten mempersepsikan perjalanan pulang terasa lebih singkat daripada perjalanan pergi meskipun jarak dan waktu tempuh sebenarnya sama.",
+      "source": "van de Ven, N., van Rijswijk, L., & Roy, M. M. (2011). The return trip effect: Why the return trip often seems to take less time. Psychonomic Bulletin & Review, 18(6), 1179-1185.",
+      "doi": "10.3758/s13423-011-0150-5",
+      "source_urls": [
+        "https://doi.org/10.3758/s13423-011-0150-5",
+        "https://pubmed.ncbi.nlm.nih.gov/21922326/"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "F02",
+      "claim": "Keakraban terhadap rute (familiarity) bukan penyebab utama fenomena ini. Dalam eksperimen bersepeda (Study 2), peserta yang pulang melalui rute alternatif berbeda dengan jarak sama tetap mengalami Return Trip Effect (perjalanan pulang terasa sekitar 17% lebih cepat).",
+      "source": "van de Ven, van Rijswijk, & Roy (2011), Study 2 (Bicycle Trip)",
+      "doi": "10.3758/s13423-011-0150-5",
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "F03",
+      "claim": "Dalam eksperimen ketiga (Study 3), partisipan yang hanya menonton video perjalanan orang lain pergi dan pulang tetap mempersepsikan perjalanan pulang terasa sekitar 22% lebih singkat.",
+      "source": "van de Ven, van Rijswijk, & Roy (2011), Study 3 (Video Experiment)",
+      "doi": "10.3758/s13423-011-0150-5",
+      "verification_status": "verified"
+    },
+    {
+      "fact_id": "F04",
+      "claim": "Mekanisme utama yang diajukan peneliti adalah pelanggaran dan penyesuaian ekspektasi (expectation violation/recalibration): orang cenderung optimis meremehkan lama perjalanan pergi sehingga terasa mengecewakan dan lama, lalu menaikkan ekspektasi sebelum pulang sehingga durasi normal terasa jauh lebih singkat.",
+      "source": "van de Ven, van Rijswijk, & Roy (2011), Discussion",
+      "doi": "10.3758/s13423-011-0150-5",
+      "verification_status": "verified"
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "I01",
+      "basis": ["F04"],
+      "statement": "Ketika kita berangkat dengan harapan cepat sampai, perhatian kita terus tertuju pada penanda waktu dan jarak, yang secara subjektif membuat perjalanan terasa lebih panjang."
+    },
+    {
+      "id": "I02",
+      "basis": ["F02", "F04"],
+      "statement": "Setelah otak merekalibrasi ekspektasinya menjadi lebih realistis pada fase kembali, ketegangan menunggu berkurang sehingga alur waktu terasa lebih ringan."
+    }
+  ],
+  "author_reflections_and_opinions": [
+    {
+      "id": "O01",
+      "statement": "Metafora penutup bahwa hidup sering terasa berat bukan karena jarak langkahnya yang bertambah, melainkan karena saat berangkat kita terlalu sibuk menghitung kapan sampai, sementara saat pulang kita hanya berjalan.",
+      "note": "Ini adalah refleksi naratif editorial khas AOERVERSE, BUKAN klaim empiris dari jurnal van de Ven et al. (2011)."
+    }
+  ],
+  "limitations_noted": [
+    "Studi van de Ven et al. (2011) mengukur persepsi waktu perjalanan fisik & video; ekstensi ke fase emosional hidup di bagian penutup dibingkai secara jelas sebagai refleksi metaforis, bukan hasil eksperimen klinis."
+  ]
+}

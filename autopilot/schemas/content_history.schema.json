@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/content_history.schema.json",
+  "title": "ContentHistoryLedger",
+  "description": "Immutable production and publishing ledger per account with strict provenance and null/unknown support.",
+  "type": "object",
+  "required": ["schema_version", "account_id", "episodes"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "episodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "episode_id",
+          "composition_id",
+          "account_id",
+          "title",
+          "slug",
+          "topic_profile",
+          "visual_engine_used",
+          "specs",
+          "assets",
+          "qc_status",
+          "publish_status",
+          "publish_transactions",
+          "analytics_status",
+          "provenance"
+        ],
+        "properties": {
+          "episode_id": { "type": "string" },
+          "composition_id": { "type": ["string", "null"] },
+          "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+          "title": { "type": ["string", "null"] },
+          "slug": { "type": ["string", "null"] },
+          "series_context": {
+            "type": ["object", "null"],
+            "properties": {
+              "series_id": { "type": "string" },
+              "part_number": { "type": "integer", "minimum": 1 }
+            }
+          },
+          "topic_profile": {
+            "type": ["object", "null"],
+            "properties": {
+              "core_topic": { "type": ["string", "null"] },
+              "angle": { "type": ["string", "null"] },
+              "narrative_structure": { "type": ["string", "null"] },
+              "context_and_purpose": { "type": ["string", "null"] }
+            }
+          },
+          "research_refs": { "type": "array", "items": { "type": "string" } },
+          "experiment_ref": {
+            "type": ["object", "null"],
+            "properties": {
+              "experiment_id": { "type": "string" },
+              "arm": { "type": "string", "enum": ["control", "variant"] }
+            }
+          },
+          "visual_engine_used": { "type": "string" },
+          "specs": {
+            "type": "object",
+            "required": ["duration_in_frames", "duration_sec", "fps", "width", "height"],
+            "properties": {
+              "duration_in_frames": { "type": ["integer", "null"], "minimum": 1 },
+              "duration_sec": { "type": ["number", "null"], "minimum": 0 },
+              "fps": { "type": ["integer", "null"] },
+              "width": { "type": ["integer", "null"] },
+              "height": { "type": ["integer", "null"] }
+            }
+          },
+          "assets": {
+            "type": "object",
+            "required": ["source_tsx", "blueprint_path", "timing_manifest_path", "vo_wav_count", "render_mp4_path", "render_bytes"],
+            "properties": {
+              "source_tsx": { "type": ["string", "null"] },
+              "blueprint_path": { "type": ["string", "null"] },
+              "timing_manifest_path": { "type": ["string", "null"] },
+              "vo_wav_count": { "type": ["integer", "null"], "minimum": 0 },
+              "render_mp4_path": { "type": ["string", "null"] },
+              "render_bytes": { "type": ["integer", "null"], "minimum": 0 },
+              "render_mtime": { "type": ["string", "null"] }
+            }
+          },
+          "qc_status": { "type": "string", "enum": ["passed", "failed", "unknown"] },
+          "publish_status": {
+            "type": "string",
+            "enum": [
+              "not_published",
+              "confirmed_inbox",
+              "confirmed_published",
+              "needs_human_reconciliation",
+              "failed",
+              "unknown"
+            ]
+          },
+          "publish_transactions": {
+            "type": "array",
+            "items": { "type": "object" }
+          },
+          "analytics_status": { "type": "string", "enum": ["tracked", "partial", "unknown"] },
+          "provenance": {
+            "type": "object",
+            "required": ["origin", "recorded_at", "verification_status", "sources_inspected"],
+            "properties": {
+              "origin": { "type": "string", "enum": ["migrated_from_disk", "autopilot_generated", "manual_entry"] },
+              "recorded_at": { "type": "string" },
+              "verification_status": { "type": "string", "enum": ["verified", "partial", "unverified"] },
+              "sources_inspected": { "type": "array", "items": { "type": "string" } },
+              "notes": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

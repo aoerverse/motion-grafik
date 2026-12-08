@@ -1,0 +1,2238 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "aoerverse",
+  "episodes": [
+    {
+      "episode_id": "AOERVERSE-004",
+      "composition_id": "AOERVERSE-004",
+      "account_id": "aoerverse",
+      "title": "Why We Get Déjà Vu (per ASSET_LICENSES.md)",
+      "slug": "deja-vu",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "Why We Get Déjà Vu (per ASSET_LICENSES.md)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "gen1_scene_based",
+      "specs": {
+        "duration_in_frames": 3470,
+        "duration_sec": 115.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE004.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 8,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP004-deja-vu.mp4",
+        "render_bytes": 58738295,
+        "render_mtime": "2026-11-14T07:17:39.885Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L197",
+          "src/compositions/AOERVERSE004.tsx",
+          "output/aoerverse/AOERVERSE-EP004-deja-vu.mp4",
+          "public/assets/aoerverse004/ASSET_LICENSES.md"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-005",
+      "composition_id": "AOERVERSE-005",
+      "account_id": "aoerverse",
+      "title": "Cosmic Light Perception (per scenes/aoerverse005/narration.ts)",
+      "slug": null,
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "Cosmic Light Perception (per scenes/aoerverse005/narration.ts)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "gen1_scene_based",
+      "specs": {
+        "duration_in_frames": 3750,
+        "duration_sec": 125,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE005.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": null,
+        "render_bytes": null,
+        "render_mtime": null
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L206",
+          "src/compositions/AOERVERSE005.tsx",
+          "src/scenes/aoerverse005/narration.ts"
+        ],
+        "notes": "Registered in Composition.tsx without rendered MP4 in output/aoerverse."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-006",
+      "composition_id": "AOERVERSE-006",
+      "account_id": "aoerverse",
+      "title": "unknown",
+      "slug": "the-strange-thing-about-time",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "unknown",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "gen1_scene_based",
+      "specs": {
+        "duration_in_frames": 3830,
+        "duration_sec": 127.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE006.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 5,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP006-the-strange-thing-about-time.mp4",
+        "render_bytes": 71042742,
+        "render_mtime": "2026-11-14T08:55:40.750Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L215",
+          "src/compositions/AOERVERSE006.tsx",
+          "output/aoerverse/AOERVERSE-EP006-the-strange-thing-about-time.mp4"
+        ],
+        "notes": "Generic JSDoc header found ('AOERVERSE 006 Timeline Definition (30 FPS)'); narrative title marked unknown until verified. Disk MP4 slug: the-strange-thing-about-time."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-007",
+      "composition_id": "AOERVERSE-007",
+      "account_id": "aoerverse",
+      "title": "unknown",
+      "slug": "do-you-think-about-me-too",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "unknown",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "gen1_scene_based",
+      "specs": {
+        "duration_in_frames": 4540,
+        "duration_sec": 151.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE007.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 5,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP007-do-you-think-about-me-too.mp4",
+        "render_bytes": 145940617,
+        "render_mtime": "2026-11-14T09:24:15.993Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L224",
+          "src/compositions/AOERVERSE007.tsx",
+          "output/aoerverse/AOERVERSE-EP007-do-you-think-about-me-too.mp4"
+        ],
+        "notes": "Generic JSDoc header found ('AOERVERSE 007 Timeline Definition (30 FPS)'); narrative title marked unknown until verified. Disk MP4 slug: do-you-think-about-me-too."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-008",
+      "composition_id": "AOERVERSE-008",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE 008 — SOMEWHERE ALONG THE WAY",
+      "slug": "somewhere-along-the-way",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE 008 — SOMEWHERE ALONG THE WAY",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "gen1_anime_scene_based",
+      "specs": {
+        "duration_in_frames": 3420,
+        "duration_sec": 114,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE008.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP008-somewhere-along-the-way.mp4",
+        "render_bytes": 59774884,
+        "render_mtime": "2026-11-14T16:36:52.800Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L233",
+          "src/compositions/AOERVERSE008.tsx",
+          "output/aoerverse/AOERVERSE-EP008-somewhere-along-the-way.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-009",
+      "composition_id": "AOERVERSE-009",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP009 — LAMPU SOROT DI KEPALAMU (THE SPOTLIGHT EFFECT)",
+      "slug": "spotlight-effect",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP009 — LAMPU SOROT DI KEPALAMU (THE SPOTLIGHT EFFECT)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3560,
+        "duration_sec": 118.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE009.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP009-spotlight-effect.mp4",
+        "render_bytes": 15234321,
+        "render_mtime": "2026-11-18T07:00:33.141Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L242",
+          "src/compositions/AOERVERSE009.tsx",
+          "output/aoerverse/AOERVERSE-EP009-spotlight-effect.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-010",
+      "composition_id": "AOERVERSE-010",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP010 — MENGAPA MALAM MEMBUAT KITA LEBIH BANYAK BERPIKIR?",
+      "slug": "mengapa-malam-banyak-berpikir",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP010 — MENGAPA MALAM MEMBUAT KITA LEBIH BANYAK BERPIKIR?",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3280,
+        "duration_sec": 109.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE010.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP010-mengapa-malam-banyak-berpikir.mp4",
+        "render_bytes": 18744960,
+        "render_mtime": "2026-11-18T07:52:56.409Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L256",
+          "src/compositions/AOERVERSE010.tsx",
+          "output/aoerverse/AOERVERSE-EP010-mengapa-malam-banyak-berpikir.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-011",
+      "composition_id": "AOERVERSE-011",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP011 — KENAPA HAL YANG BELUM SELESAI TERUS MENGHANTUI? (THE ZEIGARNIK EFFECT)",
+      "slug": "zeigarnik-effect",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP011 — KENAPA HAL YANG BELUM SELESAI TERUS MENGHANTUI? (THE ZEIGARNIK EFFECT)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3390,
+        "duration_sec": 113,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE011.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 8,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP011-zeigarnik-effect.mp4",
+        "render_bytes": 16831772,
+        "render_mtime": "2026-11-18T08:22:41.453Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L270",
+          "src/compositions/AOERVERSE011.tsx",
+          "output/aoerverse/AOERVERSE-EP011-zeigarnik-effect.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-012",
+      "composition_id": "AOERVERSE-012",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP012 — SOLOMON'S PARADOX | \"Kenapa Kita Gampang Kasih Saran ke Teman, Tapi Buntu di Masalah Sendiri?\"",
+      "slug": "solomons-paradox",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP012 — SOLOMON'S PARADOX | \"Kenapa Kita Gampang Kasih Saran ke Teman, Tapi Buntu di Masalah Sendiri?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3110,
+        "duration_sec": 103.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE012.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 8,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP012-solomons-paradox.mp4",
+        "render_bytes": 15031896,
+        "render_mtime": "2026-11-18T09:26:29.364Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L284",
+          "src/compositions/AOERVERSE012.tsx",
+          "output/aoerverse/AOERVERSE-EP012-solomons-paradox.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-013",
+      "composition_id": "AOERVERSE-013",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP013 — HEDONIC TREADMILL | \"Kenapa Hal yang Dulu Kita Impikan Mati-Matian, Begitu Didapat Malah Terasa Biasa Saja?\"",
+      "slug": "hedonic-treadmill",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP013 — HEDONIC TREADMILL | \"Kenapa Hal yang Dulu Kita Impikan Mati-Matian, Begitu Didapat Malah Terasa Biasa Saja?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3130,
+        "duration_sec": 104.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE013.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP013-hedonic-treadmill.mp4",
+        "render_bytes": 12905249,
+        "render_mtime": "2026-11-19T05:14:09.687Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L298",
+          "src/compositions/AOERVERSE013.tsx",
+          "output/aoerverse/AOERVERSE-EP013-hedonic-treadmill.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-014",
+      "composition_id": "AOERVERSE-014",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP014 — THE COLLAPSE OF SHARED REALITY | \"Kenapa Pas Putus Cinta, yang Hilang Bukan Cuma Dia, Tapi Seluruh Dunia Kita?\"",
+      "slug": "putus-cinta-dunia-hilang",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP014 — THE COLLAPSE OF SHARED REALITY | \"Kenapa Pas Putus Cinta, yang Hilang Bukan Cuma Dia, Tapi Seluruh Dunia Kita?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3080,
+        "duration_sec": 102.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE014.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP014-putus-cinta-dunia-hilang.mp4",
+        "render_bytes": 11583564,
+        "render_mtime": "2026-11-19T06:57:05.811Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L312",
+          "src/compositions/AOERVERSE014.tsx",
+          "output/aoerverse/AOERVERSE-EP014-putus-cinta-dunia-hilang.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-015",
+      "composition_id": "AOERVERSE-015",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP015 — THE ILLUSION OF THE SHARED TRACK | \"Kenapa Kita Selalu Merasa Tertinggal, Padahal Jalur Setiap Orang Berbeda?\"",
+      "slug": "selalu-merasa-tertinggal",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP015 — THE ILLUSION OF THE SHARED TRACK | \"Kenapa Kita Selalu Merasa Tertinggal, Padahal Jalur Setiap Orang Berbeda?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3290,
+        "duration_sec": 109.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE015.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP015-selalu-merasa-tertinggal.mp4",
+        "render_bytes": 12324917,
+        "render_mtime": "2026-11-19T08:04:50.068Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L326",
+          "src/compositions/AOERVERSE015.tsx",
+          "output/aoerverse/AOERVERSE-EP015-selalu-merasa-tertinggal.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-016",
+      "composition_id": "AOERVERSE-016",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP016 — REVENGE BEDTIME PROCRASTINATION & THE SACRED 2 AM SILENCE | \"Kenapa Kita Menolak Tidur di Malam Hari, Padahal Mata Sudah Lelah Setengah Mati?\"",
+      "slug": "menolak-tidur-malam",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP016 — REVENGE BEDTIME PROCRASTINATION & THE SACRED 2 AM SILENCE | \"Kenapa Kita Menolak Tidur di Malam Hari, Padahal Mata Sudah Lelah Setengah Mati?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3405,
+        "duration_sec": 113.5,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE016.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP016-menolak-tidur-malam.mp4",
+        "render_bytes": 16230303,
+        "render_mtime": "2026-11-20T04:30:38.211Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L340",
+          "src/compositions/AOERVERSE016.tsx",
+          "output/aoerverse/AOERVERSE-EP016-menolak-tidur-malam.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-017",
+      "composition_id": "AOERVERSE-017",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP017 — THE PARADOX OF CHOICE & DECISION OVERLOAD | \"Kenapa Punya Terlalu Banyak Pilihan Malah Bikin Kita Nggak Memilih Apa-Apa?\"",
+      "slug": "terlalu-banyak-pilihan",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP017 — THE PARADOX OF CHOICE & DECISION OVERLOAD | \"Kenapa Punya Terlalu Banyak Pilihan Malah Bikin Kita Nggak Memilih Apa-Apa?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3455,
+        "duration_sec": 115.17,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE017.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP017-terlalu-banyak-pilihan.mp4",
+        "render_bytes": 27640581,
+        "render_mtime": "2026-11-20T06:25:07.288Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L354",
+          "src/compositions/AOERVERSE017.tsx",
+          "output/aoerverse/AOERVERSE-EP017-terlalu-banyak-pilihan.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "CalmExplainer-01",
+      "composition_id": "CalmExplainer-01",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE CALM EXPLAINER 01 — THE WARM TACTILE UI TEMPLATE | \"Kenapa Kepalamu Terasa Capek Banget, Padahal Seharian Cuma Rebahan?\"",
+      "slug": "kepala-capek-rebahan",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE CALM EXPLAINER 01 — THE WARM TACTILE UI TEMPLATE | \"Kenapa Kepalamu Terasa Capek Banget, Padahal Seharian Cuma Rebahan?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 2700,
+        "duration_sec": 90,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/CalmExplainer01.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-CALM01-kepala-capek-rebahan.mp4",
+        "render_bytes": 7556268,
+        "render_mtime": "2026-11-20T09:46:45.167Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L368",
+          "src/compositions/CalmExplainer01.tsx",
+          "output/aoerverse/AOERVERSE-CALM01-kepala-capek-rebahan.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-018",
+      "composition_id": "AOERVERSE-018",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP018 — \"Kenapa Kepalamu Terasa Capek Banget, Padahal Seharian Cuma Rebahan?\"",
+      "slug": "kepala-capek-rebahan",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP018 — \"Kenapa Kepalamu Terasa Capek Banget, Padahal Seharian Cuma Rebahan?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 2700,
+        "duration_sec": 90,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE018.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP018-kepala-capek-rebahan.mp4",
+        "render_bytes": 15205440,
+        "render_mtime": "2026-11-20T10:14:42.141Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L382",
+          "src/compositions/AOERVERSE018.tsx",
+          "output/aoerverse/AOERVERSE-EP018-kepala-capek-rebahan.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-019",
+      "composition_id": "AOERVERSE-019",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP019 — \"Kenapa Tugas yang Cuma Butuh 5 Menit Malah Kita Tunda Berhari-hari?\"",
+      "slug": "tugas-5-menit-tertunda",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP019 — \"Kenapa Tugas yang Cuma Butuh 5 Menit Malah Kita Tunda Berhari-hari?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3020,
+        "duration_sec": 100.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE019.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP019-tugas-5-menit-tertunda.mp4",
+        "render_bytes": 21124206,
+        "render_mtime": "2026-11-20T10:37:41.763Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L396",
+          "src/compositions/AOERVERSE019.tsx",
+          "output/aoerverse/AOERVERSE-EP019-tugas-5-menit-tertunda.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-020",
+      "composition_id": "AOERVERSE-020",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP020 — \"Kenapa Kita Suka Banget Memutar Lagu yang Sama Berulang-ulang Sampai Puluhan Kali?\"",
+      "slug": "memutar-lagu-berulang-kali",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP020 — \"Kenapa Kita Suka Banget Memutar Lagu yang Sama Berulang-ulang Sampai Puluhan Kali?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 2960,
+        "duration_sec": 98.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE020.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 12,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP020-memutar-lagu-berulang-kali.mp4",
+        "render_bytes": 14911388,
+        "render_mtime": "2026-11-21T06:35:48.124Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L410",
+          "src/compositions/AOERVERSE020.tsx",
+          "output/aoerverse/AOERVERSE-EP020-memutar-lagu-berulang-kali.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-021",
+      "composition_id": "AOERVERSE-021",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP021 — \"Kenapa Kita Bisa Ketawa Lepas Seharian, Tapi Pas Masuk Kamar dan Kunci Pintu Langsung Ngerasa Hampa?\"",
+      "slug": "ketawa-di-luar-hampa-di-kamar",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP021 — \"Kenapa Kita Bisa Ketawa Lepas Seharian, Tapi Pas Masuk Kamar dan Kunci Pintu Langsung Ngerasa Hampa?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3060,
+        "duration_sec": 102,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE021.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP021-ketawa-di-luar-hampa-di-kamar.mp4",
+        "render_bytes": 13071863,
+        "render_mtime": "2026-11-21T06:21:07.524Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L424",
+          "src/compositions/AOERVERSE021.tsx",
+          "output/aoerverse/AOERVERSE-EP021-ketawa-di-luar-hampa-di-kamar.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-022",
+      "composition_id": "AOERVERSE-022",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP022 — \"Kenapa Mata Udah Perih dan Badan Remuk, Tapi Jari Tetap Nggak Bisa Berhenti Scroll HP di Kasur?\"",
+      "slug": "bedtime-revenge-scrolling",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP022 — \"Kenapa Mata Udah Perih dan Badan Remuk, Tapi Jari Tetap Nggak Bisa Berhenti Scroll HP di Kasur?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3600,
+        "duration_sec": 120,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE022.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP022-bedtime-revenge-scrolling.mp4",
+        "render_bytes": 12156322,
+        "render_mtime": "2026-11-21T07:15:30.712Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L438",
+          "src/compositions/AOERVERSE022.tsx",
+          "output/aoerverse/AOERVERSE-EP022-bedtime-revenge-scrolling.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-023",
+      "composition_id": "AOERVERSE-023",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP023 — \"Kenapa Kita Suka Banget Masukin Barang ke Keranjang Belanjaan Berjam-jam... Tapi Nggak Pernah Di-Checkout?\"",
+      "slug": "keranjang-tanpa-checkout",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP023 — \"Kenapa Kita Suka Banget Masukin Barang ke Keranjang Belanjaan Berjam-jam... Tapi Nggak Pernah Di-Checkout?\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3550,
+        "duration_sec": 118.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE023.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP023-keranjang-tanpa-checkout.mp4",
+        "render_bytes": 11695603,
+        "render_mtime": "2026-11-21T07:34:10.331Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L452",
+          "src/compositions/AOERVERSE023.tsx",
+          "output/aoerverse/AOERVERSE-EP023-keranjang-tanpa-checkout.mp4"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-024",
+      "composition_id": "AOERVERSE-024",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP024 — \"Bikin Rencana Berhari-hari tapi Gak Pernah Dimulai: Lu Bukan Pemalas, Lu Cuma Takut Gak Sempurna\"",
+      "slug": "rencana-tanpa-mulai",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP024 — \"Bikin Rencana Berhari-hari tapi Gak Pernah Dimulai: Lu Bukan Pemalas, Lu Cuma Takut Gak Sempurna\"",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3600,
+        "duration_sec": 120,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE024.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse024/audio/timing_manifest.json",
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP024-rencana-tanpa-mulai.mp4",
+        "render_bytes": 13424810,
+        "render_mtime": "2026-11-23T04:28:44.835Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L466",
+          "src/compositions/AOERVERSE024.tsx",
+          "output/aoerverse/AOERVERSE-EP024-rencana-tanpa-mulai.mp4",
+          "public/assets/aoerverse024/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-025",
+      "composition_id": "AOERVERSE-025",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP025 — Bukan Sedih, Bukan Senang, Cuma Hampa",
+      "slug": "bukan-sedih-cuma-hampa",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP025 — Bukan Sedih, Bukan Senang, Cuma Hampa",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3880,
+        "duration_sec": 129.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE025.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse025/audio/timing_manifest.json",
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP025-bukan-sedih-cuma-hampa.mp4",
+        "render_bytes": 12602564,
+        "render_mtime": "2026-11-23T04:45:14.145Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L481",
+          "src/compositions/AOERVERSE025.tsx",
+          "output/aoerverse/AOERVERSE-EP025-bukan-sedih-cuma-hampa.mp4",
+          "public/assets/aoerverse025/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-026",
+      "composition_id": "AOERVERSE-026",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP026 — Ngetik Chat Panjang, Lalu Dihapus Lagi",
+      "slug": "ngetik-chat-dihapus",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP026 — Ngetik Chat Panjang, Lalu Dihapus Lagi",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 4080,
+        "duration_sec": 136,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE026.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse026/audio/timing_manifest.json",
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP026-ngetik-chat-dihapus.mp4",
+        "render_bytes": 13323539,
+        "render_mtime": "2026-11-23T05:13:40.006Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L496",
+          "src/compositions/AOERVERSE026.tsx",
+          "output/aoerverse/AOERVERSE-EP026-ngetik-chat-dihapus.mp4",
+          "public/assets/aoerverse026/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-027",
+      "composition_id": "AOERVERSE-027",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP027 — Selalu Merasa Bersalah Kalau Lagi Istirahat",
+      "slug": "merasa-bersalah-istirahat",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP027 — Selalu Merasa Bersalah Kalau Lagi Istirahat",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 4080,
+        "duration_sec": 136,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE027.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse027/audio/timing_manifest.json",
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP027-merasa-bersalah-istirahat.mp4",
+        "render_bytes": 14935213,
+        "render_mtime": "2026-11-23T08:51:52.669Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L511",
+          "src/compositions/AOERVERSE027.tsx",
+          "output/aoerverse/AOERVERSE-EP027-merasa-bersalah-istirahat.mp4",
+          "public/assets/aoerverse027/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-028",
+      "composition_id": "AOERVERSE-028",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP028 — Pernah Sedekat Nadi, Sekarang Cuma Saling Nonton Story",
+      "slug": "sedekat-nadi-nonton-story",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP028 — Pernah Sedekat Nadi, Sekarang Cuma Saling Nonton Story",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 4100,
+        "duration_sec": 136.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE028.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse028/audio/timing_manifest.json",
+        "vo_wav_count": 7,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP028-sedekat-nadi-nonton-story.mp4",
+        "render_bytes": 14975166,
+        "render_mtime": "2026-11-23T09:26:30.622Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L526",
+          "src/compositions/AOERVERSE028.tsx",
+          "output/aoerverse/AOERVERSE-EP028-sedekat-nadi-nonton-story.mp4",
+          "public/assets/aoerverse028/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-029",
+      "composition_id": "AOERVERSE-029",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP029 — Bunglon Emosional",
+      "slug": "bunglon-emosional",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP029 — Bunglon Emosional",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 4500,
+        "duration_sec": 150,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE029.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse029/audio/timing_manifest.json",
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP029-bunglon-emosional.mp4",
+        "render_bytes": 15894435,
+        "render_mtime": "2026-11-24T10:18:43.823Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L541",
+          "src/compositions/AOERVERSE029.tsx",
+          "output/aoerverse/AOERVERSE-EP029-bunglon-emosional.mp4",
+          "public/assets/aoerverse029/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-030",
+      "composition_id": "AOERVERSE-030",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP030 — Allostatic Overload",
+      "slug": "allostatic-overload",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP030 — Allostatic Overload",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 4250,
+        "duration_sec": 141.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE030.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse030/audio/timing_manifest.json",
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP030-allostatic-overload.mp4",
+        "render_bytes": 20341330,
+        "render_mtime": "2026-11-24T10:52:19.284Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L556",
+          "src/compositions/AOERVERSE030.tsx",
+          "output/aoerverse/AOERVERSE-EP030-allostatic-overload.mp4",
+          "public/assets/aoerverse030/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-031",
+      "composition_id": "AOERVERSE-031",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP031 — The Phantom Life",
+      "slug": "the-phantom-life",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP031 — The Phantom Life",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 4420,
+        "duration_sec": 147.33,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE031.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse031/audio/timing_manifest.json",
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP031-the-phantom-life.mp4",
+        "render_bytes": 21718993,
+        "render_mtime": "2026-11-24T11:11:45.241Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L571",
+          "src/compositions/AOERVERSE031.tsx",
+          "output/aoerverse/AOERVERSE-EP031-the-phantom-life.mp4",
+          "public/assets/aoerverse031/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-032",
+      "composition_id": "AOERVERSE-032",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP032 — Alexithymia",
+      "slug": "alexithymia",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP032 — Alexithymia",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 4050,
+        "duration_sec": 135,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE032.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse032/audio/timing_manifest.json",
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP032-alexithymia.mp4",
+        "render_bytes": 18826482,
+        "render_mtime": "2026-11-25T12:06:58.762Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L586",
+          "src/compositions/AOERVERSE032.tsx",
+          "output/aoerverse/AOERVERSE-EP032-alexithymia.mp4",
+          "public/assets/aoerverse032/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-033",
+      "composition_id": "AOERVERSE-033",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP033 — Anhedonia",
+      "slug": "anhedonia",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP033 — Anhedonia",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 4650,
+        "duration_sec": 155,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE033.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse033/audio/timing_manifest.json",
+        "vo_wav_count": 6,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP033-anhedonia.mp4",
+        "render_bytes": 23788868,
+        "render_mtime": "2026-11-25T13:09:01.437Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L601",
+          "src/compositions/AOERVERSE033.tsx",
+          "output/aoerverse/AOERVERSE-EP033-anhedonia.mp4",
+          "public/assets/aoerverse033/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-034",
+      "composition_id": "AOERVERSE-034",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP034 — Susah Memaafkan Diri Sendiri (Shame Loop / Rainy Night Dark-Stage)",
+      "slug": "susah-memaafkan-diri-sendiri",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP034 — Susah Memaafkan Diri Sendiri (Shame Loop / Rainy Night Dark-Stage)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 2910,
+        "duration_sec": 97,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE034.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse034/audio/timing_manifest.json",
+        "vo_wav_count": 9,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP034-susah-memaafkan-diri-sendiri.mp4",
+        "render_bytes": 12242108,
+        "render_mtime": "2026-11-27T04:02:02.656Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L616",
+          "src/compositions/AOERVERSE034.tsx",
+          "output/aoerverse/AOERVERSE-EP034-susah-memaafkan-diri-sendiri.mp4",
+          "public/assets/aoerverse034/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-035",
+      "composition_id": "AOERVERSE-035",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP035 — Kenapa Satu Kritik Kecil Bisa Menghapus Seratus Pujian? (Editorial Paper Template)",
+      "slug": "satu-kritik-seratus-pujian",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP035 — Kenapa Satu Kritik Kecil Bisa Menghapus Seratus Pujian? (Editorial Paper Template)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3630,
+        "duration_sec": 121,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE035.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse035/audio/timing_manifest.json",
+        "vo_wav_count": 5,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP035-satu-kritik-seratus-pujian.mp4",
+        "render_bytes": 12535768,
+        "render_mtime": "2026-11-26T15:42:19.276Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L631",
+          "src/compositions/AOERVERSE035.tsx",
+          "output/aoerverse/AOERVERSE-EP035-satu-kritik-seratus-pujian.mp4",
+          "public/assets/aoerverse035/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-036",
+      "composition_id": "AOERVERSE-036",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP036 — Impostor Phenomenon: Cuma Hoki vs Gak Mampu",
+      "slug": "impostor-phenomenon",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP036 — Impostor Phenomenon: Cuma Hoki vs Gak Mampu",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 2880,
+        "duration_sec": 96,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE036.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse036/audio/timing_manifest.json",
+        "vo_wav_count": 5,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP036-impostor-phenomenon.mp4",
+        "render_bytes": 9591243,
+        "render_mtime": "2026-11-27T07:11:33.791Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L646",
+          "src/compositions/AOERVERSE036.tsx",
+          "output/aoerverse/AOERVERSE-EP036-impostor-phenomenon.mp4",
+          "public/assets/aoerverse036/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-037",
+      "composition_id": "AOERVERSE-037",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP037 — Ironic Process Theory (White Bear Effect)",
+      "slug": "ironic-process-white-bear",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP037 — Ironic Process Theory (White Bear Effect)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3285,
+        "duration_sec": 109.5,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE037.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse037/audio/timing_manifest.json",
+        "vo_wav_count": 5,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP037-ironic-process-white-bear.mp4",
+        "render_bytes": 10923941,
+        "render_mtime": "2026-11-27T07:55:47.791Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L661",
+          "src/compositions/AOERVERSE037.tsx",
+          "output/aoerverse/AOERVERSE-EP037-ironic-process-white-bear.mp4",
+          "public/assets/aoerverse037/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-038",
+      "composition_id": "AOERVERSE-038",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP038 — Emotional Caretaker (The Listener's Loneliness)",
+      "slug": "emotional-caretaker",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP038 — Emotional Caretaker (The Listener's Loneliness)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 3045,
+        "duration_sec": 101.5,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE038.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse038/audio/timing_manifest.json",
+        "vo_wav_count": 5,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP038-emotional-caretaker.mp4",
+        "render_bytes": 11084457,
+        "render_mtime": "2026-11-27T08:22:34.232Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L676",
+          "src/compositions/AOERVERSE038.tsx",
+          "output/aoerverse/AOERVERSE-EP038-emotional-caretaker.mp4",
+          "public/assets/aoerverse038/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-039",
+      "composition_id": "AOERVERSE-039",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP039 — The Hidden Detour (Jalan Memutar & Jurang Tersembunyi)",
+      "slug": "jalan-memutar-jurang",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP039 — The Hidden Detour (Jalan Memutar & Jurang Tersembunyi)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 2450,
+        "duration_sec": 81.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE039.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse039/audio/timing_manifest.json",
+        "vo_wav_count": 5,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP039-jalan-memutar-jurang.mp4",
+        "render_bytes": 16367553,
+        "render_mtime": "2026-11-27T09:25:57.824Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L691",
+          "src/compositions/AOERVERSE039.tsx",
+          "output/aoerverse/AOERVERSE-EP039-jalan-memutar-jurang.mp4",
+          "public/assets/aoerverse039/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-040",
+      "composition_id": "AOERVERSE-040",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP040 — Hindsight Nostalgia (Momen Biasa yang Ternyata Hari Terbaik)",
+      "slug": "hari-terbaik-terlambat",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP040 — Hindsight Nostalgia (Momen Biasa yang Ternyata Hari Terbaik)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 2960,
+        "duration_sec": 98.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE040.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse040/audio/timing_manifest.json",
+        "vo_wav_count": 5,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP040-hari-terbaik-terlambat.mp4",
+        "render_bytes": 14811038,
+        "render_mtime": "2026-11-27T09:55:51.113Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L706",
+          "src/compositions/AOERVERSE040.tsx",
+          "output/aoerverse/AOERVERSE-EP040-hari-terbaik-terlambat.mp4",
+          "public/assets/aoerverse040/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-041",
+      "composition_id": "AOERVERSE-041",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP041 — Post-Breakup Rosy Retrospection (Female VO Sulafat, Under 58s, About You Vibe)",
+      "slug": "habis-putus-kangen",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP041 — Post-Breakup Rosy Retrospection (Female VO Sulafat, Under 58s, About You Vibe)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v2_surreal_2d",
+      "specs": {
+        "duration_in_frames": 1730,
+        "duration_sec": 57.67,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE041.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse041/audio/timing_manifest.json",
+        "vo_wav_count": 4,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP041-habis-putus-kangen.mp4",
+        "render_bytes": 8047842,
+        "render_mtime": "2026-12-03T04:19:48.711Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L721",
+          "src/compositions/AOERVERSE041.tsx",
+          "output/aoerverse/AOERVERSE-EP041-habis-putus-kangen.mp4",
+          "public/assets/aoerverse041/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-042",
+      "composition_id": "AOERVERSE-042",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP042 — Masih Hidup di Bagian Masa Lalu (2-Voice Dual Timeline, 77.00s)",
+      "slug": "masih-hidup-masa-lalu",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP042 — Masih Hidup di Bagian Masa Lalu (2-Voice Dual Timeline, 77.00s)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v3_pure_svg",
+      "specs": {
+        "duration_in_frames": 2310,
+        "duration_sec": 77,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE042.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse042/audio/timing_manifest.json",
+        "vo_wav_count": 11,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP042-masih-hidup-masa-lalu.mp4",
+        "render_bytes": 16391622,
+        "render_mtime": "2026-12-03T07:38:14.780Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L736",
+          "src/compositions/AOERVERSE042.tsx",
+          "output/aoerverse/AOERVERSE-EP042-masih-hidup-masa-lalu.mp4",
+          "public/assets/aoerverse042/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-043",
+      "composition_id": "AOERVERSE-043",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP043 — Yang Belum Sempat Kita Selesaikan (5 Scenes, 4-Char Cast, 113.00s)",
+      "slug": "belum-sempat-selesai",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP043 — Yang Belum Sempat Kita Selesaikan (5 Scenes, 4-Char Cast, 113.00s)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v3_pure_svg",
+      "specs": {
+        "duration_in_frames": 3390,
+        "duration_sec": 113,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE043.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse043/audio/timing_manifest.json",
+        "vo_wav_count": 11,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP043-belum-sempat-selesai.mp4",
+        "render_bytes": 21538453,
+        "render_mtime": "2026-12-03T08:30:58.706Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L751",
+          "src/compositions/AOERVERSE043.tsx",
+          "output/aoerverse/AOERVERSE-EP043-belum-sempat-selesai.mp4",
+          "public/assets/aoerverse043/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-044",
+      "composition_id": "AOERVERSE-044",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP044 — When Yah? (6 Scenes, Dual-Voice Narrator + Inner Voice, 159.50s)",
+      "slug": "when-yah",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP044 — When Yah? (6 Scenes, Dual-Voice Narrator + Inner Voice, 159.50s)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v3_pure_svg",
+      "specs": {
+        "duration_in_frames": 4785,
+        "duration_sec": 159.5,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE044.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse044/audio/timing_manifest.json",
+        "vo_wav_count": 10,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP044-when-yah.mp4",
+        "render_bytes": 40863464,
+        "render_mtime": "2026-12-03T08:57:51.965Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L766",
+          "src/compositions/AOERVERSE044.tsx",
+          "output/aoerverse/AOERVERSE-EP044-when-yah.mp4",
+          "public/assets/aoerverse044/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-045",
+      "composition_id": "AOERVERSE-045",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP045 — Merindukan Versi Diri Sendiri (6 Scenes, Dual-Voice, 164.00s)",
+      "slug": "merindukan-versi-diri",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP045 — Merindukan Versi Diri Sendiri (6 Scenes, Dual-Voice, 164.00s)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v3_pure_svg",
+      "specs": {
+        "duration_in_frames": 4920,
+        "duration_sec": 164,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE045.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse045/audio/timing_manifest.json",
+        "vo_wav_count": 15,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP045-merindukan-versi-diri.mp4",
+        "render_bytes": 35740661,
+        "render_mtime": "2026-12-04T07:17:39.547Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L781",
+          "src/compositions/AOERVERSE045.tsx",
+          "output/aoerverse/AOERVERSE-EP045-merindukan-versi-diri.mp4",
+          "public/assets/aoerverse045/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-046",
+      "composition_id": "AOERVERSE-046",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP046 — Masih Sayang, Tapi Tidak Bisa Bersama (6 Scenes, Split-Screen + Articulated Walk + Bubbles, 167.00s)",
+      "slug": "masih-sayang",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP046 — Masih Sayang, Tapi Tidak Bisa Bersama (6 Scenes, Split-Screen + Articulated Walk + Bubbles, 167.00s)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v3_pure_svg",
+      "specs": {
+        "duration_in_frames": 5010,
+        "duration_sec": 167,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE046.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse046/audio/timing_manifest.json",
+        "vo_wav_count": 16,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP046-masih-sayang.mp4",
+        "render_bytes": 34388374,
+        "render_mtime": "2026-12-04T08:31:36.186Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L796",
+          "src/compositions/AOERVERSE046.tsx",
+          "output/aoerverse/AOERVERSE-EP046-masih-sayang.mp4",
+          "public/assets/aoerverse046/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-047",
+      "composition_id": "AOERVERSE-047",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE EP047 — Ternyata Melepaskan Tidak Sesederhana Pergi (6 Scenes + Ending Quote + Outro, 105.00s)",
+      "slug": "melepaskan-tidak-sesederhana-pergi",
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE EP047 — Ternyata Melepaskan Tidak Sesederhana Pergi (6 Scenes + Ending Quote + Outro, 105.00s)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v3_pure_svg",
+      "specs": {
+        "duration_in_frames": 3150,
+        "duration_sec": 105,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSE047.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": "public/assets/aoerverse047/audio/timing_manifest.json",
+        "vo_wav_count": 13,
+        "render_mp4_path": "output/aoerverse/AOERVERSE-EP047-melepaskan-tidak-sesederhana-pergi.mp4",
+        "render_bytes": 19416199,
+        "render_mtime": "2026-12-05T08:04:16.308Z"
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L811",
+          "src/compositions/AOERVERSE047.tsx",
+          "output/aoerverse/AOERVERSE-EP047-melepaskan-tidak-sesederhana-pergi.mp4",
+          "public/assets/aoerverse047/audio/timing_manifest.json"
+        ],
+        "notes": "Analytics and publish status unavailable locally; set to unknown."
+      }
+    },
+    {
+      "episode_id": "AOERVERSE-V3-Showcase",
+      "composition_id": "AOERVERSE-V3-Showcase",
+      "account_id": "aoerverse",
+      "title": "AOERVERSE V3 Visual System Reference Showcase (Characters, Poses, Buildings, Rooms)",
+      "slug": null,
+      "series_context": null,
+      "topic_profile": {
+        "core_topic": "AOERVERSE V3 Visual System Reference Showcase (Characters, Poses, Buildings, Rooms)",
+        "angle": null,
+        "narrative_structure": null,
+        "context_and_purpose": null
+      },
+      "research_refs": [],
+      "experiment_ref": null,
+      "visual_engine_used": "v3_pure_svg",
+      "specs": {
+        "duration_in_frames": 180,
+        "duration_sec": 6,
+        "fps": 30,
+        "width": 1080,
+        "height": 1920
+      },
+      "assets": {
+        "source_tsx": "src/compositions/AOERVERSEV3Showcase.tsx",
+        "blueprint_path": null,
+        "timing_manifest_path": null,
+        "vo_wav_count": null,
+        "render_mp4_path": null,
+        "render_bytes": null,
+        "render_mtime": null
+      },
+      "qc_status": "unknown",
+      "publish_status": "unknown",
+      "publish_transactions": [],
+      "analytics_status": "unknown",
+      "provenance": {
+        "origin": "migrated_from_disk",
+        "recorded_at": "2026-12-06T07:27:42.002Z",
+        "verification_status": "partial",
+        "sources_inspected": [
+          "src/Composition.tsx#L826",
+          "src/compositions/AOERVERSEV3Showcase.tsx"
+        ],
+        "notes": "Registered in Composition.tsx without rendered MP4 in output/aoerverse."
+      }
+    }
+  ]
+}

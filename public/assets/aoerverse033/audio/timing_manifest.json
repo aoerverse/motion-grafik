@@ -1,0 +1,44 @@
+[
+  {
+    "id": "vo-01-hook",
+    "file": "vo-01-hook.wav",
+    "text": "Pernah nggak, lu menyalakan konsol game, memutar lagu favorit, atau membuka hal yang dulu bikin lu lupa waktu... tapi pas dijalankan, rasanya hambar total? Lu cuma menatap layar selama lima menit, lalu mematikannya lagi dengan rasa hampa yang membingungkan. Bukan karena lu bosan, tapi karena ada sesuatu di dalam diri lu yang mendadak terasa mati rasa.",
+    "durationSec": 24.04,
+    "durationFrames": 722
+  },
+  {
+    "id": "vo-02-mechanism",
+    "file": "vo-02-mechanism.wav",
+    "text": "Di dalam psikologi dan neurosains, kondisi ini dikenal sebagai Anhedonia—ketidakmampuan otak untuk memproses rasa senang dan kepuasan dari hal-hal yang biasanya lu cintai. Lu nggak sedang menangis, lu juga nggak sedang terluka hebat. Lu cuma merasa datar. Seolah tombol warna di kepalamu mendadak dimatikan, dan semua hal di sekitarmu berubah menjadi abu-abu kusam.",
+    "durationSec": 25.51,
+    "durationFrames": 766
+  },
+  {
+    "id": "vo-03-psychology",
+    "file": "vo-03-psychology.wav",
+    "text": "Banyak orang mengira anhedonia adalah bukti bahwa mereka telah kehilangan jati diri atau menjadi pribadi yang hampa. Padahal secara biologis, ini adalah sekring pengaman otomatis. Ketika lu mengalami stres berkepanjangan, lelah mental yang diabaikan, atau dipaksa berfungsi terlalu lama, sistem dopaminmu mengalami kejenuhan. Kebas ini bukan kerusakan... ini adalah cara darurat tubuhmu mematikan lampu agar mesin di dalamnya tidak terbakar.",
+    "durationSec": 29.81,
+    "durationFrames": 895
+  },
+  {
+    "id": "vo-04-reframe",
+    "file": "vo-04-reframe.wav",
+    "text": "Tragisnya, saat merasa hambar, refleks kita justru sering memaksa diri untuk terhibur. Kita scrolling berjam-jam mencari dopamin instan, membeli barang yang tak perlu, atau panik menyalahkan diri sendiri. Tapi memaksa tanah yang kering kerontang untuk menumbuhkan bunga hanya akan membuatnya semakin retak. Otakmu tidak sedang butuh stimulasi baru... ia hanya sedang meminta izin untuk berhenti sejenak.",
+    "durationSec": 27.4,
+    "durationFrames": 823
+  },
+  {
+    "id": "vo-05-therapy",
+    "file": "vo-05-therapy.wav",
+    "text": "Mulai hari ini, beri izin pada dirimu untuk berada di mode standby. Lu nggak harus selalu antusias, dan lu nggak harus selalu punya energi untuk bersenang-senang. Boleh banget untuk sekadar duduk tanpa target, membiarkan harimu hening, dan melepaskan tuntutan bahwa setiap detik harus terasa bermakna.",
+    "durationSec": 21.32,
+    "durationFrames": 640
+  },
+  {
+    "id": "vo-06-closing",
+    "file": "vo-06-closing.wav",
+    "text": "Tarik napas perlahan, dan biarkan jiwamu beristirahat tanpa rasa bersalah. Warna-warna itu tidak hilang selamanya... mereka hanya sedang menunggu tanah di dalam dirimu kembali siap untuk mekar.",
+    "durationSec": 13.93,
+    "durationFrames": 418
+  }
+]

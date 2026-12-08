@@ -1,0 +1,44 @@
+{
+  "vo-01-hook": {
+    "id": "vo-01-hook",
+    "text": "Pernah nggak, pas dada lu terasa sesak, pikiran lu kacau, lalu ada orang yang peduli bertanya: 'Lu kenapa?'... dan refleks pertama lu selalu menjawab: 'Gak apa-apa, kok.' Bukan karena lu berniat bohong atau menutup-nutupi masalah. Tapi di dalam kepalamu, lu benar-benar bingung: sebenarnya, apa yang sedang gue rasakan?",
+    "file": "vo-01-hook.wav",
+    "durationSec": 19.96,
+    "framesAt30Fps": 599
+  },
+  "vo-02-mechanism": {
+    "id": "vo-02-mechanism",
+    "text": "Di dalam psikologi, ketidakmampuan untuk mengenali dan menamai emosi diri sendiri ini dikenal sebagai Alexithymia. Tubuhmu bereaksi—jantung berdegup kencang, bahu menegang, atau tenggorokan tercekat. Tapi sambungan antara sensasi fisik tubuh dengan kosa kata emosi di otakmu... seolah terputus tanpa jejak.",
+    "file": "vo-02-mechanism.wav",
+    "durationSec": 20.01,
+    "framesAt30Fps": 601
+  },
+  "vo-03-psychology": {
+    "id": "vo-03-psychology",
+    "text": "Kondisi ini jarang sekali lahir secara kebetulan. Sering kali, ini adalah mekanisme bertahan hidup dari masa lalu. Mungkin dulu setiap kali lu menangis atau marah, lu disuruh diam, dianggap berlebihan, atau emosimu dianggap merepotkan orang lain. Otakmu akhirnya belajar sebuah kesimpulan yang dingin: daripada merasa sakit dan diabaikan, lebih aman untuk mati rasa.",
+    "file": "vo-03-psychology.wav",
+    "durationSec": 23.53,
+    "framesAt30Fps": 706
+  },
+  "vo-04-reframe": {
+    "id": "vo-04-reframe",
+    "text": "Masalahnya, emosi yang tidak pernah diberi nama tidak pernah benar-benar hilang. Ia tidak mati, ia hanya terkubur hidup-hidup. Ketika lu terus mengatakan 'gak apa-apa', tubuhmu menampung racun itu dalam bentuk lelah yang kronis, migrain tanpa sebab, atau rasa hampa berkepanjangan yang tidak kunjung reda.",
+    "file": "vo-04-reframe.wav",
+    "durationSec": 21.22,
+    "framesAt30Fps": 637
+  },
+  "vo-05-therapy": {
+    "id": "vo-05-therapy",
+    "text": "Mulai hari ini, lu nggak harus langsung paham segalanya. Saat dadamu sesak, lu nggak harus langsung punya jawaban cerdas. Cukup letakkan tangan di dadamu, rasakan detaknya, dan katakan pada dirimu: 'Gue belum tahu gue kenapa... tapi gue tahu gue sedang tidak baik-baik saja, dan itu tidak apa-apa.'",
+    "file": "vo-05-therapy.wav",
+    "durationSec": 22.6,
+    "framesAt30Fps": 678
+  },
+  "vo-06-closing": {
+    "id": "vo-06-closing",
+    "text": "Tarik napas perlahan, dan dengarkan tubuhmu kembali. Lu bukan robot yang diciptakan untuk selalu berfungsi tanpa cela. Perasaanmu valid... dan sudah saatnya ia diberi ruang untuk didengar.",
+    "file": "vo-06-closing.wav",
+    "durationSec": 13.84,
+    "framesAt30Fps": 416
+  }
+}

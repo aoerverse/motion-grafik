@@ -1,0 +1,44 @@
+{
+  "vo-01-hook": {
+    "id": "vo-01-hook",
+    "text": "Pernah nggak, lu duduk diam menatap jendela... lalu tiba-tiba melamunkan versi hidup yang tidak pernah terjadi? 'Gimana ya kalau dulu gue ambil beasiswa itu?', 'Gimana ya kalau dulu gue nggak putus sama orang itu?', atau 'Gimana ya kalau dulu gue punya keberanian untuk pindah kota?' Lu merasa ada rindu yang aneh... pada kehidupan yang sebenarnya tidak pernah lu jalani.",
+    "file": "vo-01-hook.wav",
+    "durationSec": 24.44,
+    "framesAt30Fps": 734
+  },
+  "vo-02-mechanism": {
+    "id": "vo-02-mechanism",
+    "text": "Di dalam psikologi, fenomena ini dikenal sebagai The Phantom Life, atau kehidupan bayangan. Otak manusia memiliki kemampuan luar biasa bernama Counterfactual Thinking—kemampuan untuk menciptakan simulasi realitas alternatif di dalam kepala. Masalahnya, kita sering terjebak membandingkan hari-hari kita yang nyata dan melelahkan, dengan bayangan hidup alternatif yang tampak begitu sempurna tanpa cela.",
+    "file": "vo-02-mechanism.wav",
+    "durationSec": 24.16,
+    "framesAt30Fps": 725
+  },
+  "vo-03-psychology": {
+    "id": "vo-03-psychology",
+    "text": "Tapi sadarkah lu kenapa kehidupan alternatif itu terasa begitu indah? Karena ia tidak pernah nyata. Di dalam khayalan, versi hidup yang tidak lu pilih tidak pernah punya tagihan bulanan, tidak pernah ada konflik keluarga, tidak pernah ada rasa bosan, dan tidak pernah ada patah hati. Lu sedang jatuh cinta pada sebuah fantasi yang kebal terhadap rasa sakit... hanya karena ia tidak pernah teruji oleh kenyataan.",
+    "file": "vo-03-psychology.wav",
+    "durationSec": 27.24,
+    "framesAt30Fps": 818
+  },
+  "vo-04-reframe": {
+    "id": "vo-04-reframe",
+    "text": "Berduka untuk pilihan yang lu tinggalkan itu manusiawi. Setiap kali lu memilih satu pintu, lu memang harus merelakan sepuluh pintu lainnya tertutup. Tapi terus menoleh ke belakang dan meratapi jalan yang tidak lu ambil... perlahan akan mencuri satu-satunya hal berharga yang lu punya saat ini: kehadiranmu di dunia nyata.",
+    "file": "vo-04-reframe.wav",
+    "durationSec": 18.68,
+    "framesAt30Fps": 561
+  },
+  "vo-05-therapy": {
+    "id": "vo-05-therapy",
+    "text": "Mulai hari ini, berdamailah dengan jalan yang sudah lu pilih. Versi dirimu yang ada di kepala itu tidak nyata. Yang nyata adalah dirimu yang sedang bernapas hari ini, yang sedang berjuang menuntaskan hari, dan yang masih punya ribuan kesempatan baru di depan sana. Lepaskan hantu masa lalu itu dengan rasa syukur.",
+    "file": "vo-05-therapy.wav",
+    "durationSec": 22.96,
+    "framesAt30Fps": 689
+  },
+  "vo-06-closing": {
+    "id": "vo-06-closing",
+    "text": "Tarik napas panjang, dan lihat sekelilingmu. Hidup yang sedang lu jalani ini mungkin tidak sempurna... tapi inilah satu-satunya hidup yang nyata, dan ia sedang menunggu untuk kau cintai seutuhnya.",
+    "file": "vo-06-closing.wav",
+    "durationSec": 16.32,
+    "framesAt30Fps": 490
+  }
+}

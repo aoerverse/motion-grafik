@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "account_id": "folklore",
+  "cohort_windows": [
+    "24h",
+    "72h",
+    "7d",
+    "14d"
+  ],
+  "snapshots": [],
+  "recommended_adjustments": [],
+  "learning_audit_log": []
+}

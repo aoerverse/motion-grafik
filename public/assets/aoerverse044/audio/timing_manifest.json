@@ -1,0 +1,92 @@
+[
+  {
+    "id": "vo-01-s1-narrator",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-01-s1-narrator.wav",
+    "text": "Dulu, dia pernah mengajak seseorang untuk menonton sebuah film. Tiga tujuh dua enam em de pe el. Waktu itu, filmnya bahkan belum tayang. Tapi entah kenapa, dia sudah membayangkan bagaimana rasanya duduk bersebelahan dengannya di dalam bioskop. Menunggu film dimulai. Membeli sesuatu sebelum masuk. Lalu pulang sambil membicarakan cerita yang baru saja mereka tonton. Sederhana, sebenarnya. Hanya sebuah ajakan menonton. Tapi bagi dia, ada sesuatu yang lebih besar di baliknya.",
+    "durationSec": 30.02,
+    "durationFrames": 901
+  },
+  {
+    "id": "vo-02-s2-narrator",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-02-s2-narrator.wav",
+    "text": "Waktu berjalan. Dan seperti banyak hal dalam hidup, ada rencana yang akhirnya terlupakan. Bukan karena filmnya nggak jadi tayang. Bukan juga karena dia sudah nggak ingin menontonnya. Hanya saja, sebelum film itu sempat mereka tonton bersama... hubungan mereka lebih dulu berubah. Dua orang yang dulu punya banyak cerita, perlahan menjadi seseorang yang hanya tahu kabar satu sama lain dari kejauhan.",
+    "durationSec": 24.4,
+    "durationFrames": 732
+  },
+  {
+    "id": "vo-03-s3-narrator",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-03-s3-narrator.wav",
+    "text": "Sampai suatu hari, film itu benar-benar tayang. Dan anehnya... dia masih ingat siapa orang pertama yang ingin dia ajak. Padahal sekarang, bahkan untuk sekadar bertanya kabar pun, rasanya sudah berbeda.",
+    "durationSec": 12.7,
+    "durationFrames": 381
+  },
+  {
+    "id": "vo-04-s3-inner",
+    "voice": "Charon",
+    "mode": "inner",
+    "file": "vo-04-s3-inner.wav",
+    "text": "Kalau waktu itu kita masih sama...",
+    "durationSec": 2.74,
+    "durationFrames": 83
+  },
+  {
+    "id": "vo-05-s4-narrator",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-05-s4-narrator.wav",
+    "text": "Akhirnya, dia menonton film itu. Sendirian. Film yang dulu pernah menjadi bagian dari sebuah rencana bersama seseorang. Sekarang, dia duduk di sana, menyaksikan semuanya tanpa orang yang pernah dia bayangkan akan berada di sampingnya. Dan selama film berlangsung... ada beberapa kali dia melihat pasangan lain. Mereka tertawa kecil. Berbisik. Saling menoleh ketika ada adegan yang terasa lucu. Hal-hal yang sebenarnya biasa saja. Tapi malam itu, entah kenapa, terasa begitu jauh dari dirinya.",
+    "durationSec": 29.5,
+    "durationFrames": 885
+  },
+  {
+    "id": "vo-06-s4-inner",
+    "voice": "Charon",
+    "mode": "inner",
+    "file": "vo-06-s4-inner.wav",
+    "text": "When ya?",
+    "durationSec": 0.46,
+    "durationFrames": 14
+  },
+  {
+    "id": "vo-07-s5-narrator",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-07-s5-narrator.wav",
+    "text": "Mungkin orang lain mendengar kata itu sebagai sebuah pertanyaan biasa. When ya? Kapan, ya? Kapan bisa punya hubungan yang terasa tenang? Kapan bisa mengajak seseorang pergi, tanpa harus takut semuanya hanya akan menjadi kenangan? Kapan bisa duduk bersebelahan dengan seseorang... dan nggak perlu membayangkan bagaimana rasanya jika suatu hari nanti, mereka menjadi asing?",
+    "durationSec": 19.1,
+    "durationFrames": 573
+  },
+  {
+    "id": "vo-08-s5-inner",
+    "voice": "Charon",
+    "mode": "inner",
+    "file": "vo-08-s5-inner.wav",
+    "text": "When ya...",
+    "durationSec": 0.84,
+    "durationFrames": 26
+  },
+  {
+    "id": "vo-09-s6-narrator-a",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-09-s6-narrator-a.wav",
+    "text": "Dia nggak iri karena orang lain punya cerita yang indah. Dia hanya pernah punya bayangan tentang cerita yang sama. Dan ketika melihat orang lain menjalaninya... ada bagian dari dirinya yang diam-diam bertanya, kenapa bukan aku? Kenapa bukan kita, waktu itu?",
+    "durationSec": 16.52,
+    "durationFrames": 496
+  },
+  {
+    "id": "vo-10-s6-narrator-end",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-10-s6-narrator-end.wav",
+    "text": "Filmnya akhirnya tayang. Rencananya akhirnya terlaksana. Hanya saja... orangnya sudah nggak lagi sama.",
+    "durationSec": 8.88,
+    "durationFrames": 267
+  }
+]

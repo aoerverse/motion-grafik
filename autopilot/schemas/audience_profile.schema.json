@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/audience_profile.schema.json",
+  "title": "AudienceProfile",
+  "type": "object",
+  "required": ["schema_version", "account_id", "primary_region", "language", "age_range", "core_triggers", "pronoun_style", "notes"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "primary_region": { "type": "string" },
+    "language": { "type": "string" },
+    "age_range": { "type": "string" },
+    "core_triggers": { "type": "array", "items": { "type": "string" } },
+    "pronoun_style": { "type": "string" },
+    "preferred_active_hours_local": { "type": ["array", "null"], "items": { "type": "string" } },
+    "notes": { "type": ["string", "null"] }
+  }
+}

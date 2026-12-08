@@ -1,0 +1,51 @@
+{
+  "vo-01-hook": {
+    "id": "vo-01-hook",
+    "text": "Pernah nggak, pas lagi ada waktu luang atau rebahan di kasur... batin lu bukannya tenang, malah gelisah? Lu buka HP, scrolling tanpa arah, tapi di dalam kepala ada suara yang terus berbisik: lu nggak boleh diam, lu lagi buang-buang waktu, lu tertinggal dari orang lain. Akhirnya, waktu istirahatmu justru dipenuhi rasa cemas.",
+    "file": "vo-01-hook.wav",
+    "durationSec": 22.92,
+    "framesAt30Fps": 688
+  },
+  "vo-02-toxic-productivity": {
+    "id": "vo-02-toxic-productivity",
+    "text": "Kita hidup di dunia yang memuja kesibukan. Di mana seberapa lelah tubuhmu sering dijadikan bukti seberapa berharganya dirimu. Tanpa sadar, kita belajar bahwa berhenti sejenak adalah sebuah dosa. Lu merasa harus selalu menghasilkan sesuatu, sampai-sampai tidur dan duduk tenang pun terasa seperti sebuah kesalahan.",
+    "file": "vo-02-toxic-productivity.wav",
+    "durationSec": 20.04,
+    "framesAt30Fps": 602
+  },
+  "vo-03-psychology": {
+    "id": "vo-03-psychology",
+    "text": "Di dalam psikologi, ini dikenal sebagai Resting Guilt, atau kecemasan produktivitas kronis. Rasa bersalah ini sering kali bukan tanda bahwa lu pemalas, melainkan respons trauma dari lingkungan yang hanya memujimu saat lu berprestasi. Lu mengira harga dirimu sama dengan hasil kerjamu. Bahwa lu baru berhak bernapas... setelah lu benar-benar tumbang.",
+    "file": "vo-03-psychology.wav",
+    "durationSec": 22.72,
+    "framesAt30Fps": 682
+  },
+  "vo-04-reframe": {
+    "id": "vo-04-reframe",
+    "text": "Tapi lu lupa satu hal penting: lu adalah manusia, bukan mesin pabrik. Bahkan busur panah pun harus dikendurkan agar talinya tidak putus. Istirahat bukanlah hadiah yang baru boleh lu dapatkan setelah lu hancur kelelahan. Istirahat adalah hak biologis, fondasi agar jiwamu tetap utuh.",
+    "file": "vo-04-reframe.wav",
+    "durationSec": 17.4,
+    "framesAt30Fps": 522
+  },
+  "vo-05-therapy": {
+    "id": "vo-05-therapy",
+    "text": "Hari ini, saat lu meletakkan pekerjaanmu... katakan pada dirimu sendiri: gue sudah berusaha hari ini, dan saat ini gue memilih untuk istirahat. Tarik napas dalam-dalam, lepaskan genggamanmu pada rasa cemas itu. Dunia tidak akan runtuh hanya karena lu memejamkan mata sejenak.",
+    "file": "vo-05-therapy.wav",
+    "durationSec": 22.08,
+    "framesAt30Fps": 663
+  },
+  "vo-06-closing": {
+    "id": "vo-06-closing",
+    "text": "Belajarlah untuk berdamai dengan ketenangan. Lu tidak perlu membuktikan apa pun kepada siapa pun saat lu sedang memulihkan diri. Bernapaslah... lu berhak untuk beristirahat.",
+    "file": "vo-06-closing.wav",
+    "durationSec": 12.68,
+    "framesAt30Fps": 381
+  },
+  "vo-07-aoerverse-beyond": {
+    "id": "vo-07-aoerverse-beyond",
+    "text": "Ini adalah AOERVERSE. Beyond what you see.",
+    "file": "vo-07-aoerverse-beyond.wav",
+    "durationSec": 3.8,
+    "framesAt30Fps": 114
+  }
+}

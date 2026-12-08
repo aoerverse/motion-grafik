@@ -1,0 +1,44 @@
+{
+  "vo-01-hook": {
+    "id": "vo-01-hook",
+    "text": "Pernah nggak, lu tiba-tiba menangis sesenggukan... cuma gara-gara hal sepele? Gara-gara sendok jatuh ke lantai, tali sepatu lu lepas, salah belok jalan pas pulang kerja, atau pesanan makanan lu yang datang nggak sesuai. Masalah sebesar apa pun lu hadapi dengan tegar, tapi hal sekecil itu... tiba-tiba bisa meruntuhkan seluruh pertahanan lu.",
+    "file": "vo-01-hook.wav",
+    "durationSec": 23.72,
+    "framesAt30Fps": 712
+  },
+  "vo-02-mechanism": {
+    "id": "vo-02-mechanism",
+    "text": "Di dalam dunia psikologi, fenomena ini berakar dari apa yang disebut Allostatic Overload. Otak dan tubuh kita punya batas kapasitas untuk menahan beban stres. Saat lu menghadapi masalah besar beruntun—tekanan kerja, ekspektasi keluarga, atau konflik batin—lu memaksakan diri untuk kuat. Lu menelan semuanya bulat-bulat, tanpa pernah lu luapkan.",
+    "file": "vo-02-mechanism.wav",
+    "durationSec": 20.8,
+    "framesAt30Fps": 624
+  },
+  "vo-03-psychology": {
+    "id": "vo-03-psychology",
+    "text": "Secara tidak sadar, lu sedang mengisi bejana emosimu hingga ke titik paling penuh. Lu pikir lu baik-baik saja karena lu masih bisa tersenyum dan berfungsi normal. Tapi tubuh tidak pernah lupa. Ketika bejana itu sudah terisi penuh sampai ke bibirnya... satu tetes air kecil saja sudah cukup untuk membuat semuanya tumpah ruah. Tangisan itu bukan karena sendok yang jatuh. Itu adalah jeritan akumulasi dari seribu luka kecil yang selama ini lu abaikan.",
+    "file": "vo-03-psychology.wav",
+    "durationSec": 28.68,
+    "framesAt30Fps": 861
+  },
+  "vo-04-reframe": {
+    "id": "vo-04-reframe",
+    "text": "Banyak orang langsung merasa malu atau menganggap dirinya cengeng saat hal ini terjadi. Lu merasa bersalah karena menangis untuk hal yang terlihat konyol. Padahal, tangisan itu adalah mekanisme darurat tubuh lu untuk bertahan hidup. Ketika kata-kata sudah tidak lagi sanggup menampung rasa lelah... air mata mengambil alih sebagai katup pelepas tekanan agar batinmu tidak meledak.",
+    "file": "vo-04-reframe.wav",
+    "durationSec": 22.8,
+    "framesAt30Fps": 684
+  },
+  "vo-05-therapy": {
+    "id": "vo-05-therapy",
+    "text": "Mulai sekarang, jangan tunggu sampai sendok jatuh baru lu izinkan dirimu merasa lelah. Mengakui bahwa lu sedang tidak baik-baik saja bukanlah tanda kelemahan. Berikan ruang bagi dirimu untuk bernapas di tengah hari yang bising. Lu tidak harus selalu menjadi tiang beton yang menopang segalanya sendirian.",
+    "file": "vo-05-therapy.wav",
+    "durationSec": 17.72,
+    "framesAt30Fps": 532
+  },
+  "vo-06-closing": {
+    "id": "vo-06-closing",
+    "text": "Kalau hari ini air matamu jatuh... biarkan ia mengalir. Itu bukan tanda lu gagal menjadi kuat. Itu adalah tanda bahwa tubuhmu begitu menyayangimu, dan sedang menuntut haknya untuk beristirahat.",
+    "file": "vo-06-closing.wav",
+    "durationSec": 14.24,
+    "framesAt30Fps": 428
+  }
+}

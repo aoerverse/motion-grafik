@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/audio_catalog.schema.json",
+  "title": "AudioAssetCatalog",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "policy", "assets"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "generated_at": { "type": "string" },
+    "policy": {
+      "type": "object",
+      "required": ["require_verified_license_for_autopilot", "unknown_license_allowed"],
+      "properties": {
+        "require_verified_license_for_autopilot": { "type": "boolean", "const": true },
+        "unknown_license_allowed": { "type": "boolean", "const": false }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "catalog_id",
+          "file_path",
+          "sha256",
+          "bytes",
+          "format",
+          "sample_rate_hz",
+          "channels",
+          "bits_per_sample",
+          "duration_sec",
+          "category",
+          "mood",
+          "bpm",
+          "creator",
+          "source_url",
+          "license_url",
+          "license_type",
+          "attribution",
+          "attribution_required",
+          "license_verification_status",
+          "commercial_usable",
+          "autopilot_eligible",
+          "provenance"
+        ],
+        "properties": {
+          "catalog_id": { "type": "string" },
+          "file_path": { "type": "string" },
+          "sha256": { "type": "string" },
+          "bytes": { "type": "integer", "minimum": 1 },
+          "format": { "type": "string", "enum": ["wav", "mp3"] },
+          "sample_rate_hz": { "type": ["integer", "null"] },
+          "channels": { "type": ["integer", "null"] },
+          "bits_per_sample": { "type": ["integer", "null"] },
+          "duration_sec": { "type": ["number", "null"] },
+          "category": { "type": "string", "enum": ["sfx", "bgm", "ambience"] },
+          "mood": { "type": "array", "items": { "type": "string" } },
+          "bpm": { "type": ["number", "null"] },
+          "creator": { "type": ["string", "null"] },
+          "source_url": { "type": ["string", "null"] },
+          "license_url": { "type": ["string", "null"] },
+          "license_type": { "type": "string" },
+          "attribution": { "type": ["string", "null"] },
+          "attribution_required": { "type": ["boolean", "null"] },
+          "license_verification_status": { "type": "string", "enum": ["verified", "unverified", "restricted"] },
+          "commercial_usable": { "type": "boolean" },
+          "autopilot_eligible": { "type": "boolean" },
+          "eligibility_notes": { "type": ["string", "null"] },
+          "provenance": {
+            "type": "object",
+            "required": ["origin", "sources_inspected"],
+            "properties": {
+              "origin": { "type": "string" },
+              "sources_inspected": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

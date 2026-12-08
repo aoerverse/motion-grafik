@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/publishing_config.schema.json",
+  "title": "PublishingConfig",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "account_id",
+    "platform",
+    "api_integration_status",
+    "account_handle",
+    "token_env_ref",
+    "default_publish_mode",
+    "require_user_publish_consent",
+    "caption_template",
+    "default_hashtags",
+    "posting_windows_local"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "platform": { "type": "string", "const": "tiktok" },
+    "api_integration_status": {
+      "type": "string",
+      "enum": ["unverified_pending_setup", "inbox_draft_verified", "direct_post_approved"]
+    },
+    "account_handle": { "type": ["string", "null"] },
+    "token_env_ref": { "type": "string" },
+    "default_publish_mode": { "type": "string", "enum": ["INBOX_DRAFT", "DIRECT_POST_RESTRICTED"] },
+    "require_user_publish_consent": { "type": "boolean", "const": true },
+    "caption_template": { "type": "string" },
+    "default_hashtags": { "type": "array", "items": { "type": "string" } },
+    "posting_windows_local": { "type": "array", "items": { "type": "string" } }
+  }
+}

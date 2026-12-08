@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aoer.studio/schemas/experiment.schema.json",
+  "title": "ExperimentRegistry",
+  "description": "Experimentation Engine with min_sample_per_arm = 4 preliminary threshold and inconclusive state.",
+  "type": "object",
+  "required": ["schema_version", "account_id", "min_sample_per_arm", "experiments"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "account_id": { "type": "string", "enum": ["aoerverse", "folklore", "aoertech"] },
+    "min_sample_per_arm": { "type": "integer", "const": 4 },
+    "experiments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "experiment_id",
+          "hypothesis",
+          "variable_tested",
+          "control_spec",
+          "variant_spec",
+          "evaluation_cohort_age",
+          "min_sample_per_arm",
+          "status",
+          "control_episode_ids",
+          "variant_episode_ids",
+          "conclusion"
+        ],
+        "properties": {
+          "experiment_id": { "type": "string" },
+          "hypothesis": { "type": "string" },
+          "variable_tested": {
+            "type": "string",
+            "enum": ["hook_style", "opening_visual", "duration_tier", "narrative_structure", "storytelling_approach"]
+          },
+          "control_spec": { "type": "string" },
+          "variant_spec": { "type": "string" },
+          "evaluation_cohort_age": { "type": "string", "enum": ["24h", "72h", "7d", "14d"] },
+          "min_sample_per_arm": { "type": "integer", "const": 4 },
+          "status": {
+            "type": "string",
+            "enum": [
+              "insufficient_data",
+              "inconclusive",
+              "concluded_preliminary_winner",
+              "approved_and_applied",
+              "archived"
+            ]
+          },
+          "control_episode_ids": { "type": "array", "items": { "type": "string" } },
+          "variant_episode_ids": { "type": "array", "items": { "type": "string" } },
+          "results": { "type": ["object", "null"] },
+          "conclusion": { "type": ["string", "null"] },
+          "human_approval_required": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

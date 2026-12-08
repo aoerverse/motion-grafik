@@ -1,0 +1,101 @@
+[
+  {
+    "id": "vo-01-male-open",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-01-male-open.wav",
+    "text": "Ada satu tempat yang sampai sekarang masih sering gue datengin. Padahal, udah lama nggak ada alasan buat ke sana.",
+    "durationSec": 7.16,
+    "durationFrames": 215
+  },
+  {
+    "id": "vo-02-female-ask",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-02-female-ask.wav",
+    "text": "Lo mau pesen apa? Gue pesenin sekalian.",
+    "durationSec": 2.32,
+    "durationFrames": 70
+  },
+  {
+    "id": "vo-03-male-order",
+    "voice": "Charon",
+    "mode": "flashback",
+    "file": "vo-03-male-order.wav",
+    "text": "Dua kopi aja. Yang biasa.",
+    "durationSec": 1.74,
+    "durationFrames": 53
+  },
+  {
+    "id": "vo-04-female-tease",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-04-female-tease.wav",
+    "text": "Lo tuh, pesen kopi aja nggak pernah berubah.",
+    "durationSec": 3.68,
+    "durationFrames": 111
+  },
+  {
+    "id": "vo-05-male-miss",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-05-male-miss.wav",
+    "text": "Dulu, gue nggak pernah mikir kalau hal-hal kecil kayak gitu bakal jadi sesuatu yang gue kangenin. Waktu itu, semuanya terasa biasa. Pulang bareng. Nungguin satu sama lain. Cerita tentang hari yang bahkan nggak terlalu penting.",
+    "durationSec": 15.62,
+    "durationFrames": 469
+  },
+  {
+    "id": "vo-06-female-home",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-06-female-home.wav",
+    "text": "Nanti kalau udah sampai rumah, kabarin gue, ya.",
+    "durationSec": 3.1,
+    "durationFrames": 93
+  },
+  {
+    "id": "vo-07-male-home",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-07-male-home.wav",
+    "text": "Sekarang, gue udah sampai rumah berkali-kali. Tapi nggak ada lagi yang perlu gue kabarin.",
+    "durationSec": 4.96,
+    "durationFrames": 149
+  },
+  {
+    "id": "vo-08-female-tomorrow",
+    "voice": "Sulafat",
+    "mode": "flashback",
+    "file": "vo-08-female-tomorrow.wav",
+    "text": "Besok kita ke sini lagi, ya?",
+    "durationSec": 1.96,
+    "durationFrames": 59
+  },
+  {
+    "id": "vo-09-male-wait",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-09-male-wait.wav",
+    "text": "Dan anehnya, gue masih inget kalimat itu. Padahal, besok-besok yang dia maksud... udah nggak pernah datang.",
+    "durationSec": 6.02,
+    "durationFrames": 181
+  },
+  {
+    "id": "vo-10-male-mid",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-10-male-mid.wav",
+    "text": "Kadang gue pikir, mungkin gue cuma kangen tempatnya. Atau kebiasaan yang dulu selalu kita lakuin. Tapi kalau memang cuma itu... kenapa setiap kali gue ada di sana, yang gue cari tetap dia?",
+    "durationSec": 11.62,
+    "durationFrames": 349
+  },
+  {
+    "id": "vo-11-male-end",
+    "voice": "Charon",
+    "mode": "present",
+    "file": "vo-11-male-end.wav",
+    "text": "Malam itu, gue milih pulang tanpa ngehubungin siapa-siapa. Mungkin dia udah jadi bagian dari masa lalu... tapi entah kenapa, gue masih sering hidup di bagian itu.",
+    "durationSec": 9.44,
+    "durationFrames": 284
+  }
+]
