@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Composition, Sequence } from "remotion";
 
 import { AMOLEDExplainer } from "./compositions/AMOLEDExplainer";
+import { AboutYouRenderDemo } from "./compositions/AboutYouRenderDemo";
 import { AOERVERSE004 } from "./compositions/AOERVERSE004";
 import { AOERVERSE005 } from "./compositions/AOERVERSE005";
 import { AOERVERSE006 } from "./compositions/AOERVERSE006";
@@ -1148,6 +1149,14 @@ export const MyComposition = () => (
       id="WEBTOON-GALA-PULANG"
       component={WebtoonGalaPulang}
       durationInFrames={WEBTOON_GALA_TOTAL_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ABOUT-YOU-RENDER-DEMO"
+      component={AboutYouRenderDemo}
+      durationInFrames={180}
       fps={30}
       width={1080}
       height={1920}
