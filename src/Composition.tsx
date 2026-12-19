@@ -3,6 +3,7 @@ import { AbsoluteFill, Composition, Sequence } from "remotion";
 
 import { AMOLEDExplainer } from "./compositions/AMOLEDExplainer";
 import { AboutYouRenderDemo } from "./compositions/AboutYouRenderDemo";
+import { HalLRenderDemo } from "./compositions/HalLRenderDemo";
 import { AOERVERSE004 } from "./compositions/AOERVERSE004";
 import { AOERVERSE005 } from "./compositions/AOERVERSE005";
 import { AOERVERSE006 } from "./compositions/AOERVERSE006";
@@ -146,6 +147,10 @@ import {
   WEBTOON_BACK_TO_FRIENDS_FRAMES,
   WebtoonBackToFriends,
 } from "./compositions/WebtoonBackToFriends";
+import {
+  WEBTOON_HAL_L_FRAMES,
+  WebtoonHalL,
+} from "./compositions/WebtoonHalL";
 import { AOERVERSEV3Showcase } from "./compositions/AOERVERSEV3Showcase";
 import { AOERTECH001 } from "./compositions/AOERTECH001";
 import { AOERTECH002 } from "./compositions/AOERTECH002";
@@ -1154,6 +1159,14 @@ export const MyComposition = () => (
       height={1920}
     />
     <Composition
+      id="HAL-L-RENDER-DEMO"
+      component={HalLRenderDemo}
+      durationInFrames={240}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
       id="ABOUT-YOU-RENDER-DEMO"
       component={AboutYouRenderDemo}
       durationInFrames={180}
@@ -1261,6 +1274,14 @@ export const MyComposition = () => (
       id="WEBTOON-BACK-TO-FRIENDS"
       component={WebtoonBackToFriends}
       durationInFrames={WEBTOON_BACK_TO_FRIENDS_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-HAL-L"
+      component={WebtoonHalL}
+      durationInFrames={WEBTOON_HAL_L_FRAMES}
       fps={30}
       width={1080}
       height={1920}
