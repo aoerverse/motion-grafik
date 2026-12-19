@@ -99,6 +99,7 @@ export interface AOERCharacterProps {
   thought?: AOERThoughtBadge;
   showShadow?: boolean;
   opacity?: number;
+  performance?: { mouth: number; gaze: number; tilt: number; hand: number };
 }
 
 /**
@@ -318,7 +319,8 @@ const ExpressionFace: React.FC<{
   expression: AOERExpression;
   frame: number;
   isBack: boolean;
-}> = ({ expression, frame, isBack }) => {
+  performance?: AOERCharacterProps["performance"];
+}> = ({ expression, frame, isBack, performance }) => {
   if (isBack) return null;
 
   // Periodic natural blink every ~4s
@@ -376,12 +378,13 @@ const ExpressionFace: React.FC<{
       );
     }
 
-    const eyeShiftX = expression === "shy" ? 2.5 : 0;
+    const gaze = performance?.gaze ?? 0;
+    const eyeShiftX = gaze + (expression === "shy" ? 2.5 : 0);
     const eyeRy = expression === "sad" ? 6.8 : 7.5;
     return (
       <g>
-        <ellipse cx={-15} cy={-3} rx={6.4} ry={eyeRy} fill={AOER_V3_PALETTE.ink} />
-        <ellipse cx={15} cy={-3} rx={6.4} ry={eyeRy} fill={AOER_V3_PALETTE.ink} />
+        <ellipse cx={-15 + gaze} cy={-3} rx={6.4} ry={eyeRy} fill={AOER_V3_PALETTE.ink} />
+        <ellipse cx={15 + gaze} cy={-3} rx={6.4} ry={eyeRy} fill={AOER_V3_PALETTE.ink} />
         {/* Crisp anime eye catchlights */}
         <circle cx={-16.5 + eyeShiftX} cy={-6} r={2.3} fill={AOER_V3_PALETTE.white} />
         <circle cx={13.5 + eyeShiftX} cy={-6} r={2.3} fill={AOER_V3_PALETTE.white} />
@@ -420,6 +423,11 @@ const ExpressionFace: React.FC<{
   };
 
   const renderMouth = () => {
+    const mouth = performance?.mouth ?? 0;
+    if (mouth > 0.055) {
+      return <ellipse cx={0} cy={14} rx={4 + mouth * 4} ry={1 + mouth * 6}
+        fill="#6d3540" stroke={AOER_V3_PALETTE.ink} strokeWidth={1.8} />;
+    }
     switch (expression) {
       case "smile":
         return (
@@ -655,6 +663,7 @@ export const AOERCharacter: React.FC<AOERCharacterProps> = React.memo(
     thought = "none",
     showShadow = true,
     opacity = 1,
+    performance,
   }) => {
     const activeChar: AOERCharacterId =
       character ?? (gender === "female" ? "female" : "male");
@@ -733,6 +742,7 @@ export const AOERCharacter: React.FC<AOERCharacterProps> = React.memo(
     } else if (pose === "think") {
       headTiltDeg = -5;
     }
+    headTiltDeg += performance?.tilt ?? 0;
 
     const maxStrideDeg = pose === "run" ? 27 : pose === "walk" ? 17 : 0;
     const leftStrideAngle = -strideSin * maxStrideDeg;
@@ -753,7 +763,7 @@ export const AOERCharacter: React.FC<AOERCharacterProps> = React.memo(
         return (
           <g>
             {/* Concrete seat block */}
-            <rect
+            {!performance && <><rect
               x={-36}
               y={-64}
               width={72}
@@ -770,7 +780,7 @@ export const AOERCharacter: React.FC<AOERCharacterProps> = React.memo(
               y2={-54}
               stroke="rgba(255,255,255,0.28)"
               strokeWidth={3}
-            />
+            /></>}
             {/* Seated thighs & knees */}
             <path
               d="M -22 -64 L 18 -64 C 28 -64 32 -54 28 -44 L 22 -14 L 4 -14 L 8 -46 L -22 -46 Z"
@@ -1380,6 +1390,7 @@ export const AOERCharacter: React.FC<AOERCharacterProps> = React.memo(
         default: {
           // Subtle living micro-sway in idle/back/sit_floor
           const idleSway = Math.sin(frame * 0.06) * 1.6;
+          const hand = performance?.hand ?? 0;
           return (
             <g>
               <ArmLimb
@@ -1397,10 +1408,10 @@ export const AOERCharacter: React.FC<AOERCharacterProps> = React.memo(
               <ArmLimb
                 shoulderX={sRX}
                 shoulderY={sY}
-                elbowX={34 + idleSway}
-                elbowY={sY + 26}
-                handX={24}
-                handY={sY + 48 + idleSway * 0.6}
+                elbowX={34 + idleSway + hand * 8}
+                elbowY={sY + 26 - hand * 8}
+                handX={24 + hand * 27}
+                handY={sY + 48 + idleSway * 0.6 - hand * 42}
                 sleeveColor={sleeveColor}
                 trimColor={jacketTrim}
                 shortSleeve={shortSleeveMode}
@@ -2093,7 +2104,7 @@ export const AOERCharacter: React.FC<AOERCharacterProps> = React.memo(
             />
 
             {/* Dynamic Eyes + Mouth */}
-            <ExpressionFace expression={expression} frame={frame} isBack={isBack} />
+            <ExpressionFace expression={expression} frame={frame} isBack={isBack} performance={performance} />
 
             {/* Hair Crown + Bangs */}
             {!isFemale ? (

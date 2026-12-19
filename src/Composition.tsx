@@ -47,6 +47,104 @@ import { AOERVERSE045 } from "./compositions/AOERVERSE045";
 import { AOERVERSE046 } from "./compositions/AOERVERSE046";
 import { AOERVERSE047 } from "./compositions/AOERVERSE047";
 import { AOERVERSE048 } from "./compositions/AOERVERSE048";
+import { AOERVERSE049 } from "./compositions/AOERVERSE049";
+import { UnseenLoveEp01 } from "./compositions/UnseenLoveEp01";
+import { UnseenLoveFull } from "./compositions/UnseenLoveFull";
+import {
+  WaktuYangSalah,
+  WaktuYangSalahGeminiPreview,
+  WaktuYangSalahMarsel,
+  WaktuYangSalahMarselPart1,
+  WaktuYangSalahPart2Preview,
+  WaktuYangSalahUpload,
+  WAKTU_YANG_SALAH_FRAMES,
+  WAKTU_YANG_SALAH_GEMINI_PREVIEW_FRAMES,
+  WAKTU_YANG_SALAH_MARSEL_FRAMES,
+  WAKTU_YANG_SALAH_MARSEL_PART1_FRAMES,
+  WAKTU_YANG_SALAH_PART_FRAMES,
+  WAKTU_YANG_SALAH_UPLOAD_FRAMES,
+} from "./compositions/WaktuYangSalah";
+import { UNSEEN_LOVE_DIALOG_TOTAL_FRAMES } from "./shared/unseenLoveFullDialogTiming";
+import {
+  UNSEEN_LOVE_EXTENDED_TOTAL_FRAMES,
+  UnseenLoveExtended,
+} from "./compositions/UnseenLoveExtended";
+import {
+  CHIBI_IT_WILL_RAIN_FRAMES,
+  ChibiItWillRain,
+} from "./compositions/ChibiItWillRain";
+import {
+  WEBTOON_IT_WILL_RAIN_FRAMES,
+  WebtoonItWillRain,
+} from "./compositions/WebtoonItWillRain";
+import {
+  WEBTOON_JIWA_BERSEDIH_FRAMES,
+  WebtoonJiwaBersedih,
+} from "./compositions/WebtoonJiwaBersedih";
+import {
+  WEBTOON_SISA_RASA_FRAMES,
+  WebtoonSisaRasa,
+} from "./compositions/WebtoonSisaRasa";
+import {
+  WEBTOON_ANOTHER_LOVE_FRAMES,
+  WebtoonAnotherLove,
+} from "./compositions/WebtoonAnotherLove";
+import {
+  WEBTOON_GALA_TOTAL_FRAMES,
+  WebtoonGalaPulang,
+} from "./compositions/WebtoonGalaPulang";
+import {
+  WEBTOON_ABOUT_YOU_FRAMES,
+  WebtoonAboutYou,
+} from "./compositions/WebtoonAboutYou";
+import {
+  WEBTOON_RUNTUH_FRAMES,
+  WebtoonRuntuh,
+} from "./compositions/WebtoonRuntuh";
+import {
+  WEBTOON_BERTAUT_FRAMES,
+  WebtoonBertaut,
+} from "./compositions/WebtoonBertaut";
+import {
+  WEBTOON_HATI_HATI_FRAMES,
+  WebtoonHatiHati,
+} from "./compositions/WebtoonHatiHati";
+import {
+  WEBTOON_UNTUNGNYA_FRAMES,
+  WebtoonUntungnya,
+} from "./compositions/WebtoonUntungnya";
+import {
+  WEBTOON_RUMAH_FRAMES,
+  WebtoonRumah,
+} from "./compositions/WebtoonRumah";
+import {
+  WEBTOON_FIX_YOU_FRAMES,
+  WebtoonFixYou,
+} from "./compositions/WebtoonFixYou";
+import {
+  WEBTOON_ZONA_FRAMES,
+  WebtoonZona,
+} from "./compositions/WebtoonZona";
+import {
+  WEBTOON_NIGHT_FRAMES,
+  WebtoonNightWeMet,
+} from "./compositions/WebtoonNightWeMet";
+import {
+  WEBTOON_SORAI_FRAMES,
+  WebtoonSorai,
+} from "./compositions/WebtoonSorai";
+import {
+  WEBTOON_BIRDS_FRAMES,
+  WebtoonBirds,
+} from "./compositions/WebtoonBirds";
+import {
+  WEBTOON_SATU_BULAN_FRAMES,
+  WebtoonSatuBulan,
+} from "./compositions/WebtoonSatuBulan";
+import {
+  WEBTOON_BACK_TO_FRIENDS_FRAMES,
+  WebtoonBackToFriends,
+} from "./compositions/WebtoonBackToFriends";
 import { AOERVERSEV3Showcase } from "./compositions/AOERVERSEV3Showcase";
 import { AOERTECH001 } from "./compositions/AOERTECH001";
 import { AOERTECH002 } from "./compositions/AOERTECH002";
@@ -838,6 +936,34 @@ export const MyComposition = () => (
       }}
     />
 
+    {/* AOERVERSE EP049 — Momen Pertama Kali Kita Sadar... Orang Tua Kita Ternyata Ikut Menua (Dual-Voice Charon + Sulafat, 57.50s) */}
+    <Composition
+      id="AOERVERSE-049"
+      component={AOERVERSE049}
+      durationInFrames={1725}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{
+        showSubtitles: false,
+        showSafeZoneGuide: false,
+        enableMusic: false,
+      }}
+    />
+
+    {/* THE UNSEEN SIDE OF LOVE — BAB 1: THE BOY WHO ALWAYS STAYED (9:16 Stylized 2D Drama, 84.00s) */}
+    <Composition
+      id="UNSEEN-LOVE-EP01"
+      component={UnseenLoveEp01}
+      durationInFrames={2520}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{
+        enableMusic: true,
+      }}
+    />
+
     {/* AOERVERSE V3 Visual System Reference Showcase (Characters, Poses, Buildings, Rooms) */}
     <Composition
       id="AOERVERSE-V3-Showcase"
@@ -901,6 +1027,234 @@ export const MyComposition = () => (
         showSafeZoneGuide: false,
         enableMusic: true,
       }}
+    />
+
+    {/* AOERVERSE DRAMA — THE UNSEEN SIDE OF LOVE (FULL VERSION 9:16 V3, ZERO NARRATOR) */}
+    <Composition
+      id="UNSEEN-LOVE-FULL"
+      component={UnseenLoveFull}
+      durationInFrames={UNSEEN_LOVE_DIALOG_TOTAL_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+
+    {/* AOERVERSE DRAMA — THE UNSEEN SIDE OF LOVE (10-ACT EXTENDED 9:16 V3, ZERO NARRATOR) */}
+    <Composition
+      id="UNSEEN-LOVE-EXTENDED"
+      component={UnseenLoveExtended}
+      durationInFrames={UNSEEN_LOVE_EXTENDED_TOTAL_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WAKTU-YANG-SALAH-SILENT"
+      component={WaktuYangSalah}
+      durationInFrames={WAKTU_YANG_SALAH_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WAKTU-YANG-SALAH-PART-02-PREVIEW"
+      component={WaktuYangSalahPart2Preview}
+      durationInFrames={WAKTU_YANG_SALAH_PART_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    {Array.from({ length: 5 }, (_, part) => (
+      <Composition
+        key={part}
+        id={`WAKTU-YANG-SALAH-PART-0${part + 1}`}
+        component={WaktuYangSalahUpload}
+        defaultProps={{ part }}
+        durationInFrames={WAKTU_YANG_SALAH_UPLOAD_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+    ))}
+    <Composition
+      id="WAKTU-YANG-SALAH-GEMINI-PREVIEW"
+      component={WaktuYangSalahGeminiPreview}
+      durationInFrames={WAKTU_YANG_SALAH_GEMINI_PREVIEW_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WAKTU-YANG-SALAH-MARSEL-PART-01"
+      component={WaktuYangSalahMarselPart1}
+      durationInFrames={WAKTU_YANG_SALAH_MARSEL_PART1_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    {WAKTU_YANG_SALAH_MARSEL_FRAMES.slice(1).map((durationInFrames, index) => (
+      <Composition
+        key={index + 1}
+        id={`WAKTU-YANG-SALAH-MARSEL-PART-0${index + 2}`}
+        component={WaktuYangSalahMarsel}
+        defaultProps={{ part: index + 1 }}
+        durationInFrames={durationInFrames}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+    ))}
+    <Composition
+      id="CHIBI-IT-WILL-RAIN"
+      component={ChibiItWillRain}
+      durationInFrames={CHIBI_IT_WILL_RAIN_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-IT-WILL-RAIN"
+      component={WebtoonItWillRain}
+      durationInFrames={WEBTOON_IT_WILL_RAIN_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-JIWA-BERSEDIH"
+      component={WebtoonJiwaBersedih}
+      durationInFrames={WEBTOON_JIWA_BERSEDIH_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-SISA-RASA"
+      component={WebtoonSisaRasa}
+      durationInFrames={WEBTOON_SISA_RASA_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-ANOTHER-LOVE"
+      component={WebtoonAnotherLove}
+      durationInFrames={WEBTOON_ANOTHER_LOVE_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-GALA-PULANG"
+      component={WebtoonGalaPulang}
+      durationInFrames={WEBTOON_GALA_TOTAL_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-ABOUT-YOU"
+      component={WebtoonAboutYou}
+      durationInFrames={WEBTOON_ABOUT_YOU_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-RUNTUH"
+      component={WebtoonRuntuh}
+      durationInFrames={WEBTOON_RUNTUH_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-BERTAUT"
+      component={WebtoonBertaut}
+      durationInFrames={WEBTOON_BERTAUT_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-HATI-HATI"
+      component={WebtoonHatiHati}
+      durationInFrames={WEBTOON_HATI_HATI_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-UNTUNGNYA"
+      component={WebtoonUntungnya}
+      durationInFrames={WEBTOON_UNTUNGNYA_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-RUMAH"
+      component={WebtoonRumah}
+      durationInFrames={WEBTOON_RUMAH_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-FIX-YOU"
+      component={WebtoonFixYou}
+      durationInFrames={WEBTOON_FIX_YOU_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-ZONA"
+      component={WebtoonZona}
+      durationInFrames={WEBTOON_ZONA_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-NIGHT"
+      component={WebtoonNightWeMet}
+      durationInFrames={WEBTOON_NIGHT_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-SORAI"
+      component={WebtoonSorai}
+      durationInFrames={WEBTOON_SORAI_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-BIRDS"
+      component={WebtoonBirds}
+      durationInFrames={WEBTOON_BIRDS_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-SATU-BULAN"
+      component={WebtoonSatuBulan}
+      durationInFrames={WEBTOON_SATU_BULAN_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-BACK-TO-FRIENDS"
+      component={WebtoonBackToFriends}
+      durationInFrames={WEBTOON_BACK_TO_FRIENDS_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
     />
   </>
 );

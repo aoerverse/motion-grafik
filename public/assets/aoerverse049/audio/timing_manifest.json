@@ -1,0 +1,74 @@
+[
+  {
+    "id": "vo-01-s1-male",
+    "voice": "Charon",
+    "mode": "reflective",
+    "file": "vo-01-s1-male.wav",
+    "text": "Waktu kecil, aku selalu mengira orang tua itu sosok yang tidak akan pernah berubah.",
+    "durationSec": 5.42,
+    "durationFrames": 163
+  },
+  {
+    "id": "vo-02-s1-female",
+    "voice": "Sulafat",
+    "mode": "reflective",
+    "file": "vo-02-s1-female.wav",
+    "text": "Seberapa jauh pun kita pergi, di kepala kita, rumah dan mereka akan selalu sama seperti terakhir kali kita lihat.",
+    "durationSec": 7.04,
+    "durationFrames": 212
+  },
+  {
+    "id": "vo-03-s2-male",
+    "voice": "Charon",
+    "mode": "reflective",
+    "file": "vo-03-s2-male.wav",
+    "text": "Lalu kita sibuk tumbuh dewasa, mengejar banyak hal di luar sana.",
+    "durationSec": 4.28,
+    "durationFrames": 129
+  },
+  {
+    "id": "vo-04-s2-female",
+    "voice": "Sulafat",
+    "mode": "reflective",
+    "file": "vo-04-s2-female.wav",
+    "text": "Diam-diam menganggap waktu cuma berjalan untuk kita, sementara mereka tetap menunggu di tempat yang sama.",
+    "durationSec": 5.7,
+    "durationFrames": 171
+  },
+  {
+    "id": "vo-05-s3-female",
+    "voice": "Sulafat",
+    "mode": "quiet-emotional",
+    "file": "vo-05-s3-female.wav",
+    "text": "Sampai suatu hari, momen kecil itu datang tanpa aba-aba. Saat melihat langkah mereka mulai lebih pelan, atau rambut putih yang makin jelas terlihat.",
+    "durationSec": 8.7,
+    "durationFrames": 261
+  },
+  {
+    "id": "vo-06-s3-male",
+    "voice": "Charon",
+    "mode": "quiet-emotional",
+    "file": "vo-06-s3-male.wav",
+    "text": "Atau saat layar ponsel menyala malam-malam, hanya untuk satu pesan singkat: 'Nak, kapan pulang?'",
+    "durationSec": 5.54,
+    "durationFrames": 167
+  },
+  {
+    "id": "vo-07-s4-male",
+    "voice": "Charon",
+    "mode": "quiet-emotional",
+    "file": "vo-07-s4-male.wav",
+    "text": "Di situ baru terasa perihnya. Ternyata waktu yang membuat kita tumbuh besar,",
+    "durationSec": 4.66,
+    "durationFrames": 140
+  },
+  {
+    "id": "vo-08-s4-female",
+    "voice": "Sulafat",
+    "mode": "quiet-emotional",
+    "file": "vo-08-s4-female.wav",
+    "text": "adalah waktu yang sama yang pelan-pelan mengambil kekuatan dari orang-orang yang membesarkan kita.",
+    "durationSec": 6.38,
+    "durationFrames": 192
+  }
+]
