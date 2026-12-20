@@ -151,6 +151,11 @@ import {
   WEBTOON_HAL_L_FRAMES,
   WebtoonHalL,
 } from "./compositions/WebtoonHalL";
+import {
+  WEBTOON_SECUKUPNYA_FRAMES,
+  WebtoonSecukupnya,
+} from "./compositions/WebtoonSecukupnya";
+import { WEBTOON_SERANA_FRAMES, WebtoonSerana } from "./compositions/WebtoonSerana";
 import { AOERVERSEV3Showcase } from "./compositions/AOERVERSEV3Showcase";
 import { AOERTECH001 } from "./compositions/AOERTECH001";
 import { AOERTECH002 } from "./compositions/AOERTECH002";
@@ -1282,6 +1287,22 @@ export const MyComposition = () => (
       id="WEBTOON-HAL-L"
       component={WebtoonHalL}
       durationInFrames={WEBTOON_HAL_L_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-SECUKUPNYA"
+      component={WebtoonSecukupnya}
+      durationInFrames={WEBTOON_SECUKUPNYA_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WEBTOON-SERANA"
+      component={WebtoonSerana}
+      durationInFrames={WEBTOON_SERANA_FRAMES}
       fps={30}
       width={1080}
       height={1920}

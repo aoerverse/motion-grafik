@@ -1,0 +1,9 @@
+{
+  "name": "aoer-edge-tts-tool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated Edge-TTS neural voice generator for AOER Motion Factory (zero API key, zero daily quota)",
+  "dependencies": {
+    "msedge-tts": "^2.1.1"
+  }
+}

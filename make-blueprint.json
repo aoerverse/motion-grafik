@@ -1,0 +1,272 @@
+{
+    "name": "AOERVERSE Drive to TikTok Auto-Upload",
+    "flow": [
+        {
+            "id": 1,
+            "module": "google-drive:searchForFilesFolders",
+            "version": 4,
+            "parameters": {
+                "__IMTCONN__": 12875905
+            },
+            "mapper": {
+                "limit": "1",
+                "query": ".json",
+                "select": "list",
+                "folderId": "1klG6BnpEePTl23yOO2aMV7w8FS_YDO__",
+                "operator": "contains",
+                "retrieve": "file",
+                "searchType": "title",
+                "destination": "drive",
+                "searchScope": "limit"
+            },
+            "metadata": {
+                "designer": { "x": 0, "y": 0 },
+                "restore": {
+                    "expect": {
+                        "select": { "label": "Select from the list" },
+                        "folderId": { "mode": "edit", "path": [] },
+                        "operator": { "label": "Search for name containing the search term" },
+                        "retrieve": { "label": "Files" },
+                        "searchType": { "label": "Search within file/folder names" },
+                        "destination": { "label": "My Drive" },
+                        "searchScope": { "label": "Limit to the chosen folder" }
+                    },
+                    "parameters": {
+                        "__IMTCONN__": {
+                            "data": { "scoped": "true", "connection": "google-drive" },
+                            "label": "AOER's Google Drive connectionaoerverse@gmail.com"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": 2,
+            "module": "google-drive:getAFile",
+            "version": 4,
+            "parameters": {
+                "__IMTCONN__": 12875905
+            },
+            "mapper": {
+                "file": "{{1.id}}",
+                "select": "map",
+                "formatDrawings": "image/jpeg",
+                "formatDocuments": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "formatSpreadsheets": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "formatPresentations": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+            },
+            "metadata": {
+                "designer": { "x": 300, "y": 0 },
+                "restore": {
+                    "expect": {
+                        "select": { "label": "Enter manually" }
+                    },
+                    "parameters": {
+                        "__IMTCONN__": {
+                            "data": { "scoped": "true", "connection": "google-drive" },
+                            "label": "AOER's Google Drive connectionaoerverse@gmail.com"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": 3,
+            "module": "json:ParseJSON",
+            "version": 1,
+            "parameters": {},
+            "mapper": {
+                "json": "{{toString(2.data)}}"
+            },
+            "metadata": {
+                "designer": { "x": 600, "y": 0 }
+            }
+        },
+        {
+            "id": 4,
+            "module": "google-drive:searchForFilesFolders",
+            "version": 4,
+            "parameters": {
+                "__IMTCONN__": 12875905
+            },
+            "mapper": {
+                "limit": "1",
+                "query": "{{3.video_file}}",
+                "select": "list",
+                "folderId": "1klG6BnpEePTl23yOO2aMV7w8FS_YDO__",
+                "operator": "=",
+                "retrieve": "file",
+                "searchType": "title",
+                "destination": "drive",
+                "searchScope": "limit"
+            },
+            "metadata": {
+                "designer": { "x": 900, "y": 0 },
+                "restore": {
+                    "expect": {
+                        "select": { "label": "Select from the list" },
+                        "folderId": { "mode": "edit", "path": [] },
+                        "operator": { "label": "Search for exact term" },
+                        "retrieve": { "label": "Files" },
+                        "searchType": { "label": "Search within file/folder names" },
+                        "destination": { "label": "My Drive" },
+                        "searchScope": { "label": "Limit to the chosen folder" }
+                    },
+                    "parameters": {
+                        "__IMTCONN__": {
+                            "data": { "scoped": "true", "connection": "google-drive" },
+                            "label": "AOER's Google Drive connectionaoerverse@gmail.com"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": 5,
+            "module": "google-drive:shareAFileFolder",
+            "version": 4,
+            "parameters": {
+                "__IMTCONN__": 12875905
+            },
+            "mapper": {
+                "destination": "drive",
+                "select": "file",
+                "file": "{{4.id}}",
+                "role": "reader",
+                "type": "anyone",
+                "allowFileDiscovery": false
+            },
+            "metadata": {
+                "designer": { "x": 1200, "y": 0 },
+                "restore": {
+                    "expect": {
+                        "destination": { "label": "My Drive" },
+                        "select": { "label": "File" },
+                        "role": { "label": "Reader" },
+                        "type": { "label": "Anyone" }
+                    },
+                    "parameters": {
+                        "__IMTCONN__": {
+                            "data": { "scoped": "true", "connection": "google-drive" },
+                            "label": "AOER's Google Drive connectionaoerverse@gmail.com"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": 6,
+            "module": "buffer:createPost",
+            "version": 3,
+            "parameters": {
+                "__IMTCONN__": 12876964
+            },
+            "mapper": {
+                "organizationId": "6b2219eced210dacd9df0dd7",
+                "text": "{{3.full_post_text}}",
+                "assets": [
+                    {
+                        "type": "video",
+                        "url": "https://drive.usercontent.google.com/download?id={{5.fileId}}&export=download&confirm=t"
+                    }
+                ],
+                "mode": "addToQueue",
+                "schedulingType": "automatic",
+                "saveToDraft": false,
+                "channelId": "6b221a30b77058c040df415b"
+            },
+            "metadata": {
+                "designer": { "x": 1500, "y": 0 },
+                "restore": {
+                    "parameters": {
+                        "__IMTCONN__": {
+                            "data": { "scoped": "true", "connection": "buffer2" },
+                            "label": "AOER's Buffer (OAuth 2.0) connection"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": 7,
+            "module": "google-drive:moveAFileIntoAFolder",
+            "version": 4,
+            "parameters": {
+                "__IMTCONN__": 12875905
+            },
+            "mapper": {
+                "select": "file",
+                "file": "{{1.id}}",
+                "destination": "drive",
+                "folderId": "1wIFvYVh30JdoweKfJ1UvuqMY6I2MfZtA"
+            },
+            "metadata": {
+                "designer": { "x": 1800, "y": 0 },
+                "restore": {
+                    "expect": {
+                        "select": { "label": "Enter manually" },
+                        "destination": { "label": "My Drive" },
+                        "folderId": { "mode": "edit", "path": [] }
+                    },
+                    "parameters": {
+                        "__IMTCONN__": {
+                            "data": { "scoped": "true", "connection": "google-drive" },
+                            "label": "AOER's Google Drive connectionaoerverse@gmail.com"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": 8,
+            "module": "google-drive:moveAFileIntoAFolder",
+            "version": 4,
+            "parameters": {
+                "__IMTCONN__": 12875905
+            },
+            "mapper": {
+                "select": "file",
+                "file": "{{4.id}}",
+                "destination": "drive",
+                "folderId": "1wIFvYVh30JdoweKfJ1UvuqMY6I2MfZtA"
+            },
+            "metadata": {
+                "designer": { "x": 2100, "y": 0 },
+                "restore": {
+                    "expect": {
+                        "select": { "label": "Enter manually" },
+                        "destination": { "label": "My Drive" },
+                        "folderId": { "mode": "edit", "path": [] }
+                    },
+                    "parameters": {
+                        "__IMTCONN__": {
+                            "data": { "scoped": "true", "connection": "google-drive" },
+                            "label": "AOER's Google Drive connectionaoerverse@gmail.com"
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "metadata": {
+        "instant": false,
+        "version": 1,
+        "scenario": {
+            "roundtrips": 1,
+            "maxErrors": 3,
+            "autoCommit": true,
+            "autoCommitTriggerLast": true,
+            "sequential": false,
+            "slots": null,
+            "confidential": false,
+            "dataloss": false,
+            "dlq": false,
+            "freshVariables": false
+        },
+        "designer": {
+            "orphans": []
+        },
+        "zone": "us2.make.com",
+        "notes": []
+    }
+}

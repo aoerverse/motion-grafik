@@ -28,7 +28,7 @@ Proyek ini mengelola 2 akun terpisah dengan folder output yang terisolasi:
 - **Warna:** Ink Charcoal (`#181C24`), Slate Grey (`#4A5565`), Off-White Cream (`#F5EFE4`), Warm Gold/Amber (`#D4A857`), dilengkapi variasi langit Siang / Sunset / Malam.
 - **Audio:** Voiceover `Charon` atau `Sulafat` (Gemini TTS), SFX bersih di `public/assets/shared/sfx/`. *(Mulai **EP041**: tanpa BGM piano default agar bebas pakai lagu TikTok/Reels dari HP; durasi total video dikunci **`≤ 58 detik`** termasuk outro `<AOERVERSEMinimalLockup>`.)*
 - **Outro:** Official `<AOERVERSEMinimalLockup>`.
-- **Status Episode Terakhir:** Selesai sampai **EP048** (*Kenapa Jalan Pulang Selalu Terasa Lebih Cepat daripada Jalan Pergi? — Single-Voice Charon, Return Trip Effect, 93.00s*). Episode berikutnya: **EP049**.
+- **Status Episode Terakhir:** Selesai sampai **EP049** (*Momen Pertama Kali Kita Sadar... Orang Tua Kita Ternyata Ikut Menua — Dual-Voice Charon + Sulafat, 57.50s*). Episode berikutnya: **EP050**.
 
 ---
 
