@@ -1,6 +1,12 @@
 import React from "react";
 import { AbsoluteFill, Composition, Sequence } from "remotion";
 
+import { RakaVariantSheet } from "./compositions/RakaVariantSheet";
+import { GirlVariantSheet } from "./compositions/GirlVariantSheet";
+import { SupportVariantSheet, SupportAnimTest } from "./compositions/SupportVariantSheet";
+import { BackgroundSheet } from "./compositions/BackgroundSheet";
+import { BackgroundSheet2 } from "./compositions/BackgroundSheet2";
+import { Friends4Sheet, Friends4AnimTest, BoysHairSheet } from "./compositions/Friends4Sheet";
 import { AMOLEDExplainer } from "./compositions/AMOLEDExplainer";
 import { AboutYouRenderDemo } from "./compositions/AboutYouRenderDemo";
 import { HalLRenderDemo } from "./compositions/HalLRenderDemo";
@@ -1307,5 +1313,14 @@ export const MyComposition = () => (
       width={1080}
       height={1920}
     />
+    <Composition id="RAKA-VARIANT-SHEET" component={RakaVariantSheet} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="GIRL-VARIANT-SHEET" component={GirlVariantSheet} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="SUPPORT-VARIANT-SHEET" component={SupportVariantSheet} durationInFrames={30} fps={30} width={1920} height={1600} />
+    <Composition id="SUPPORT-ANIM-TEST" component={SupportAnimTest} durationInFrames={150} fps={30} width={1080} height={1920} />
+    <Composition id="BACKGROUND-SHEET" component={BackgroundSheet} durationInFrames={30} fps={30} width={1920} height={1740} />
+    <Composition id="BACKGROUND-SHEET-2" component={BackgroundSheet2} durationInFrames={30} fps={30} width={1920} height={1740} />
+    <Composition id="FRIENDS4-SHEET" component={Friends4Sheet} durationInFrames={30} fps={30} width={1920} height={1600} />
+    <Composition id="BOYS-HAIR-SHEET" component={BoysHairSheet} durationInFrames={30} fps={30} width={1920} height={1600} />
+    <Composition id="FRIENDS4-ANIM-TEST" component={Friends4AnimTest} durationInFrames={150} fps={30} width={1080} height={1920} />
   </>
 );
